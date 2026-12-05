@@ -63,7 +63,7 @@ export default function Home() {
   const tabCounts = {
     stockHoldings: stockHoldings.length || undefined,
     currencyHoldings: currencyHoldings.length || undefined,
-    research: "28 Nov",
+    research: "5 Dec",
   };
 
   const selectTab = (index, focusTab = false) => {

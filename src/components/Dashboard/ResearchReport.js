@@ -56,13 +56,13 @@ export default function ResearchReport() {
     <article className={styles.researchReport}>
       <header className={styles.researchHeader}>
         <div>
-          <span className={styles.panelLabel}>Research note / 28 Nov 2026</span>
+          <span className={styles.panelLabel}>Research note / 5 Dec 2026</span>
           <h2 className={styles.researchTitle}>Portfolio weekly research</h2>
-          <p className={styles.researchDescription}>23–28 Nov: AI governance &amp; credit watch, A-share buybacks &amp; dividends, US/CN/EU macro &amp; Section 301 proposals, and 27 Nov ETF NAVs across 26 holdings.</p>
+          <p className={styles.researchDescription}>30 Nov–5 Dec: 27 holdings (NetEase added, Alphabet #1), NVIDIA NT 10-Q &amp; ICFR non-reliance, Amazon $13B convertibles, US payrolls drop, and 4 Dec ETF NAVs.</p>
         </div>
         <div className={styles.researchMeta}>
           <span>Research cut-off</span>
-          <strong>2026-11-28 15:00 UTC</strong>
+          <strong>2026-12-05 12:00 UTC</strong>
         </div>
       </header>
 
