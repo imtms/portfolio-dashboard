@@ -1,104 +1,57 @@
 import { useCallback, useEffect, useSyncExternalStore } from "react";
 
 const STORAGE_KEY = "portfolio-theme";
-const LIGHT_THEME_COLOR = "#f3f5f6";
-const DARK_THEME_COLOR = "#0b0f13";
-
 const listeners = new Set();
+const notify = () => listeners.forEach((fn) => fn());
 
-function notifyListeners() {
-  listeners.forEach((listener) => listener());
-}
-
-function getStoredTheme() {
+const getStored = () => {
   try {
-    const stored = window.localStorage.getItem(STORAGE_KEY);
-    return stored === "dark" || stored === "light" ? stored : null;
-  } catch {
-    return null;
-  }
-}
+    const v = window.localStorage.getItem(STORAGE_KEY);
+    return v === "dark" || v === "light" ? v : null;
+  } catch { return null; }
+};
+const getSystemDark = () => typeof window !== "undefined" && window.matchMedia("(prefers-color-scheme: dark)").matches;
+const readTheme = () => (typeof window === "undefined" ? false : (getStored() ? getStored() === "dark" : getSystemDark()));
 
-function getSystemDark() {
-  if (typeof window === "undefined") return false;
-  return window.matchMedia("(prefers-color-scheme: dark)").matches;
-}
-
-function readClientTheme() {
-  if (typeof window === "undefined") return false;
-  // Always read persisted storage first so hydration cannot be shadowed by a transient DOM write
-  const stored = getStoredTheme();
-  if (stored) return stored === "dark";
-  return getSystemDark();
-}
-
-function applyThemeToDom(isDark, explicitOverride = getStoredTheme()) {
+function applyDom(isDark, explicit = getStored()) {
   if (typeof document === "undefined") return;
   document.documentElement.dataset.theme = isDark ? "dark" : "light";
-
-  const metaColorScheme = document.querySelector('meta[name="color-scheme"]');
-  if (metaColorScheme) {
-    metaColorScheme.setAttribute("content", explicitOverride ?? "light dark");
-  }
-
-  const metaTheme = document.querySelector('meta[name="theme-color"]');
-  if (metaTheme) {
-    metaTheme.setAttribute("content", isDark ? DARK_THEME_COLOR : LIGHT_THEME_COLOR);
-  }
+  document.querySelector('meta[name="color-scheme"]')?.setAttribute("content", explicit ?? "light dark");
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", isDark ? "#0b0f13" : "#f3f5f6");
 }
 
 function subscribe(listener) {
   listeners.add(listener);
   if (typeof window === "undefined") return () => listeners.delete(listener);
-
-  const mediaQuery = window.matchMedia("(prefers-color-scheme: dark)");
-  const handleMediaChange = (event) => {
-    if (!getStoredTheme()) {
-      applyThemeToDom(event.matches, null);
-      notifyListeners();
-    }
+  const mq = window.matchMedia("(prefers-color-scheme: dark)");
+  const onMedia = (e) => { if (!getStored()) { applyDom(e.matches, null); notify(); } };
+  const onStorage = (e) => {
+    if (e.key !== STORAGE_KEY) return;
+    const stored = e.newValue === "dark" || e.newValue === "light" ? e.newValue : null;
+    applyDom(stored ? stored === "dark" : getSystemDark(), stored);
+    notify();
   };
-  const handleStorageChange = (event) => {
-    if (event.key === STORAGE_KEY) {
-      const stored = event.newValue === "dark" || event.newValue === "light" ? event.newValue : null;
-      const nextDark = stored ? stored === "dark" : getSystemDark();
-      applyThemeToDom(nextDark, stored);
-      notifyListeners();
-    }
-  };
-
-  mediaQuery.addEventListener?.("change", handleMediaChange);
-  window.addEventListener("storage", handleStorageChange);
-
+  mq.addEventListener?.("change", onMedia);
+  window.addEventListener("storage", onStorage);
   return () => {
     listeners.delete(listener);
-    mediaQuery.removeEventListener?.("change", handleMediaChange);
-    window.removeEventListener("storage", handleStorageChange);
+    mq.removeEventListener?.("change", onMedia);
+    window.removeEventListener("storage", onStorage);
   };
 }
 
 export function useTheme() {
-  const darkMode = useSyncExternalStore(subscribe, readClientTheme, () => false);
-
-  useEffect(() => {
-    applyThemeToDom(readClientTheme(), getStoredTheme());
-  }, [darkMode]);
-
+  const darkMode = useSyncExternalStore(subscribe, readTheme, () => false);
+  useEffect(() => { applyDom(readTheme(), getStored()); }, [darkMode]);
   const toggleDarkMode = useCallback(() => {
-    const nextDark = !readClientTheme();
-    const targetScheme = nextDark ? "dark" : "light";
-    const systemDark = getSystemDark();
-    const nextStored = nextDark === systemDark ? null : targetScheme;
+    const nextDark = !readTheme();
+    const nextStored = nextDark === getSystemDark() ? null : (nextDark ? "dark" : "light");
     try {
-      if (nextStored) {
-        window.localStorage.setItem(STORAGE_KEY, nextStored);
-      } else {
-        window.localStorage.removeItem(STORAGE_KEY);
-      }
-    } catch { /* ignore storage errors */ }
-    applyThemeToDom(nextDark, nextStored);
-    notifyListeners();
+      if (nextStored) window.localStorage.setItem(STORAGE_KEY, nextStored);
+      else window.localStorage.removeItem(STORAGE_KEY);
+    } catch {}
+    applyDom(nextDark, nextStored);
+    notify();
   }, []);
-
   return { darkMode, toggleDarkMode };
 }

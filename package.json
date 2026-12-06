@@ -2,16 +2,18 @@
   "name": "portfolio-dashboard",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint src",
-    "test:visual": "playwright test",
+    "lint": "eslint src scripts tests",
+    "test": "node --test tests/*.test.mjs",
     "test:articles": "node scripts/articles-smoke.mjs",
     "test:seo": "node scripts/seo-smoke.mjs",
     "test:data": "node --test tests/*.test.mjs",
-    "test:portfolio": "node scripts/portfolio-smoke.mjs"
+    "test:portfolio": "node scripts/portfolio-smoke.mjs",
+    "check": "npm run lint && npm test && npm run test:articles && npm run build"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

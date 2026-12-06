@@ -1,56 +1,10 @@
-import { useEffect, useMemo, useRef, useState } from "react";
-import ReactMarkdown from "react-markdown";
-import remarkGfm from "remark-gfm";
 import report from "../../content/portfolioReport";
-import { extractMarkdownHeadings, extractTextFromNode, slugifyHeading } from "../../lib/markdownHeadings";
+import { DesktopToc, MarkdownBody, MobileToc, useActiveHeading, useMarkdownHeadings } from "../Common/MarkdownTocView";
 import styles from "../../styles/Dashboard.module.css";
 
 export default function ResearchReport() {
-  const [activeId, setActiveId] = useState("");
-  const mobileTocRef = useRef(null);
-  const headings = useMemo(() => extractMarkdownHeadings(report, { minLevel: 2, maxLevel: 2 }), []);
-
-  const markdownComponents = useMemo(() => {
-    const idByText = new Map();
-    for (const item of headings) {
-      if (!idByText.has(item.text)) idByText.set(item.text, item.id);
-    }
-    return {
-      h2: ({ children, ...props }) => {
-        const text = extractTextFromNode(children).trim();
-        const id = idByText.get(text) || slugifyHeading(text);
-        return <h2 id={id} tabIndex={-1} {...props}>{children}</h2>;
-      },
-      table: ({ children, ...props }) => (
-        <div className={styles.tableScroll} tabIndex={0} role="region" aria-label="Research data table">
-          <table {...props}>{children}</table>
-        </div>
-      ),
-    };
-  }, [headings]);
-
-  useEffect(() => {
-    if (!headings.length || typeof IntersectionObserver === "undefined") return undefined;
-    const elements = headings.map((h) => document.getElementById(h.id)).filter(Boolean);
-    if (!elements.length) return undefined;
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries.filter((entry) => entry.isIntersecting);
-        if (visible.length > 0) {
-          setActiveId(visible[0].target.id);
-        }
-      },
-      { rootMargin: "-88px 0px -70% 0px", threshold: 0 }
-    );
-
-    elements.forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
-  }, [headings]);
-
-  const closeMobileToc = () => {
-    if (mobileTocRef.current) mobileTocRef.current.open = false;
-  };
+  const headings = useMarkdownHeadings(report, 2, 2);
+  const activeId = useActiveHeading(headings);
 
   return (
     <article className={styles.researchReport}>
@@ -64,45 +18,10 @@ export default function ResearchReport() {
           <strong>2026-12-05 12:00 UTC</strong>
         </div>
       </header>
-
-      {headings.length > 0 && (
-        <details ref={mobileTocRef} className={styles.mobileToc}>
-          <summary>Jump to section ({headings.length})</summary>
-          <ul className={styles.mobileTocList}>
-            {headings.map((item) => (
-              <li key={item.id}>
-                <a className={styles.tocLink} href={`#${item.id}`} onClick={closeMobileToc}>
-                  {item.text}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </details>
-      )}
-
+      <MobileToc headings={headings} label="Jump to section" />
       <div className={styles.researchGrid}>
-        <div className={styles.reportBody}>
-          <ReactMarkdown remarkPlugins={[remarkGfm]} components={markdownComponents}>{report}</ReactMarkdown>
-        </div>
-
-        {headings.length > 0 && (
-          <nav className={styles.researchToc} aria-label="On this report">
-            <p className={styles.tocTitle}>On this report</p>
-            <ul className={styles.tocList}>
-              {headings.map((item) => (
-                <li key={item.id}>
-                  <a
-                    className={styles.tocLink}
-                    href={`#${item.id}`}
-                    aria-current={activeId === item.id ? "true" : undefined}
-                  >
-                    {item.text}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </nav>
-        )}
+        <MarkdownBody markdown={report} minLevel={2} maxLevel={2} tableLabel="Research data table" />
+        <DesktopToc headings={headings} activeId={activeId} title="On this report" ariaLabel="On this report" />
       </div>
     </article>
   );

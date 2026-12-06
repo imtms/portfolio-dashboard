@@ -24,140 +24,118 @@ const previewData = {
     { currency: "JPY", percentage: 1.25 },
   ],
   chart: [
-    { date: "Jan 02", netPerformanceInPercentage: 0.0 },
-    { date: "Jan 16", netPerformanceInPercentage: 1.8 },
-    { date: "Feb 01", netPerformanceInPercentage: 1.1 },
-    { date: "Feb 15", netPerformanceInPercentage: 3.7 },
-    { date: "Mar 01", netPerformanceInPercentage: 2.9 },
-    { date: "Mar 15", netPerformanceInPercentage: 5.2 },
-    { date: "Apr 01", netPerformanceInPercentage: 4.4 },
-    { date: "Apr 15", netPerformanceInPercentage: 6.8 },
-    { date: "May 01", netPerformanceInPercentage: 7.5 },
-    { date: "May 15", netPerformanceInPercentage: 6.9 },
-    { date: "Jun 03", netPerformanceInPercentage: 9.2 },
-    { date: "Jun 17", netPerformanceInPercentage: 10.6 },
-    { date: "Jul 01", netPerformanceInPercentage: 9.8 },
-    { date: "Jul 15", netPerformanceInPercentage: 12.42 },
-  ],
+    ["Jan 02", 0], ["Jan 16", 1.8], ["Feb 01", 1.1], ["Feb 15", 3.7], ["Mar 01", 2.9], ["Mar 15", 5.2], ["Apr 01", 4.4],
+    ["Apr 15", 6.8], ["May 01", 7.5], ["May 15", 6.9], ["Jun 03", 9.2], ["Jun 17", 10.6], ["Jul 01", 9.8], ["Jul 15", 12.42],
+  ].map(([date, netPerformanceInPercentage]) => ({ date, netPerformanceInPercentage })),
 };
 
-function getHoldingValue(holding, fallback = 0) {
-  const value = holding?.valueInBaseCurrency ?? holding?.value ?? fallback;
-  return Number(value) || fallback;
-}
+const finiteOr = (raw, fallback = 0) => {
+  const n = Number(raw);
+  return Number.isFinite(n) ? n : fallback;
+};
 
 function getHoldingQuantity(holding) {
-  const quantity = holding?.quantity ?? holding?.units ?? holding?.shares;
-  if (quantity === undefined || quantity === null || quantity === "") return null;
-
-  const parsedQuantity = Number(quantity);
-  return Number.isFinite(parsedQuantity) ? parsedQuantity : null;
+  const raw = holding?.quantity ?? holding?.units ?? holding?.shares;
+  if (raw === undefined || raw === null || (typeof raw === "string" && raw.trim() === "")) return null;
+  const n = Number(raw);
+  return Number.isFinite(n) ? n : null;
 }
 
-function getHoldingAssetField(holding, fieldName, fallback = "") {
-  return holding?.assetProfile?.[fieldName] ?? holding?.[fieldName] ?? fallback;
-}
-
-function normalizeHolding(holding) {
-  return {
-    ...holding,
-    symbol: getHoldingAssetField(holding, "symbol", ""),
-    name: getHoldingAssetField(holding, "name", ""),
-    assetClass: getHoldingAssetField(holding, "assetClass", ""),
-    assetSubClass: getHoldingAssetField(holding, "assetSubClass", ""),
-    currency: getHoldingAssetField(holding, "currency", ""),
-    netPerformancePercent: holding?.netPerformancePercent ?? 0,
-    allocationInPercentage: holding?.allocationInPercentage ?? 0,
-    valueInBaseCurrency: getHoldingValue(holding, 0),
-  };
-}
-
-function isLiquidityHolding(holding) {
-  const assetClass = String(holding?.assetClass || "").toUpperCase();
-  const assetSubClass = String(holding?.assetSubClass || "").toUpperCase();
-  return assetClass === "LIQUIDITY" || assetSubClass === "CASH";
-}
-
-function isActiveHolding(holding) {
+function isActiveHolding(holding, valueInBaseCurrency) {
   const quantity = getHoldingQuantity(holding);
-  return quantity !== null ? quantity !== 0 : holding.valueInBaseCurrency !== 0;
+  return quantity !== null ? quantity !== 0 : valueInBaseCurrency !== 0;
 }
 
-function buildStockHoldings(holdings = []) {
-  return holdings
-    .map(normalizeHolding)
-    .filter(isActiveHolding)
-    .filter((holding) => !isLiquidityHolding(holding))
-    .map((holding) => ({
-      symbol: holding.symbol,
-      name: holding.name,
-      netPerformancePercent: holding.netPerformancePercent,
-      allocationInPercentage: holding.allocationInPercentage,
-    }));
+const assetField = (holding, key) => holding?.assetProfile?.[key] ?? holding?.[key] ?? "";
+
+const isLiquidity = (cls, sub) =>
+  (cls && (cls === "LIQUIDITY" || (cls.length === 9 && String(cls).toUpperCase() === "LIQUIDITY"))) ||
+  (sub && (sub === "CASH" || (sub.length === 4 && String(sub).toUpperCase() === "CASH")));
+
+export function buildStockHoldings(holdings = []) {
+  const result = [];
+  for (let i = 0; i < holdings.length; i += 1) {
+    const h = holdings[i];
+    const value = finiteOr(h?.valueInBaseCurrency ?? h?.value, 0);
+    if (!isActiveHolding(h, value)) continue;
+    const ap = h?.assetProfile;
+    const cls = ap?.assetClass ?? h?.assetClass ?? "";
+    const sub = ap?.assetSubClass ?? h?.assetSubClass ?? "";
+    if (isLiquidity(cls, sub)) continue;
+    result.push({
+      symbol: ap?.symbol ?? h?.symbol ?? "",
+      name: ap?.name ?? h?.name ?? "",
+      netPerformancePercent: finiteOr(h?.netPerformancePercent, 0),
+      allocationInPercentage: finiteOr(h?.allocationInPercentage, 0),
+    });
+  }
+  return result;
 }
 
-function buildCurrencyHoldings(holdings = []) {
-  const normalizedHoldings = holdings.map(normalizeHolding).filter(isActiveHolding);
-  const grouped = {};
+export function buildCurrencyHoldings(holdings = []) {
+  const totals = new Map();
   let totalValue = 0;
-
-  normalizedHoldings.forEach((holding) => {
-    const currency = holding.currency || "UNKNOWN";
-    if (!grouped[currency]) {
-      grouped[currency] = {
-        currency,
-        totalValue: 0,
-        holdings: [],
-      };
-    }
-
-    grouped[currency].totalValue += holding.valueInBaseCurrency;
-    grouped[currency].holdings.push(holding);
-    totalValue += holding.valueInBaseCurrency;
-  });
-
-  return Object.values(grouped).map((currencyHolding) => ({
-    currency: currencyHolding.currency,
-    percentage: totalValue > 0 ? (currencyHolding.totalValue / totalValue) * 100 : 0,
-  }));
+  for (let i = 0; i < holdings.length; i += 1) {
+    const h = holdings[i];
+    const value = finiteOr(h?.valueInBaseCurrency ?? h?.value, 0);
+    if (!isActiveHolding(h, value)) continue;
+    const currency = assetField(h, "currency") || "UNKNOWN";
+    totals.set(currency, (totals.get(currency) || 0) + value);
+    totalValue += value;
+  }
+  const result = [];
+  for (const [currency, bucketValue] of totals) {
+    result.push({
+      currency,
+      percentage: totalValue > 0 ? (bucketValue / totalValue) * 100 : 0,
+    });
+  }
+  return result;
 }
 
 export function getAvailableAccounts() {
-  const accountsEnv = process.env.ACCOUNTS || "";
-  let availableAccounts = [];
-  if (accountsEnv) {
-    try {
-      const parsed = JSON.parse(accountsEnv);
-      if (Array.isArray(parsed)) {
-        // Accept array of {name,id} or {name,uuid}
-        availableAccounts = parsed.map((item) => {
-          if (!item) return null;
-          return { name: item.name || item.displayName || item.title || "", id: item.id || item.uuid || item.account || "" };
-        }).filter(Boolean);
-      } else if (typeof parsed === "object" && parsed !== null) {
-        // Object map { "DisplayName": "uuid" }
-        availableAccounts = Object.keys(parsed).map((k) => ({ name: k, id: parsed[k] }));
-      }
-    } catch {
-      // Fallback parse `Name:uuid,Name2:uuid2`
-      const parts = accountsEnv.split(",").map(s => s.trim()).filter(Boolean);
-      availableAccounts = parts.map((p) => {
-        const [name, id] = p.split(":");
-        return { name: (name || "").trim(), id: (id || "").trim() };
-      }).filter(a => a.id && a.name);
+  if (process.env.NODE_ENV === "development" && process.env.USE_MOCK_DATA === "true") return previewData.accounts;
+  const raw = process.env.ACCOUNTS || "";
+  if (!raw) return [];
+  let accounts = [];
+  try {
+    const parsed = JSON.parse(raw);
+    if (Array.isArray(parsed)) {
+      accounts = parsed.filter(Boolean).map((item) => ({
+        name: item.name || item.displayName || item.title || "",
+        id: item.id || item.uuid || item.account || "",
+      }));
+    } else if (parsed && typeof parsed === "object") {
+      accounts = Object.entries(parsed).map(([name, id]) => ({ name, id }));
     }
+  } catch {
+    accounts = raw.split(",").map((entry) => {
+      const [name = "", id = ""] = entry.split(":");
+      return { name: name.trim(), id: id.trim() };
+    });
   }
-
-  if (process.env.NODE_ENV === "development" && process.env.USE_MOCK_DATA === "true") {
-    return previewData.accounts;
-  }
-  return availableAccounts.filter((account) => account.id && account.name);
+  return accounts.filter((a) => a.id && a.name);
 }
 
 export function selectAccountIds(requested = [], accounts = getAvailableAccounts()) {
-  const valid = requested.filter((id) => typeof id === "string" &&
-    (accounts.length === 0 || accounts.some((account) => account.id === id)));
-  return [...new Set(valid.length > 0 ? valid : accounts.map((account) => account.id))].sort();
+  const allowed = accounts.length > 0 ? new Set(accounts.map((a) => a.id)) : null;
+  const valid = [];
+  for (let i = 0; i < requested.length; i += 1) {
+    const raw = requested[i];
+    if (typeof raw !== "string") continue;
+    const id = raw.trim();
+    if (id && (!allowed || allowed.has(id))) valid.push(id);
+  }
+  return [...new Set(valid.length > 0 ? valid : accounts.map((a) => a.id))].sort();
+}
+
+async function fetchJson(endpoint, options) {
+  const response = await fetch(endpoint, { cache: "no-store", signal: AbortSignal.timeout(25000), ...options });
+  if (!response.ok) {
+    console.error(`Error: Upstream request failed, Status code: ${response.status}`);
+    throw new Error(`Upstream request failed (${response.status})`);
+  }
+  return response.json();
 }
 
 export async function fetchPortfolioData(accountIds) {
@@ -171,7 +149,12 @@ export async function fetchPortfolioData(accountIds) {
     throw new Error("Missing environment variables");
   }
 
-  const jwtToken = await fetchAuthToken(AUTH_API_ENDPOINT, ACCESS_TOKEN);
+  const authData = await fetchJson(AUTH_API_ENDPOINT, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ accessToken: ACCESS_TOKEN }),
+  });
+  const jwtToken = authData?.authToken;
   if (!jwtToken) throw new Error("Failed to fetch JWT token");
 
   const withAccounts = (endpoint) => {
@@ -179,11 +162,11 @@ export async function fetchPortfolioData(accountIds) {
     if (accountIds.length > 0) url.searchParams.set("accounts", accountIds.join(","));
     return url.toString();
   };
+  const headers = { Authorization: `Bearer ${jwtToken}`, "Content-Type": "application/json" };
   const [holdingsData, performanceData] = await Promise.all([
-    fetchData(withAccounts(HOLDINGS_API_ENDPOINT), jwtToken),
-    fetchData(withAccounts(PERFORMANCE_API_ENDPOINT), jwtToken),
+    fetchJson(withAccounts(HOLDINGS_API_ENDPOINT), { method: "GET", headers }),
+    fetchJson(withAccounts(PERFORMANCE_API_ENDPOINT), { method: "GET", headers }),
   ]);
-  // Never replace a good snapshot with an upstream error or incomplete response.
   if (!Array.isArray(holdingsData?.holdings) || !Array.isArray(performanceData?.chart)) {
     throw new Error("Invalid portfolio response");
   }
@@ -193,57 +176,10 @@ export async function fetchPortfolioData(accountIds) {
     currencyHoldings: buildCurrencyHoldings(holdingsData.holdings),
     chart: performanceData.chart.map((item) => ({
       date: item.date,
-      netPerformanceInPercentage: item.netPerformanceInPercentage * 100,
+      netPerformanceInPercentage: finiteOr(item.netPerformanceInPercentage, 0) * 100,
     })),
     accounts,
     selectedAccountIds: accountIds,
     updatedAt: new Date().toISOString(),
   };
-}
-
-// Helper function to fetch auth token
-async function fetchAuthToken(authEndpoint, accessToken) {
-  const payload = { accessToken };
-  const response = await fetch(authEndpoint, {
-    method: "POST",
-    cache: "no-store",
-    signal: AbortSignal.timeout(25000),
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(payload),
-  });
-
-  if (response.ok) {
-    const authData = await response.json();
-    return authData.authToken;
-  } else {
-    console.error(
-      `Error: Unable to fetch auth token, Status code: ${response.status}`,
-    );
-    throw new Error(`Upstream request failed (${response.status})`);
-  }
-}
-
-// Helper function to fetch data with JWT token
-async function fetchData(dataEndpoint, jwtToken) {
-  const response = await fetch(dataEndpoint, {
-    method: "GET",
-    cache: "no-store",
-    signal: AbortSignal.timeout(25000),
-    headers: {
-      Authorization: `Bearer ${jwtToken}`,
-      "Content-Type": "application/json",
-    },
-  });
-
-  if (response.ok) {
-    const buffer = await response.arrayBuffer();
-    const decoder = new TextDecoder("utf-8");
-    const decodedText = decoder.decode(buffer);
-    return JSON.parse(decodedText);
-  } else {
-    console.error(
-      `Error: Unable to fetch data, Status code: ${response.status}`,
-    );
-    throw new Error(`Upstream request failed (${response.status})`);
-  }
 }

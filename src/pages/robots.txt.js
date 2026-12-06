@@ -1,4 +1,4 @@
-import { absoluteUrl } from "../lib/site";
+import { absoluteUrl } from "../lib/site.js";
 
 export default function Robots() {
   return null;

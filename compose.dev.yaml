@@ -31,6 +31,8 @@ services:
     working_dir: /workspace
     environment:
       PORTFOLIO_TEST_URL: http://dev:3000
+      NO_PROXY: dev,localhost,127.0.0.1
+      no_proxy: dev,localhost,127.0.0.1
     volumes:
       - .:/workspace
       - type: volume
