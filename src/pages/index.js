@@ -92,11 +92,11 @@ export default function Home() {
     return <PerformanceChart data={chart} darkMode={darkMode} />;
   };
 
-  const netBadgeClass = !Number.isFinite(summary.currentPerformance)
-    ? styles.summaryBadgeNeutral
+  const netToneClass = !Number.isFinite(summary.currentPerformance)
+    ? ""
     : summary.currentPerformance >= 0
-      ? styles.summaryBadgePositive
-      : styles.summaryBadgeNegative;
+      ? styles.positive
+      : styles.negative;
 
   const netHeroClass = !Number.isFinite(summary.currentPerformance)
     ? ""
@@ -138,18 +138,16 @@ export default function Home() {
 
         {error && <p className={styles.dataError} role="alert">{error}{updatedAt && " Showing the last loaded data."}</p>}
 
-        <section className={styles.dashboardShell}>
+        <section className={styles.workspace}>
           <div className={styles.summaryStrip} role="region" aria-label="Portfolio summary">
             <div className={`${styles.summaryItem} ${netHeroClass}`}>
-              <div className={styles.summaryHeader}>
-                <span className={styles.summaryLabel}>Net return</span>
-              </div>
+              <span className={styles.summaryLabel}>Net return</span>
               <div className={styles.summaryValueRow}>
                 {showInitialSkeleton ? (
                   <span className={styles.summarySkeleton} aria-hidden="true" />
                 ) : (
                   <>
-                    <span className={`${styles.summaryBadge} ${netBadgeClass}`}>
+                    <span className={`${styles.summaryValueLead} ${netToneClass}`}>
                       {formatPerformance(summary.currentPerformance)}
                     </span>
                     {chart.length > 0 && <span className={styles.summarySub}>{chart.length}d tracked</span>}
@@ -159,9 +157,7 @@ export default function Home() {
             </div>
 
             <div className={styles.summaryItem}>
-              <div className={styles.summaryHeader}>
-                <span className={styles.summaryLabel}>From peak</span>
-              </div>
+              <span className={styles.summaryLabel}>From peak</span>
               <div className={styles.summaryValueRow}>
                 {showInitialSkeleton ? (
                   <span className={styles.summarySkeleton} aria-hidden="true" />
@@ -171,18 +167,16 @@ export default function Home() {
                       {formatDrawdown(summary.drawdownFromPeak)}
                     </span>
                     {Number.isFinite(summary.peak) && !isAtPeak && (
-                      <span className={styles.summarySub}>peak {formatPerformance(summary.peak)}</span>
+                      <span className={styles.summarySub}>Peak {formatPerformance(summary.peak)}</span>
                     )}
-                    {isAtPeak && <span className={styles.summarySub}>period high</span>}
+                    {isAtPeak && <span className={styles.summarySub}>Period high</span>}
                   </>
                 )}
               </div>
             </div>
 
             <div className={styles.summaryItem}>
-              <div className={styles.summaryHeader}>
-                <span className={styles.summaryLabel}>Top position</span>
-              </div>
+              <span className={styles.summaryLabel}>Top position</span>
               <div className={styles.summaryValueRow}>
                 {showInitialSkeleton ? (
                   <span className={styles.summarySkeleton} aria-hidden="true" />
@@ -190,7 +184,7 @@ export default function Home() {
                   <>
                     <span className={styles.summaryValue}>{summary.topHolding?.symbol || "--"}</span>
                     {summary.topHolding && (
-                      <span className={styles.summarySub}>{(summary.topHolding.allocationInPercentage * 100).toFixed(1)}% wt</span>
+                      <span className={styles.summarySub}>{(summary.topHolding.allocationInPercentage * 100).toFixed(1)}% weight</span>
                     )}
                   </>
                 )}
@@ -198,9 +192,7 @@ export default function Home() {
             </div>
 
             <div className={styles.summaryItem}>
-              <div className={styles.summaryHeader}>
-                <span className={styles.summaryLabel}>Coverage</span>
-              </div>
+              <span className={styles.summaryLabel}>Coverage</span>
               <div className={styles.summaryValueRow}>
                 {showInitialSkeleton ? (
                   <span className={styles.summarySkeleton} aria-hidden="true" />
@@ -230,7 +222,7 @@ export default function Home() {
                   onKeyDown={(event) => handleTabKeyDown(event, index)}
                 >
                   <TabIcon type={tab.icon} />
-                  {tab.label}
+                  <span>{tab.label}</span>
                   {tabCounts[tab.id] !== undefined && <span className={styles.tabCount}>{tabCounts[tab.id]}</span>}
                 </button>
               ))}

@@ -1,7 +1,7 @@
 .page {
   inline-size: min(100% - 3rem, 1320px);
   margin-inline: auto;
-  padding-block: var(--space-5) var(--space-12);
+  padding-block: var(--space-6) var(--space-12);
 }
 
 .dataError {
@@ -12,47 +12,41 @@
   border-radius: var(--radius-xs);
   background: var(--negative-soft);
   color: var(--negative);
-  font-size: 0.8125rem;
+  font-size: var(--text-sm);
 }
 
 .panelLabel,
-.metricLabel,
 .sectionMeta {
-  color: var(--subtle-foreground);
-  font-family: var(--font-mono);
-  font-size: 0.65625rem;
-  font-weight: 600;
-  letter-spacing: 0.07em;
+  color: var(--muted-foreground);
+  font-size: var(--text-sm);
+  font-weight: 500;
   line-height: 1.4;
-  text-transform: uppercase;
 }
 
-/* Main console frame — overflow: clip preserves rounded corners without breaking position: sticky */
-.dashboardShell {
-  overflow: clip;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  background: var(--surface);
-  box-shadow: var(--shadow-sm);
+/* Open architectural workspace — structured by crisp 1px hairlines, never nested card cages */
+.workspace {
+  display: flex;
+  flex-direction: column;
 }
 
-/* Authoritative KPI header band integrated at top of console */
+/* Top KPI ledger band */
 .summaryStrip {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  border-block-end: 1px solid var(--border);
-  background: var(--surface-subtle);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
 }
 
 .summaryItem {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 0.375rem;
+  justify-content: flex-start;
+  gap: 0.5rem;
   min-inline-size: 0;
-  padding: var(--space-4) var(--space-5);
+  padding: var(--space-5) var(--space-6);
   border-inline-end: 1px solid var(--border);
-  transition: background-color var(--duration-fast) var(--ease-out);
 }
 
 .summaryItemPositive {
@@ -67,20 +61,10 @@
   border-inline-end: 0;
 }
 
-.summaryHeader {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-2);
-}
-
 .summaryLabel {
-  color: var(--subtle-foreground);
-  font-family: var(--font-mono);
-  font-size: 0.65625rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  color: var(--muted-foreground);
+  font-size: var(--text-sm);
+  font-weight: 500;
   white-space: nowrap;
 }
 
@@ -88,58 +72,33 @@
   display: flex;
   align-items: baseline;
   flex-wrap: wrap;
-  gap: 0.375rem 0.5rem;
+  gap: 0.375rem 0.625rem;
   min-inline-size: 0;
 }
 
-.summaryValue {
-  font-family: var(--font-mono);
-  font-size: 1.3125rem;
+.summaryValueLead {
+  font-size: 1.75rem;
   font-weight: 600;
-  letter-spacing: -0.025em;
-  line-height: 1.15;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
   font-variant-numeric: tabular-nums;
   color: var(--foreground);
   white-space: nowrap;
 }
 
-.summaryBadge {
-  display: inline-flex;
-  align-items: center;
-  padding: 0.125rem 0.5rem;
-  border-radius: var(--radius-xs);
-  border: 1px solid transparent;
-  font-family: var(--font-mono);
-  font-size: 1.25rem;
+.summaryValue {
+  font-size: var(--text-heading);
   font-weight: 600;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.02em;
   line-height: 1.2;
   font-variant-numeric: tabular-nums;
+  color: var(--foreground);
   white-space: nowrap;
 }
 
-.summaryBadgePositive {
-  color: var(--positive);
-  background: var(--positive-soft);
-  border-color: var(--positive-border);
-}
-
-.summaryBadgeNegative {
-  color: var(--negative);
-  background: var(--negative-soft);
-  border-color: var(--negative-border);
-}
-
-.summaryBadgeNeutral {
-  color: var(--muted-foreground);
-  background: var(--surface-muted);
-  border-color: var(--border);
-}
-
 .summarySub {
-  color: var(--muted-foreground);
-  font-family: var(--font-mono);
-  font-size: 0.6875rem;
+  color: var(--subtle-foreground);
+  font-size: var(--text-sm);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
   overflow: hidden;
@@ -148,8 +107,8 @@
 
 .summarySkeleton {
   display: inline-block;
-  inline-size: 5.5rem;
-  block-size: 1.5rem;
+  inline-size: 6rem;
+  block-size: 1.625rem;
   border-radius: var(--radius-xs);
   background: var(--surface-muted);
 }
@@ -188,23 +147,22 @@
   }
 }
 
+/* Open hairline tab bar directly below KPI strip */
 .tabsBar {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: var(--space-4);
-  min-block-size: 2.875rem;
-  padding-inline: var(--space-5);
+  min-block-size: 3.125rem;
+  margin-block-start: var(--space-2);
   border-block-end: 1px solid var(--border);
-  background: var(--surface);
 }
 
-/* Anchor-positioned animated tab underline on the tablist container */
 .navTabs {
   position: relative;
   display: flex;
   align-self: stretch;
-  gap: var(--space-5);
+  gap: var(--space-6);
   overflow-x: auto;
   scrollbar-width: none;
   scroll-snap-type: inline proximity;
@@ -237,7 +195,7 @@
 
 @media (prefers-reduced-motion: no-preference) {
   .navTabs::before {
-    transition: inset 220ms var(--ease-out);
+    transition: inset 210ms var(--ease-out);
   }
 }
 
@@ -248,12 +206,12 @@
   flex: none;
   gap: 0.4375rem;
   min-inline-size: 0;
-  min-block-size: 2.75rem;
+  min-block-size: 3rem;
   padding: 0.375rem 0.125rem;
   border: 0;
   background: transparent;
   color: var(--muted-foreground);
-  font-size: 0.8125rem;
+  font-size: var(--text-body);
   font-weight: 500;
   white-space: nowrap;
   scroll-snap-align: start;
@@ -265,7 +223,6 @@
   color: var(--foreground);
 }
 
-/* Style selected tab directly from aria-selected without altering layout dimensions */
 .tabButton[aria-selected="true"] {
   anchor-name: --active-tab;
   color: var(--foreground);
@@ -300,9 +257,9 @@
 }
 
 .tabIcon {
-  inline-size: 14px;
-  block-size: 14px;
-  flex: 0 0 14px;
+  inline-size: 16px;
+  block-size: 16px;
+  flex: 0 0 16px;
   opacity: 0.72;
 }
 
@@ -311,31 +268,25 @@
   opacity: 1;
 }
 
+/* Plain typographic count — no pill bubble clutter */
 .tabCount {
-  padding: 0.0625rem 0.375rem;
-  border-radius: 999px;
-  background: var(--surface-muted);
   color: var(--subtle-foreground);
-  font-family: var(--font-mono);
-  font-size: 0.625rem;
-  font-weight: 600;
-  line-height: 1.5;
+  font-size: var(--text-sm);
+  font-weight: 500;
   font-variant-numeric: tabular-nums;
-  transition: background-color var(--duration-fast) var(--ease-out), color var(--duration-fast) var(--ease-out);
+  transition: color var(--duration-fast) var(--ease-out);
 }
 
 .tabButton[aria-selected="true"] .tabCount {
-  background: var(--accent-soft);
-  color: var(--accent-strong);
+  color: var(--accent);
 }
 
 .contentArea {
   min-block-size: 30rem;
-  padding: var(--space-6);
-  background: var(--surface);
+  padding-block-start: var(--space-6);
 }
 
-/* Streamlined single-row panel header */
+/* Panel header */
 .panelHeader {
   display: flex;
   align-items: flex-end;
@@ -346,19 +297,21 @@
 
 .panelTitle {
   margin: 0;
-  font-size: 1rem;
-  font-weight: 600;
-  letter-spacing: -0.015em;
-  line-height: 1.3;
+  font-family: var(--font-serif);
+  font-size: var(--text-heading);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
   color: var(--foreground);
 }
 
 .panelDescription {
-  margin: 0.1875rem 0 0;
+  margin: 0.25rem 0 0;
   color: var(--muted-foreground);
-  font-size: 0.78125rem;
+  font-size: var(--text-sm);
 }
 
+/* Connected segmented timeframe toggle */
 .rangeGroup {
   display: inline-flex;
   align-items: center;
@@ -366,21 +319,21 @@
   padding: 2px;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
-  background: var(--surface-subtle);
+  background: var(--surface);
 }
 
 .rangeButton {
-  min-block-size: 1.625rem;
-  padding: 0.1875rem 0.625rem;
+  min-block-size: 1.875rem;
+  padding: 0.25rem 0.6875rem;
   border: 0;
   border-radius: var(--radius-xs);
   background: transparent;
   color: var(--muted-foreground);
-  font-family: var(--font-mono);
-  font-size: 0.6875rem;
+  font-size: var(--text-sm);
   font-weight: 500;
+  font-variant-numeric: tabular-nums;
   cursor: pointer;
-  transition: color var(--duration-fast) var(--ease-out), background-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out);
+  transition: color var(--duration-fast) var(--ease-out), background-color var(--duration-fast) var(--ease-out);
 }
 
 .rangeButton:hover:not(:disabled) {
@@ -397,7 +350,6 @@
   background: var(--accent-solid);
   color: #ffffff;
   font-weight: 600;
-  box-shadow: var(--shadow-xs);
 }
 
 .rangeButtonActive:hover:not(:disabled) {
@@ -405,15 +357,14 @@
   color: #ffffff;
 }
 
-/* Chart frame & telemetry strip (CSS containment prevents chart repaints from reflowing page) */
-.chartFrame {
+/* Single-layer chart stage on crisp surface */
+.chartStage {
   position: relative;
   min-inline-size: 0;
   overflow: hidden;
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
-  background: var(--surface-raised);
-  box-shadow: var(--shadow-card);
+  background: var(--surface);
   contain: layout style paint;
 }
 
@@ -429,7 +380,7 @@
   align-items: baseline;
   justify-content: space-between;
   gap: var(--space-3);
-  padding: 0.625rem var(--space-4);
+  padding: 0.75rem var(--space-5);
   border-inline-end: 1px solid var(--border);
   min-inline-size: 0;
 }
@@ -440,8 +391,7 @@
 
 .chartStatValue {
   max-inline-size: 100%;
-  font-family: var(--font-mono);
-  font-size: 0.78125rem;
+  font-size: var(--text-sm);
   font-weight: 600;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
@@ -451,7 +401,7 @@
 
 .chartContainer {
   inline-size: 100%;
-  block-size: 416px;
+  block-size: 428px;
 }
 
 .donutStage {
@@ -471,8 +421,8 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 3px;
-  max-inline-size: 148px;
+  gap: 2px;
+  max-inline-size: 152px;
   margin-inline: auto;
   text-align: center;
   pointer-events: none;
@@ -480,8 +430,7 @@
 
 .donutCenterValue {
   color: var(--foreground);
-  font-family: var(--font-mono);
-  font-size: 1.375rem;
+  font-size: 1.5rem;
   font-weight: 600;
   letter-spacing: -0.025em;
   line-height: 1.1;
@@ -497,25 +446,22 @@
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  color: var(--subtle-foreground);
-  font-family: var(--font-mono);
-  font-size: 0.625rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  color: var(--muted-foreground);
+  font-size: var(--text-sm);
+  font-weight: 500;
 }
 
 .donutCenterDot {
-  inline-size: 6px;
-  block-size: 6px;
-  flex: 0 0 6px;
+  inline-size: 7px;
+  block-size: 7px;
+  flex: 0 0 7px;
   border-radius: 1.5px;
 }
 
-/* Holdings architectural split grid */
+/* Holdings architectural split */
 .holdingsLayout {
   display: grid;
-  grid-template-columns: minmax(300px, 0.74fr) minmax(480px, 1.26fr);
+  grid-template-columns: minmax(300px, 0.72fr) minmax(480px, 1.28fr);
   gap: var(--space-5);
   align-items: start;
 }
@@ -526,8 +472,7 @@
   overflow: hidden;
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
-  background: var(--surface-raised);
-  box-shadow: var(--shadow-card);
+  background: var(--surface);
 }
 
 .allocationPanel {
@@ -546,19 +491,16 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--space-3);
-  min-block-size: 2.5rem;
-  padding: 0.375rem var(--space-4);
+  min-block-size: 2.75rem;
+  padding: 0.5rem var(--space-4);
   border-block-end: 1px solid var(--border);
   background: var(--surface-subtle);
 }
 
 .subPanelTitle {
   margin: 0;
-  font-family: var(--font-mono);
-  font-size: 0.65625rem;
+  font-size: var(--text-sm);
   font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: var(--foreground);
 }
 
@@ -566,30 +508,30 @@
   position: relative;
   display: flex;
   align-items: center;
-  inline-size: 14.25rem;
+  inline-size: 15rem;
   max-inline-size: 100%;
 }
 
 .searchIcon {
   position: absolute;
-  inset-inline-start: 9px;
-  inline-size: 13px;
-  block-size: 13px;
+  inset-inline-start: 10px;
+  inline-size: 14px;
+  block-size: 14px;
   color: var(--subtle-foreground);
   pointer-events: none;
 }
 
 .searchInput {
   inline-size: 100%;
-  min-block-size: 2rem;
+  min-block-size: 2.125rem;
   padding-block: 0.25rem;
-  padding-inline: 1.75rem 1.875rem;
+  padding-inline: 1.875rem 1.875rem;
   border: 1px solid var(--border-strong);
-  border-radius: var(--radius-xs);
-  background: var(--surface-subtle);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
   color: var(--foreground);
-  font-size: 0.75rem;
-  transition: border-color var(--duration-fast) var(--ease-out), background-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out);
+  font-size: var(--text-sm);
+  transition: border-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out);
 }
 
 .searchInput::-webkit-search-cancel-button {
@@ -603,13 +545,12 @@
 
 .searchInput:focus {
   border-color: var(--accent);
-  background: var(--surface);
   box-shadow: 0 0 0 3px var(--accent-soft);
 }
 
 .clearButton {
   position: absolute;
-  inset-inline-end: 3px;
+  inset-inline-end: 4px;
   min-inline-size: 24px;
   min-block-size: 24px;
   display: grid;
@@ -619,7 +560,7 @@
   border-radius: var(--radius-xs);
   background: transparent;
   color: var(--muted-foreground);
-  font-size: 0.875rem;
+  font-size: var(--text-body);
   line-height: 1;
   cursor: pointer;
 }
@@ -645,12 +586,12 @@
   gap: var(--space-2);
   inline-size: 100%;
   min-inline-size: 0;
-  min-block-size: 1.75rem;
+  min-block-size: 1.875rem;
   padding: 0.3125rem 0.375rem;
   border: 0;
   border-radius: var(--radius-xs);
   background: transparent;
-  font-size: 0.75rem;
+  font-size: var(--text-sm);
   text-align: start;
   cursor: pointer;
   transition: background-color var(--duration-fast) var(--ease-out);
@@ -678,22 +619,20 @@
   inline-size: 8px;
   block-size: 8px;
   flex: 0 0 8px;
-  border-radius: 1px;
+  border-radius: 1.5px;
 }
 
 .legendText {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  font-family: var(--font-mono);
-  font-size: 0.71875rem;
+  font-size: var(--text-sm);
   font-weight: 600;
 }
 
 .legendValue {
   flex: 0 0 auto;
-  font-family: var(--font-mono);
-  font-size: 0.6875rem;
+  font-size: var(--text-sm);
   font-variant-numeric: tabular-nums;
   color: var(--foreground);
 }
@@ -703,16 +642,16 @@
   inline-size: 100%;
   overflow-x: auto;
   background:
-    linear-gradient(to right, var(--surface-raised) 30%, transparent) left center / 2rem 100% no-repeat local,
-    linear-gradient(to left, var(--surface-raised) 30%, transparent) right center / 2rem 100% no-repeat local,
+    linear-gradient(to right, var(--surface) 30%, transparent) left center / 2rem 100% no-repeat local,
+    linear-gradient(to left, var(--surface) 30%, transparent) right center / 2rem 100% no-repeat local,
     radial-gradient(farthest-side at 0 50%, var(--shadow-edge), transparent) left center / 0.75rem 100% no-repeat scroll,
     radial-gradient(farthest-side at 100% 50%, var(--shadow-edge), transparent) right center / 0.75rem 100% no-repeat scroll,
-    var(--surface-raised);
+    var(--surface);
 }
 
 .customTable {
   inline-size: 100%;
-  min-inline-size: 500px;
+  min-inline-size: 520px;
   border-collapse: separate;
   border-spacing: 0;
   color: var(--foreground);
@@ -729,21 +668,17 @@
 }
 
 .customTable thead th {
-  min-block-size: 2.25rem;
+  min-block-size: 2.5rem;
   padding: 0 var(--space-4);
   border-block-end: 1px solid var(--border);
-  background: var(--surface-muted);
+  background: var(--surface-subtle);
   color: var(--muted-foreground);
-  font-family: var(--font-mono);
-  font-size: 0.65625rem;
+  font-size: var(--text-sm);
   font-weight: 600;
-  letter-spacing: 0.06em;
   text-align: start;
-  text-transform: uppercase;
   white-space: nowrap;
 }
 
-/* Drop cell padding only when a sortable button fills the cell */
 .customTable thead th:has(> button) {
   padding: 0;
 }
@@ -755,10 +690,10 @@
 
 .customTable tbody th,
 .customTable tbody td {
-  min-block-size: 2.875rem;
-  padding: 0.625rem var(--space-4);
+  min-block-size: 3rem;
+  padding: 0.6875rem var(--space-4);
   border-block-end: 1px solid var(--border);
-  font-size: 0.8125rem;
+  font-size: var(--text-body);
   vertical-align: middle;
 }
 
@@ -766,7 +701,7 @@
   position: sticky;
   inset-inline-start: 0;
   z-index: 1;
-  background: var(--surface-raised);
+  background: var(--surface);
   text-align: start;
 }
 
@@ -795,14 +730,12 @@
   align-items: center;
   gap: 5px;
   inline-size: 100%;
-  min-block-size: 2.375rem;
+  min-block-size: 2.5rem;
   padding: 0 var(--space-4);
   border: 0;
   background: transparent;
   color: inherit;
   font: inherit;
-  text-transform: inherit;
-  letter-spacing: inherit;
   cursor: pointer;
   transition: color var(--duration-fast) var(--ease-out);
 }
@@ -824,7 +757,7 @@
 
 .sortArrowAsc,
 .sortArrowDesc {
-  opacity: 0.28;
+  opacity: 0.3;
   transition: opacity var(--duration-fast) var(--ease-out), stroke var(--duration-fast) var(--ease-out);
 }
 
@@ -836,8 +769,8 @@
 }
 
 .symbolCell {
-  font-family: var(--font-mono);
   font-weight: 600;
+  font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
 
@@ -864,8 +797,8 @@
 }
 
 .symbolArrow {
-  font-size: 0.625rem;
-  opacity: 0.5;
+  font-size: var(--text-sm);
+  opacity: 0.45;
   transition: opacity var(--duration-fast) var(--ease-out);
 }
 
@@ -887,12 +820,12 @@
 .currencyDot {
   inline-size: 8px;
   block-size: 8px;
-  border-radius: 1px;
+  border-radius: 1.5px;
   flex-shrink: 0;
 }
 
 .nameCell {
-  max-inline-size: 240px;
+  max-inline-size: 260px;
   overflow: hidden;
   color: var(--muted-foreground);
   text-overflow: ellipsis;
@@ -900,9 +833,8 @@
 }
 
 .numberCell {
-  font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
-  font-size: 0.78125rem;
+  font-size: var(--text-sm);
 }
 
 .positive {
@@ -913,15 +845,15 @@
   color: var(--negative);
 }
 
+/* Genuine semantic status cell inside data table */
 .returnPill {
   display: inline-block;
-  min-inline-size: 4.5rem;
-  padding: 0.125rem 0.4375rem;
+  min-inline-size: 4.75rem;
+  padding: 0.125rem 0.5rem;
   border: 1px solid transparent;
   border-radius: var(--radius-xs);
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 500;
+  font-size: var(--text-sm);
+  font-weight: 600;
   text-align: end;
   font-variant-numeric: tabular-nums;
 }
@@ -946,7 +878,7 @@
 }
 
 .allocationValue {
-  min-inline-size: 3rem;
+  min-inline-size: 3.25rem;
   text-align: end;
 }
 
@@ -970,18 +902,20 @@
   padding: var(--space-8) var(--space-4);
   text-align: center;
   color: var(--muted-foreground);
-  font-size: 0.8125rem;
+  font-size: var(--text-body);
 }
 
-/* Research report with architectural sticky TOC */
+/* Research report broadsheet layout */
 .researchReport {
-  max-inline-size: 1180px;
-  margin-inline: auto;
+  padding: var(--space-6) var(--space-8);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
 }
 
 .researchHeader {
   display: flex;
-  align-items: flex-start;
+  align-items: flex-end;
   justify-content: space-between;
   gap: var(--space-6);
   padding-block-end: var(--space-6);
@@ -990,53 +924,48 @@
 
 .researchTitle {
   max-inline-size: 720px;
-  margin: var(--space-2) 0 0;
+  margin: 0;
   font-family: var(--font-serif);
-  font-size: clamp(1.5rem, 1.05rem + 1.5vw, 2.125rem);
+  font-size: clamp(1.75rem, 1.25rem + 1.6vw, 2.5rem);
   font-weight: 500;
   letter-spacing: -0.025em;
-  line-height: 1.15;
+  line-height: 1.12;
 }
 
 .researchDescription {
   max-inline-size: 65ch;
-  margin: var(--space-2) 0 0;
+  margin: var(--space-3) 0 0;
   color: var(--muted-foreground);
-  font-size: 0.84375rem;
+  font-size: var(--text-body);
+  line-height: 1.65;
   text-wrap: pretty;
 }
 
 .researchMeta {
-  min-inline-size: 11rem;
-  padding: var(--space-3) var(--space-4);
-  border: 1px solid var(--border);
-  border-inline-start: 2px solid var(--accent);
-  border-radius: var(--radius-xs);
-  background: var(--surface-subtle);
-  color: var(--subtle-foreground);
-  font-family: var(--font-mono);
-  font-size: 0.65625rem;
-  line-height: 1.5;
-  text-transform: uppercase;
+  min-inline-size: 11.5rem;
+  padding-inline-start: var(--space-5);
+  border-inline-start: 1px solid var(--border-strong);
+  color: var(--muted-foreground);
+  font-size: var(--text-sm);
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
 }
 
 .researchMeta strong {
   display: block;
   margin-block-start: 2px;
   color: var(--foreground);
-  font-size: 0.75rem;
+  font-size: var(--text-body);
   font-weight: 600;
-  text-transform: none;
 }
 
 .researchGrid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 240px;
-  gap: var(--space-8);
+  grid-template-columns: minmax(0, 1fr) 248px;
+  gap: var(--space-10);
   align-items: start;
 }
 
-/* Mobile TOC disclosure with smooth intrinsic-size animation */
 .mobileToc {
   display: none;
   margin-block-start: var(--space-5);
@@ -1050,13 +979,10 @@
   display: flex;
   align-items: center;
   gap: 0.5ch;
-  min-block-size: 2.5rem;
+  min-block-size: 2.625rem;
   padding: 0.625rem var(--space-4);
-  font-family: var(--font-mono);
-  font-size: 0.65625rem;
+  font-size: var(--text-sm);
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
   color: var(--foreground);
   cursor: pointer;
 }
@@ -1067,8 +993,8 @@
 
 .mobileToc summary::before {
   content: "";
-  inline-size: 0.75em;
-  block-size: 0.75em;
+  inline-size: 0.65em;
+  block-size: 0.65em;
   flex-shrink: 0;
   border-inline-end: 1.5px solid currentColor;
   border-block-end: 1.5px solid currentColor;
@@ -1116,27 +1042,23 @@
   gap: 4px;
 }
 
+/* Hairline borderless TOC column */
 .researchToc {
   position: sticky;
-  inset-block-start: calc(var(--navbar-height) + 1.25rem);
-  margin-block-start: var(--space-8);
-  padding: var(--space-4);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  background: var(--surface-subtle);
-  max-block-size: calc(100vh - var(--navbar-height) - 2.75rem);
-  max-block-size: calc(100dvh - var(--navbar-height) - 2.75rem);
+  inset-block-start: calc(var(--navbar-height) + 1.5rem);
+  margin-block-start: var(--space-6);
+  padding-inline-start: var(--space-4);
+  border-inline-start: 1px solid var(--border);
+  max-block-size: calc(100vh - var(--navbar-height) - 3rem);
+  max-block-size: calc(100dvh - var(--navbar-height) - 3rem);
   overflow-y: auto;
 }
 
 .tocTitle {
   margin: 0 0 var(--space-3);
-  color: var(--subtle-foreground);
-  font-family: var(--font-mono);
-  font-size: 0.65625rem;
+  color: var(--foreground);
+  font-size: var(--text-sm);
   font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
 }
 
 .tocList {
@@ -1150,10 +1072,10 @@
 
 .tocLink {
   display: block;
-  padding: 0.3125rem 0.5rem;
+  padding: 0.375rem 0.625rem;
   border-inline-start: 2px solid transparent;
   color: var(--muted-foreground);
-  font-size: 0.75rem;
+  font-size: var(--text-sm);
   line-height: 1.45;
   transition: color var(--duration-fast) var(--ease-out), border-color var(--duration-fast) var(--ease-out), background-color var(--duration-fast) var(--ease-out);
 }
@@ -1166,17 +1088,17 @@
 .tocLink[aria-current="true"] {
   color: var(--foreground);
   border-inline-start-color: var(--accent);
-  background: var(--surface-muted);
+  background: var(--surface-subtle);
   font-weight: 600;
 }
 
 .reportBody {
   min-inline-size: 0;
-  max-inline-size: 72ch;
+  max-inline-size: 65ch;
   padding-block: var(--space-6);
   color: var(--foreground);
-  font-size: 0.90625rem;
-  line-height: 1.8;
+  font-size: var(--text-body);
+  line-height: 1.75;
   overflow-wrap: anywhere;
 }
 
@@ -1199,21 +1121,18 @@
   scroll-margin-top: calc(var(--navbar-height) + 1.5rem);
 }
 
-.reportBody h1 {
-  margin: 0 0 var(--space-5);
-  font-size: 1.5625rem;
-}
-
+.reportBody h1,
 .reportBody h2 {
   margin: var(--space-10) 0 var(--space-4);
   padding-block-start: var(--space-5);
   border-block-start: 1px solid var(--border);
-  font-size: 1.25rem;
+  font-size: var(--text-heading);
 }
 
 .reportBody h3 {
   margin: var(--space-8) 0 var(--space-3);
-  font-size: 1.03125rem;
+  font-size: var(--text-body);
+  font-weight: 600;
 }
 
 .reportBody p,
@@ -1258,12 +1177,10 @@
 .reportBody blockquote {
   margin-inline-start: 0;
   padding: var(--space-4) var(--space-5);
-  border: 1px solid var(--border);
   border-inline-start: 3px solid var(--accent);
-  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
   background: var(--surface-subtle);
   color: var(--muted-foreground);
-  font-size: 0.84375rem;
+  font-size: var(--text-body);
 }
 
 .reportBody blockquote p:last-child {
@@ -1275,12 +1192,11 @@
   border: 1px solid var(--border);
   border-radius: var(--radius-xs);
   background: var(--surface-muted);
-  font-family: var(--font-mono);
-  font-size: 0.86em;
+  font-family: var(--font-code);
+  font-size: 0.875em;
   white-space: normal;
 }
 
-/* Preserve native table semantics while supporting horizontal scroll */
 .tableScroll {
   inline-size: 100%;
   overflow-x: auto;
@@ -1293,7 +1209,7 @@
   inline-size: 100%;
   border-collapse: separate;
   border-spacing: 0;
-  font-size: 0.78125rem;
+  font-size: var(--text-sm);
   font-variant-numeric: tabular-nums;
 }
 
@@ -1308,11 +1224,9 @@
 }
 
 .reportBody th {
-  background: var(--surface-muted);
-  color: var(--muted-foreground);
-  font-family: var(--font-mono);
-  font-size: 0.65625rem;
-  text-transform: uppercase;
+  background: var(--surface-subtle);
+  color: var(--foreground);
+  font-weight: 600;
 }
 
 .reportBody tbody tr:nth-child(even) td {
@@ -1458,8 +1372,7 @@ progress.loadingSpinner:indeterminate {
 .loadingLabel,
 .emptyDescription {
   color: var(--muted-foreground);
-  font-family: var(--font-mono);
-  font-size: 0.71875rem;
+  font-size: var(--text-sm);
 }
 
 .emptyIcon {
@@ -1475,7 +1388,7 @@ progress.loadingSpinner:indeterminate {
 
 .emptyTitle {
   margin: var(--space-1) 0 0;
-  font-size: 0.875rem;
+  font-size: var(--text-body);
   font-weight: 600;
 }
 
@@ -1530,23 +1443,21 @@ progress.loadingSpinner:indeterminate {
   }
 
   .summaryItem {
-    padding: 0.75rem var(--space-3);
-    gap: 4px;
+    padding: 0.875rem var(--space-4);
+    gap: 0.25rem;
   }
 
-  .summaryValue,
-  .summaryBadge {
-    font-size: 1.0625rem;
+  .summaryValueLead {
+    font-size: 1.375rem;
   }
 
-  .summaryBadge {
-    padding: 1px 6px;
+  .summaryValue {
+    font-size: 1.125rem;
   }
 
   .tabsBar {
     display: block;
     min-block-size: auto;
-    padding: 0;
   }
 
   .sectionMeta {
@@ -1554,19 +1465,18 @@ progress.loadingSpinner:indeterminate {
   }
 
   .navTabs {
-    min-block-size: 2.75rem;
+    min-block-size: 2.875rem;
     gap: 0.875rem;
-    padding-inline: var(--space-4);
   }
 
   .tabButton {
-    font-size: 0.78125rem;
-    gap: 5px;
+    font-size: var(--text-sm);
+    gap: 0.375rem;
   }
 
   .contentArea {
-    min-block-size: 25rem;
-    padding: var(--space-4);
+    min-block-size: 24rem;
+    padding-block-start: var(--space-5);
   }
 
   .panelHeader {
@@ -1597,11 +1507,7 @@ progress.loadingSpinner:indeterminate {
     flex-direction: column;
     align-items: flex-start;
     gap: 2px;
-    padding: 0.5625rem var(--space-3);
-  }
-
-  .chartStatValue {
-    font-size: 0.71875rem;
+    padding: 0.625rem var(--space-3);
   }
 
   .chartContainer {
@@ -1620,28 +1526,23 @@ progress.loadingSpinner:indeterminate {
     inline-size: 100%;
   }
 
+  .researchReport {
+    padding: var(--space-5) var(--space-4);
+  }
+
   .researchHeader {
     flex-direction: column;
+    align-items: flex-start;
     gap: var(--space-4);
   }
 
   .researchMeta {
-    inline-size: 100%;
+    padding-inline-start: 0;
+    border-inline-start: 0;
   }
 
   .reportBody {
     padding-block: var(--space-5) var(--space-4);
-    font-size: 0.875rem;
-  }
-
-  .reportBody h1 {
-    font-size: 1.3125rem;
-    line-height: 1.35;
-  }
-
-  .reportBody h2 {
-    margin-block-start: var(--space-8);
-    font-size: 1.125rem;
   }
 
   .reportBody blockquote {
@@ -1654,13 +1555,16 @@ progress.loadingSpinner:indeterminate {
     inline-size: min(100% - 1.5rem, 1320px);
   }
 
-  .summaryValue,
-  .summaryBadge {
-    font-size: 0.96875rem;
+  .summaryItem {
+    padding: 0.75rem var(--space-3);
   }
 
-  .summarySub {
-    font-size: 0.625rem;
+  .summaryValueLead {
+    font-size: 1.25rem;
+  }
+
+  .summaryValue {
+    font-size: 1rem;
   }
 
   .tabCount {
@@ -1669,7 +1573,6 @@ progress.loadingSpinner:indeterminate {
 
   .rangeButton {
     padding-inline: 0.4375rem;
-    font-size: 0.65625rem;
   }
 }
 
@@ -1677,6 +1580,6 @@ progress.loadingSpinner:indeterminate {
   .rangeButton,
   .legendItem,
   .tocLink {
-    min-block-size: 2.25rem;
+    min-block-size: 2.375rem;
   }
 }

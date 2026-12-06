@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { echarts } from "../../lib/echarts";
-import { getChartTheme, getMonoFontFamily } from "../../lib/chartTheme";
+import { getChartFontFamily, getChartTheme } from "../../lib/chartTheme";
 import styles from "../../styles/Dashboard.module.css";
 
 const RANGES = [
@@ -9,7 +9,7 @@ const RANGES = [
   { id: "6M", label: "6M", days: 180 },
   { id: "YTD", label: "YTD", ytd: true },
   { id: "1Y", label: "1Y", days: 365 },
-  { id: "ALL", label: "ALL" },
+  { id: "ALL", label: "All" },
 ];
 
 function parseDate(value) {
@@ -88,7 +88,7 @@ export default function PerformanceChart({ data, darkMode }) {
   const theme = useMemo(() => getChartTheme(darkMode), [darkMode]);
 
   const option = useMemo(() => {
-    const monoFont = getMonoFontFamily();
+    const chartFont = getChartFontFamily();
     const reduceMotion = typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const crossesZero = Number.isFinite(stats.low) && Number.isFinite(stats.high) && stats.low < 0 && stats.high > 0;
     const lastPoint = visibleData.at(-1);
@@ -97,27 +97,27 @@ export default function PerformanceChart({ data, darkMode }) {
     return {
       animation: !reduceMotion,
       animationDuration: 360,
-      animationDurationUpdate: 260,
+      animationDurationUpdate: 240,
       animationEasing: "cubicOut",
       tooltip: {
         trigger: "axis",
         backgroundColor: theme.tooltip,
         borderColor: theme.border,
         borderWidth: 1,
-        borderRadius: 5,
-        padding: [10, 12],
-        extraCssText: `box-shadow: 0 8px 24px ${theme.shadow};`,
-        textStyle: { color: theme.foreground, fontFamily: monoFont, fontSize: 12 },
+        borderRadius: 6,
+        padding: [10, 14],
+        extraCssText: `box-shadow: 0 10px 26px ${theme.shadow}; font-variant-numeric: tabular-nums;`,
+        textStyle: { color: theme.foreground, fontFamily: chartFont, fontSize: 13 },
         formatter: (params) => {
           const point = params[0];
           const value = Number(point.value);
           const color = value >= 0 ? theme.positive : theme.negative;
           const sign = value >= 0 ? "+" : "";
           return [
-            `<div style="font-size:10px;letter-spacing:0.06em;color:${theme.subtle};margin-bottom:6px">${point.axisValue}</div>`,
-            `<div style="display:flex;align-items:center;justify-content:space-between;gap:16px">`,
-            `<span style="display:inline-flex;align-items:center;gap:6px;color:${theme.muted};font-size:11px"><span style="width:7px;height:7px;border-radius:999px;background:${theme.accent};display:inline-block"></span>Net return</span>`,
-            `<strong style="font-size:13px;font-weight:600;color:${color}">${sign}${value.toFixed(2)}%</strong>`,
+            `<div style="font-size:12px;color:${theme.subtle};margin-bottom:6px">${point.axisValue}</div>`,
+            `<div style="display:flex;align-items:center;justify-content:space-between;gap:18px">`,
+            `<span style="display:inline-flex;align-items:center;gap:6px;color:${theme.muted};font-size:13px"><span style="width:7px;height:7px;border-radius:999px;background:${theme.accent};display:inline-block"></span>Net return</span>`,
+            `<strong style="font-size:14px;font-weight:600;color:${color}">${sign}${value.toFixed(2)}%</strong>`,
             `</div>`,
           ].join("");
         },
@@ -126,7 +126,7 @@ export default function PerformanceChart({ data, darkMode }) {
           lineStyle: { color: theme.pointer, type: "dashed", width: 1 },
         },
       },
-      grid: { left: 16, right: 26, top: 24, bottom: 14, containLabel: true },
+      grid: { left: 14, right: 24, top: 24, bottom: 14, containLabel: true },
       xAxis: {
         type: "category",
         boundaryGap: false,
@@ -134,8 +134,8 @@ export default function PerformanceChart({ data, darkMode }) {
         axisTick: { show: false },
         axisLabel: {
           color: theme.muted,
-          fontFamily: monoFont,
-          fontSize: 10.5,
+          fontFamily: chartFont,
+          fontSize: 12,
           hideOverlap: true,
           alignMinLabel: "left",
           alignMaxLabel: "right",
@@ -149,8 +149,8 @@ export default function PerformanceChart({ data, darkMode }) {
         axisLabel: {
           formatter: (value) => `${value > 0 ? "+" : ""}${value}%`,
           color: theme.muted,
-          fontFamily: monoFont,
-          fontSize: 10.5,
+          fontFamily: chartFont,
+          fontSize: 12,
         },
         axisLine: { show: false },
         axisTick: { show: false },
@@ -196,8 +196,8 @@ export default function PerformanceChart({ data, darkMode }) {
                 position: "insideEndTop",
                 formatter: "0%",
                 color: theme.subtle,
-                fontFamily: monoFont,
-                fontSize: 10,
+                fontFamily: chartFont,
+                fontSize: 11,
                 distance: 4,
               },
               data: [{ yAxis: 0 }],
@@ -277,12 +277,12 @@ export default function PerformanceChart({ data, darkMode }) {
         </div>
       </div>
 
-      <div className={styles.chartFrame}>
+      <div className={styles.chartStage}>
         <div className={styles.chartStatsBar}>
           <div className={styles.chartStatItem}>
             <span className={styles.panelLabel}>Window</span>
             <span className={styles.chartStatValue}>
-              {visibleData[0]?.date} → {visibleData.at(-1)?.date}
+              {visibleData[0]?.date} to {visibleData.at(-1)?.date}
             </span>
           </div>
           <div className={styles.chartStatItem}>

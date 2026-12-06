@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useSyncExternalStore } from "react";
 
 const STORAGE_KEY = "portfolio-theme";
-const LIGHT_THEME_COLOR = "#eef2f6";
-const DARK_THEME_COLOR = "#070b12";
+const LIGHT_THEME_COLOR = "#f3f5f6";
+const DARK_THEME_COLOR = "#0b0f13";
 
 const listeners = new Set();
 
@@ -26,8 +26,7 @@ function getSystemDark() {
 
 function readClientTheme() {
   if (typeof window === "undefined") return false;
-  const domTheme = document.documentElement.dataset.theme;
-  if (domTheme === "dark" || domTheme === "light") return domTheme === "dark";
+  // Always read persisted storage first so hydration cannot be shadowed by a transient DOM write
   const stored = getStoredTheme();
   if (stored) return stored === "dark";
   return getSystemDark();
@@ -54,8 +53,6 @@ function subscribe(listener) {
 
   const mediaQuery = window.matchMedia("(prefers-color-scheme: dark)");
   const handleMediaChange = (event) => {
-    // Only follow system changes when no explicit override is stored;
-    // never retroactively delete a stored override when the OS happens to match it.
     if (!getStoredTheme()) {
       applyThemeToDom(event.matches, null);
       notifyListeners();
@@ -84,15 +81,13 @@ export function useTheme() {
   const darkMode = useSyncExternalStore(subscribe, readClientTheme, () => false);
 
   useEffect(() => {
-    applyThemeToDom(darkMode, getStoredTheme());
+    applyThemeToDom(readClientTheme(), getStoredTheme());
   }, [darkMode]);
 
   const toggleDarkMode = useCallback(() => {
     const nextDark = !readClientTheme();
     const targetScheme = nextDark ? "dark" : "light";
     const systemDark = getSystemDark();
-    // Two-state toggle: if the target matches the current OS preference,
-    // remove the stored override so the site returns to following the system.
     const nextStored = nextDark === systemDark ? null : targetScheme;
     try {
       if (nextStored) {

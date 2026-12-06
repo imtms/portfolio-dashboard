@@ -4,13 +4,12 @@
   z-index: 40;
   min-block-size: var(--navbar-height);
   border-block-end: 1px solid var(--border);
-  background: color-mix(in oklab, var(--surface) 88%, transparent);
+  background: color-mix(in oklab, var(--surface) 94%, transparent);
   box-shadow: var(--shadow-xs);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
 }
 
-/* Accessible skip link: hidden until focused or active */
 .skipLink:where(:not(:focus-within, :active)) {
   position: absolute;
   clip-path: inset(50%);
@@ -33,7 +32,7 @@
   border-radius: var(--radius-sm);
   background: var(--surface);
   color: var(--foreground);
-  font-size: 0.8125rem;
+  font-size: var(--text-sm);
   font-weight: 600;
   box-shadow: var(--shadow-sm);
   outline: 2px solid var(--accent);
@@ -46,7 +45,7 @@
   margin-inline: auto;
   display: flex;
   align-items: center;
-  gap: 2rem;
+  gap: 2.25rem;
 }
 
 .brand {
@@ -62,10 +61,9 @@
   position: relative;
   inline-size: 26px;
   block-size: 26px;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-xs);
   border: 1px solid var(--border-strong);
-  background: linear-gradient(180deg, var(--surface) 0%, var(--surface-muted) 100%);
-  box-shadow: var(--shadow-xs);
+  background: var(--surface-subtle);
   display: flex;
   align-items: flex-end;
   justify-content: center;
@@ -87,12 +85,12 @@
 
 .brandMark span:nth-child(1) {
   block-size: 5px;
-  opacity: 0.38;
+  opacity: 0.34;
 }
 
 .brandMark span:nth-child(2) {
   block-size: 9px;
-  opacity: 0.7;
+  opacity: 0.68;
 }
 
 .brandMark span:nth-child(3) {
@@ -100,32 +98,21 @@
   background: var(--accent);
 }
 
-.brandText b,
-.brandText small {
-  display: block;
-}
-
-.brandText b {
-  font-size: 0.84375rem;
+/* Editorial masthead wordmark: noticeably larger & stronger than nav links */
+.brandWordmark {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
   font-weight: 600;
-  letter-spacing: -0.02em;
-  line-height: 1.2;
-}
-
-.brandText small {
-  margin-block-start: 1px;
-  font-family: var(--font-mono);
-  font-size: 0.625rem;
-  color: var(--subtle-foreground);
-  text-transform: uppercase;
-  letter-spacing: 0.11em;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+  color: var(--foreground);
 }
 
 .productNav {
   align-self: stretch;
   display: flex;
   align-items: center;
-  gap: 1.375rem;
+  gap: 1.5rem;
   margin-inline-end: auto;
 }
 
@@ -137,7 +124,7 @@
   gap: 0.25rem;
   min-block-size: 2.25rem;
   color: var(--muted-foreground);
-  font-size: 0.8125rem;
+  font-size: var(--text-body);
   font-weight: 500;
   white-space: nowrap;
   transition: color var(--duration-fast) var(--ease-out);
@@ -152,7 +139,6 @@
   font-weight: 600;
 }
 
-/* Draw indicator with border instead of background so Forced Colors Mode preserves it */
 .productNav a[aria-current="page"]::after {
   content: "";
   position: absolute;
@@ -162,20 +148,20 @@
 }
 
 .externalArrow {
-  font-size: 0.625rem;
-  opacity: 0.48;
+  font-size: var(--text-sm);
+  opacity: 0.45;
   transition: opacity var(--duration-fast) var(--ease-out);
 }
 
 .productNav a:hover .externalArrow {
-  opacity: 0.88;
+  opacity: 0.9;
 }
 
 .navActions {
   margin-inline-start: auto;
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.625rem;
   flex-shrink: 0;
 }
 
@@ -187,19 +173,19 @@
 
 .accountIcon {
   position: absolute;
-  inset-inline-start: 9px;
+  inset-inline-start: 10px;
   z-index: 1;
-  inline-size: 13px;
-  block-size: 13px;
+  inline-size: 14px;
+  block-size: 14px;
   color: var(--subtle-foreground);
   pointer-events: none;
 }
 
 .accountSelect {
-  min-block-size: 2rem;
-  max-inline-size: 12.5rem;
+  min-block-size: 2.125rem;
+  max-inline-size: 13.5rem;
   padding-block: 0.25rem;
-  padding-inline: 1.75rem 1.75rem;
+  padding-inline: 1.875rem 1.75rem;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
   appearance: none;
@@ -211,16 +197,14 @@
   background-repeat: no-repeat;
   background-size: 4px 4px, 4px 4px;
   color: var(--foreground);
-  font-size: 0.75rem;
+  font-size: var(--text-sm);
   font-weight: 500;
   cursor: pointer;
   transition:
     border-color var(--duration-fast) var(--ease-out),
-    background-color var(--duration-fast) var(--ease-out),
-    box-shadow var(--duration-fast) var(--ease-out);
+    background-color var(--duration-fast) var(--ease-out);
 }
 
-/* Progressive enhancement: Branded Select Styling via appearance: base-select */
 @supports (appearance: base-select) {
   .accountSelect,
   .accountSelect::picker(select) {
@@ -231,7 +215,7 @@
     display: inline-flex;
     align-items: center;
     gap: 0.375rem;
-    padding-inline: 1.75rem 0.625rem;
+    padding-inline: 1.875rem 0.625rem;
     background-image: none;
   }
 
@@ -250,7 +234,7 @@
     color: var(--foreground);
     box-shadow: var(--shadow-sm);
     font-family: var(--font-sans);
-    font-size: 0.78125rem;
+    font-size: var(--text-sm);
   }
 
   .accountSelect option {
@@ -276,7 +260,7 @@
 
   .accountSelect option::checkmark {
     color: var(--accent);
-    font-size: 0.75rem;
+    font-size: var(--text-sm);
   }
 }
 
@@ -284,7 +268,6 @@
 .iconButton:hover:not(:disabled) {
   border-color: var(--accent-border);
   background-color: var(--surface-subtle);
-  box-shadow: var(--shadow-xs);
 }
 
 .accountSelect:focus-visible,
@@ -295,41 +278,25 @@
   outline-offset: 2px;
 }
 
+/* Plain typographic sync status — no synthetic pulsing dots or decorative capsules */
 .statusText {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4375rem;
-  min-block-size: 1.625rem;
-  padding: 0.125rem 0.625rem;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  background: var(--surface-subtle);
+  padding-inline: 0.25rem;
   color: var(--muted-foreground);
-  font-family: var(--font-mono);
-  font-size: 0.65625rem;
+  font-size: var(--text-sm);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
 
-.statusDot {
-  inline-size: 6px;
-  block-size: 6px;
-  border-radius: 999px;
-  background: var(--positive);
-  box-shadow: 0 0 0 3px var(--positive-soft);
-  flex-shrink: 0;
-}
-
-.statusDotStale {
-  background: var(--warning);
-  box-shadow: 0 0 0 3px var(--warning-soft);
+.statusTextStale {
+  color: var(--warning);
+  font-weight: 500;
 }
 
 .iconButton {
   display: inline-grid;
   place-items: center;
-  min-inline-size: 2rem;
-  min-block-size: 2rem;
+  min-inline-size: 2.125rem;
+  min-block-size: 2.125rem;
   padding: 0.375rem;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
@@ -339,8 +306,7 @@
   transition:
     color var(--duration-fast) var(--ease-out),
     border-color var(--duration-fast) var(--ease-out),
-    background-color var(--duration-fast) var(--ease-out),
-    box-shadow var(--duration-fast) var(--ease-out);
+    background-color var(--duration-fast) var(--ease-out);
 }
 
 .iconButton:hover:not(:disabled) {
@@ -348,14 +314,13 @@
 }
 
 .iconButton svg {
-  inline-size: 15px;
-  block-size: 15px;
+  inline-size: 16px;
+  block-size: 16px;
   fill: none;
   stroke: currentColor;
   stroke-width: 1.7;
 }
 
-/* CSS-driven theme icon swap prevents SSR/CSR hydration mismatch and first-paint flash */
 .themeIconSun {
   display: none;
 }
@@ -389,19 +354,18 @@
   justify-content: center;
   gap: 0.375rem;
   padding-block: 0.25rem;
-  padding-inline: 0.6875rem;
+  padding-inline: 0.75rem;
 }
 
 .refreshButton svg {
-  inline-size: 13px;
-  block-size: 13px;
+  inline-size: 14px;
+  block-size: 14px;
   flex-shrink: 0;
 }
 
 .refreshLabel {
-  min-inline-size: 3.5rem;
-  font-family: var(--font-mono);
-  font-size: 0.6875rem;
+  min-inline-size: 3.25rem;
+  font-size: var(--text-sm);
   font-weight: 500;
   text-align: start;
   color: var(--foreground);
@@ -437,12 +401,6 @@
 }
 
 @media (forced-colors: active) {
-  .statusDot {
-    background: CanvasText;
-    border: 1px solid CanvasText;
-    box-shadow: none;
-  }
-
   .productNav a[aria-current="page"]::after {
     border-block-end-color: Highlight;
   }
@@ -454,7 +412,7 @@
   }
 
   .topbarInner {
-    gap: 1.25rem;
+    gap: 1.5rem;
   }
 }
 
@@ -464,20 +422,20 @@
   }
 
   .topbarInner {
-    min-block-size: 54px;
+    min-block-size: 56px;
     gap: 0 1rem;
     flex-wrap: wrap;
   }
 
   .brand {
-    min-block-size: 54px;
+    min-block-size: 56px;
   }
 
   .productNav {
     order: 3;
     inline-size: 100%;
-    min-block-size: 40px;
-    gap: 1.125rem;
+    min-block-size: 42px;
+    gap: 1.25rem;
     border-block-start: 1px solid var(--border);
     overflow-x: auto;
     scrollbar-width: none;
@@ -498,7 +456,7 @@
   }
 
   .navActions {
-    min-block-size: 54px;
+    min-block-size: 56px;
   }
 
   .refreshLabel {
@@ -506,7 +464,7 @@
   }
 
   .refreshButton {
-    min-inline-size: 2rem;
+    min-inline-size: 2.125rem;
     padding-inline: 0.375rem;
   }
 }
@@ -516,39 +474,38 @@
     inline-size: min(100% - 2rem, 1320px);
   }
 
-  .brandText small {
-    display: none;
+  .brandWordmark {
+    font-size: 1.125rem;
   }
 
   .accountSelect {
-    inline-size: 7.5rem;
-    padding-inline: 1.625rem 1.5rem;
-    font-size: 0.71875rem;
+    inline-size: 7.75rem;
+    padding-inline: 1.75rem 1.5rem;
   }
 
   @supports (appearance: base-select) {
     .accountSelect {
-      padding-inline: 1.625rem 0.5rem;
+      padding-inline: 1.75rem 0.5rem;
     }
   }
 
   .productNav a {
-    font-size: 0.78125rem;
+    font-size: var(--text-sm);
   }
 }
 
 @media (max-width: 440px) {
   .topbarInner {
     inline-size: min(100% - 1.5rem, 1320px);
-    gap: 0 0.375rem;
+    gap: 0 0.5rem;
   }
 
   .brand {
     gap: 0.4375rem;
   }
 
-  .brandText b {
-    font-size: 0.78125rem;
+  .brandWordmark {
+    font-size: 1rem;
   }
 
   .navActions {
@@ -560,10 +517,9 @@
   }
 
   .accountSelect {
-    inline-size: 7rem;
+    inline-size: 7.25rem;
     padding-inline: 0.5625rem 1.25rem;
     background-position: calc(100% - 10px) 50%, calc(100% - 6px) 50%;
-    font-size: 0.71875rem;
   }
 
   @supports (appearance: base-select) {
@@ -573,16 +529,19 @@
   }
 
   .iconButton {
-    min-inline-size: 1.875rem;
-    min-block-size: 1.875rem;
+    min-inline-size: 2rem;
+    min-block-size: 2rem;
   }
 }
 
 @media (max-width: 360px) {
+  .brandMark {
+    display: none;
+  }
+
   .accountSelect {
-    inline-size: 5.875rem;
+    inline-size: 6.25rem;
     padding-inline: 0.4375rem 1.125rem;
-    font-size: 0.6875rem;
   }
 
   @supports (appearance: base-select) {

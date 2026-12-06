@@ -1,6 +1,6 @@
 import "../styles/globals.css";
 import Head from "next/head";
-import { Inter, JetBrains_Mono, Newsreader } from "next/font/google";
+import { Inter, Newsreader } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 
 const inter = Inter({
@@ -14,12 +14,6 @@ const newsreader = Newsreader({
   display: "swap",
 });
 
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-});
-
 export default function MyApp({ Component, pageProps }) {
   return (
     <>
@@ -30,7 +24,6 @@ export default function MyApp({ Component, pageProps }) {
         :root {
           --font-inter: ${inter.style.fontFamily};
           --font-newsreader: ${newsreader.style.fontFamily};
-          --font-jetbrains-mono: ${jetbrainsMono.style.fontFamily};
         }
       `}</style>
       <Component {...pageProps} />

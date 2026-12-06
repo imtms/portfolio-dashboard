@@ -54,10 +54,7 @@ export default function Navbar({
             <span />
             <span />
           </span>
-          <span className={styles.brandText}>
-            <b>TMs Portfolio</b>
-            <small>Wealth console</small>
-          </span>
+          <span className={styles.brandWordmark}>TMs Portfolio</span>
         </Link>
 
         <nav className={styles.productNav} aria-label="Primary">
@@ -101,8 +98,7 @@ export default function Navbar({
           {onRefresh && (
             <>
               {updatedAt && (
-                <span className={styles.statusText}>
-                  <span className={`${styles.statusDot} ${isStale ? styles.statusDotStale : ""}`} aria-hidden="true" />
+                <span className={`${styles.statusText} ${isStale ? styles.statusTextStale : ""}`}>
                   <time dateTime={updatedAt} title={`Last successful refresh: ${new Date(updatedAt).toLocaleString()}`}>
                     {isStale ? "Cached" : "Updated"} {new Date(updatedAt).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", hour12: false })}
                   </time>

@@ -17,7 +17,6 @@ function ReadingProgress({ slug }) {
   const fillRef = useRef(null);
 
   useEffect(() => {
-    // Prefer native CSS Scroll-Driven Animations (animation-timeline: scroll()) when supported
     if (typeof CSS !== "undefined" && CSS.supports("animation-timeline", "scroll()")) {
       return undefined;
     }
@@ -137,30 +136,30 @@ export default function Article({ article }) {
       <ReadingProgress slug={article.slug} />
 
       <main className={styles.articleShellLayout} id="top">
-        <Link href="/articles" className={styles.backLink}>← 返回文章时间轴</Link>
+        <Link href="/articles" className={styles.backLink}>← 返回分析文章</Link>
 
         <div className={hasToc ? styles.articleBodyGrid : styles.articleBodyGridSingle}>
           <div className={styles.articleMain}>
             <article>
               <header className={styles.articleHeader}>
-                <div className={styles.articleKicker}>
+                <h1 id="main-content" tabIndex={-1}>{article.title}</h1>
+                <div className={styles.articleByline}>
                   <span>{siteName}</span>
-                  <span>·</span>
+                  <span aria-hidden="true">·</span>
                   <time dateTime={article.date}>{formatDate(article.date)}</time>
-                  <span>·</span>
+                  <span aria-hidden="true">·</span>
                   <span>{article.readingMinutes} 分钟阅读</span>
                   {article.updated && article.updated !== article.date && (
                     <>
-                      <span>·</span>
+                      <span aria-hidden="true">·</span>
                       <span>更新于 <time dateTime={article.updated}>{formatDate(article.updated)}</time></span>
                     </>
                   )}
                 </div>
-                <h1 id="main-content" tabIndex={-1}>{article.title}</h1>
                 <p>{article.summary}</p>
                 {article.tags.length > 0 && (
-                  <div className={styles.tags}>
-                    {article.tags.map((tag) => <span key={tag}>{tag}</span>)}
+                  <div className={styles.articleTopics}>
+                    {article.tags.join(" · ")}
                   </div>
                 )}
               </header>
@@ -194,11 +193,8 @@ export default function Article({ article }) {
             </article>
 
             <footer className={styles.articleFooter}>
-              <span>END OF NOTE</span>
-              <div className={styles.articleFooterActions}>
-                <a href="#top">回到顶部 ↑</a>
-                <Link href="/articles">浏览全部文章 →</Link>
-              </div>
+              <a href="#top">回到顶部 ↑</a>
+              <Link href="/articles">浏览全部文章 →</Link>
             </footer>
           </div>
 

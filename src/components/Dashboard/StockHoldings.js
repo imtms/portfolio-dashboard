@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import { echarts } from "../../lib/echarts";
-import { getChartTheme, getMonoFontFamily } from "../../lib/chartTheme";
+import { getChartFontFamily, getChartTheme } from "../../lib/chartTheme";
 import SortHeader from "./TableSortHeader";
 import styles from "../../styles/Dashboard.module.css";
 
@@ -109,36 +109,36 @@ export default function StockHoldings({ holdings, darkMode }) {
     }
     return {
       primary: `${holdings.length}`,
-      secondary: "POSITIONS",
+      secondary: "Positions",
       color: null,
     };
   }, [activeRowSymbol, activeSliceKey, holdings, chartData, sliceLookup, theme.other]);
 
   const option = useMemo(() => {
-    const monoFont = getMonoFontFamily();
+    const chartFont = getChartFontFamily();
     const reduceMotion = typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     return {
       animation: !reduceMotion,
       animationDuration: 360,
-      animationDurationUpdate: 260,
+      animationDurationUpdate: 240,
       tooltip: {
         trigger: "item",
         backgroundColor: theme.tooltip,
         borderColor: theme.border,
         borderWidth: 1,
-        borderRadius: 5,
+        borderRadius: 6,
         padding: [8, 12],
-        extraCssText: `box-shadow: 0 8px 24px ${theme.shadow};`,
-        textStyle: { color: theme.foreground, fontFamily: monoFont, fontSize: 12 },
+        extraCssText: `box-shadow: 0 10px 26px ${theme.shadow}; font-variant-numeric: tabular-nums;`,
+        textStyle: { color: theme.foreground, fontFamily: chartFont, fontSize: 13 },
         formatter: ({ name, value, color }) => (
           `<div style="display:flex;align-items:center;gap:7px;margin-bottom:3px"><span style="width:7px;height:7px;border-radius:1.5px;background:${color};display:inline-block"></span><strong>${name}</strong></div>`
-          + `<span style="color:${theme.muted};font-size:11px">${Number(value).toFixed(2)}% weight</span>`
+          + `<span style="color:${theme.muted};font-size:12px">${Number(value).toFixed(2)}% weight</span>`
         ),
       },
       series: [{
         name: "Stock allocation",
         type: "pie",
-        radius: ["62%", "82%"],
+        radius: ["63%", "83%"],
         center: ["50%", "50%"],
         minAngle: 2,
         padAngle: 2,
@@ -362,7 +362,7 @@ export default function StockHoldings({ holdings, darkMode }) {
                               href={getAnalysisUrl(holding.symbol)}
                               target="_blank"
                               rel="noopener noreferrer"
-                              aria-label={`${holding.symbol} — Analyze on Xiheng`}
+                              aria-label={`Analyze ${holding.symbol} on Xiheng`}
                             >
                               {holding.symbol}
                               <span className={styles.symbolArrow} aria-hidden="true">↗</span>

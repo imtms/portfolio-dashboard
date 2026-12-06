@@ -10,7 +10,7 @@ const themeInitScript = `
     var cs = document.querySelector('meta[name="color-scheme"]');
     if (cs) cs.content = hasStored ? stored : "light dark";
     var tc = document.querySelector('meta[name="theme-color"]');
-    if (tc) tc.content = dark ? "#070b12" : "#eef2f6";
+    if (tc) tc.content = dark ? "#0b0f13" : "#f3f5f6";
   } catch (e) {}
 })();
 `;
@@ -20,7 +20,7 @@ export default function Document({ __NEXT_DATA__ }) {
     <Html lang={__NEXT_DATA__.page.startsWith("/articles") ? "zh-CN" : "en"}>
       <Head>
         <meta name="color-scheme" content="light dark" />
-        <meta name="theme-color" content="#eef2f6" />
+        <meta name="theme-color" content="#f3f5f6" />
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </Head>
       <body>

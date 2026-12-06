@@ -42,15 +42,14 @@ export default function Articles({ articles }) {
     <ArticleShell>
       <SeoHead title="分析文章 | TMs Portfolio" description="按时间整理的投资分析、财报复盘与组合研究文章。" path="/articles" />
       <main className={styles.page}>
-        <section className={styles.hero}>
-          <div>
-            <span className={styles.eyebrow}>INVESTMENT NOTEBOOK</span>
+        <section className={styles.masthead}>
+          <div className={styles.mastheadLead}>
             <h1 id="main-content" tabIndex={-1}>分析文章</h1>
-            <p>保存判断形成的过程。按发布时间倒序整理财报复盘、组合观察与长期研究。</p>
+            <p>按发布时间倒序整理财报复盘、估值模型与长期研究笔记。</p>
           </div>
           <div className={styles.archiveStat}>
-            <b>{String(articles.length).padStart(2, "0")}</b>
-            <span>published notes</span>
+            <b>{articles.length}</b>
+            <span>篇研究笔记</span>
           </div>
         </section>
 
@@ -78,17 +77,18 @@ export default function Articles({ articles }) {
                 )}
               </div>
               <span className={styles.filterCount} role="status">
-                {isFiltering ? `匹配 ${filteredArticles.length} / ${articles.length}` : ""}
+                {isFiltering ? `匹配 ${filteredArticles.length} / ${articles.length} 篇` : ""}
               </span>
             </div>
 
             {topTags.length > 0 && (
-              <div className={styles.tagFilters} role="group" aria-label="按标签筛选">
+              <div className={styles.tagStrip} role="radiogroup" aria-label="按主题筛选">
                 <button
                   type="button"
+                  role="radio"
+                  aria-checked={activeTag === ""}
                   onClick={() => setActiveTag("")}
-                  className={`${styles.tagButton} ${activeTag === "" ? styles.tagButtonActive : ""}`}
-                  aria-pressed={activeTag === ""}
+                  className={styles.tagTab}
                 >
                   全部
                 </button>
@@ -96,12 +96,13 @@ export default function Articles({ articles }) {
                   <button
                     key={tag}
                     type="button"
+                    role="radio"
+                    aria-checked={activeTag === tag}
                     onClick={() => setActiveTag((current) => (current === tag ? "" : tag))}
-                    className={`${styles.tagButton} ${activeTag === tag ? styles.tagButtonActive : ""}`}
-                    aria-pressed={activeTag === tag}
+                    className={styles.tagTab}
                   >
-                    {tag}
-                    <span className={styles.tagButtonCount}>{count}</span>
+                    <span>{tag}</span>
+                    <span className={styles.tagTabCount}>{count}</span>
                   </button>
                 ))}
               </div>
@@ -110,31 +111,33 @@ export default function Articles({ articles }) {
         )}
 
         {filteredArticles.length ? (
-          <section className={styles.timeline} aria-label="文章时间轴">
-            {filteredArticles.map((article, index) => (
-              <article className={styles.timelineEntry} key={article.slug}>
-                <div className={styles.timelineDate}>
+          <section className={styles.articleList} aria-label="文章时间轴">
+            {filteredArticles.map((article) => (
+              <article className={styles.articleRow} key={article.slug}>
+                <div className={styles.rowDate}>
                   <time dateTime={article.date}>{formatDate(article.date)}</time>
-                  <span>{String(filteredArticles.length - index).padStart(2, "0")}</span>
                 </div>
-                <span className={styles.timelineDot} aria-hidden="true" />
-                <Link href={`/articles/${article.slug}`} className={styles.articleCard}>
-                  <div className={styles.cardMeta}>
-                    <span>{article.readingMinutes} MIN READ</span>
-                    {article.tags.map((tag) => <em key={tag}>{tag}</em>)}
-                  </div>
+                <Link href={`/articles/${article.slug}`} className={styles.articleLink}>
                   <h2>{article.title}</h2>
                   <p>{article.summary}</p>
-                  <span className={styles.readMore}>阅读全文 <b aria-hidden="true">↗</b></span>
+                  <div className={styles.rowMeta}>
+                    <span>{article.readingMinutes} 分钟阅读</span>
+                    {article.tags.length > 0 && (
+                      <>
+                        <span aria-hidden="true">·</span>
+                        <span>{article.tags.join(" · ")}</span>
+                      </>
+                    )}
+                    <span className={styles.readMore}>阅读全文 <b aria-hidden="true">↗</b></span>
+                  </div>
                 </Link>
               </article>
             ))}
           </section>
         ) : articles.length > 0 ? (
           <section className={styles.emptyState}>
-            <span>NO MATCHES</span>
             <h2>没有找到匹配的文章</h2>
-            <p>试试换一个关键词或切换其他标签。</p>
+            <p>试试换一个关键词或切换其他主题。</p>
             <button
               type="button"
               className={styles.resetButton}
@@ -148,7 +151,6 @@ export default function Articles({ articles }) {
           </section>
         ) : (
           <section className={styles.emptyState}>
-            <span>NO NOTES YET</span>
             <h2>第一篇分析正在形成</h2>
             <p>在 content/articles 新建 Markdown 文件后，下一次构建会自动发布到这里。</p>
           </section>
