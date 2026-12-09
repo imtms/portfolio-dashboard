@@ -182,8 +182,8 @@ a { color: inherit; text-decoration: none; }
 .toc-link[aria-current="true"] { color: var(--foreground); border-inline-start-color: var(--accent); background: var(--surface-subtle); font-weight: 600; }
 
 .prose {
+  inline-size: 100%;
   min-inline-size: 0;
-  max-inline-size: 65ch;
   font-family: var(--font-sans);
   font-size: var(--text-body);
   line-height: 1.8;

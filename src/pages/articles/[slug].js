@@ -64,7 +64,7 @@ export default function Article({ article }) {
       <SeoHead title={`${article.title} | ${siteName}`} description={article.summary} path={path} type="article" publishedTime={article.date} modifiedTime={article.updated} structuredData={structuredData} />
       <ReadingProgress slug={article.slug} />
 
-      <main className={styles.articleShellLayout} id="top">
+      <main className={`${styles.articleShellLayout}${hasToc ? "" : ` ${styles.articleShellSingle}`}`} id="top">
         <Link href="/articles" className={styles.backLink}>← 返回分析文章</Link>
         <div className={hasToc ? styles.articleBodyGrid : styles.articleBodyGridSingle}>
           <div className={styles.articleMain}>

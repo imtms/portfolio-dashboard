@@ -121,8 +121,8 @@
 .researchReport { padding: var(--space-6) var(--space-8); border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface); }
 .researchHeader { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-6); padding-block-end: var(--space-6); border-block-end: 1px solid var(--border); }
 .researchTitle { max-inline-size: 720px; margin: 0; font-family: var(--font-serif); font-size: clamp(1.75rem, 1.25rem + 1.6vw, 2.5rem); font-weight: 500; letter-spacing: -0.025em; line-height: 1.12; }
-.researchDescription { max-inline-size: 65ch; margin: var(--space-3) 0 0; color: var(--muted-foreground); line-height: 1.65; text-wrap: pretty; }
-.researchMeta { min-inline-size: 11.5rem; padding-inline-start: var(--space-5); border-inline-start: 1px solid var(--border-strong); color: var(--muted-foreground); font-size: var(--text-sm); font-variant-numeric: tabular-nums; }
+.researchDescription { margin: var(--space-3) 0 0; color: var(--muted-foreground); line-height: 1.65; text-wrap: pretty; }
+.researchMeta { flex-shrink: 0; min-inline-size: 11.5rem; padding-inline-start: var(--space-5); border-inline-start: 1px solid var(--border-strong); color: var(--muted-foreground); font-size: var(--text-sm); font-variant-numeric: tabular-nums; }
 .researchMeta strong { display: block; margin-block-start: 2px; color: var(--foreground); font-size: var(--text-body); }
 .researchGrid { display: grid; grid-template-columns: minmax(0, 1fr) 248px; gap: var(--space-10); align-items: start; }
 .researchGrid :global(.prose) { padding-block: var(--space-6); }
