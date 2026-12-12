@@ -37,7 +37,7 @@ export default function Home() {
     return { current, peak, drawdown: Number.isFinite(current) && Number.isFinite(peak) ? current - peak : NaN, topHolding };
   }, [chart, stockHoldings]);
 
-  const tabCounts = { stockHoldings: stockHoldings.length || undefined, currencyHoldings: currencyHoldings.length || undefined, research: "5 Dec" };
+  const tabCounts = { stockHoldings: stockHoldings.length || undefined, currencyHoldings: currencyHoldings.length || undefined, research: "12 Dec" };
   const selectTab = (index, focus = false) => {
     setActiveTab(TABS[index].id);
     if (focus) tabRefs.current[index]?.focus();
