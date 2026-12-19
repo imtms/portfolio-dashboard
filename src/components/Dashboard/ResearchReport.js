@@ -11,11 +11,11 @@ export default function ResearchReport() {
       <header className={styles.researchHeader}>
         <div>
           <h2 className={styles.researchTitle}>Portfolio weekly research</h2>
-          <p className={styles.researchDescription}>7–12 Dec: FOMC 25 bps hike &amp; hawkish 2027 dots, NVIDIA Q3 10-Q &amp; $118B guarantees, Coinbase staking court win, and 10–11 Dec ETF NAVs across 13 holdings.</p>
+          <p className={styles.researchDescription}>14–19 Dec: ECB &amp; BoJ hikes (BoE hold), AstraZeneca $10.1B Rhythm deal, Omterra €2.7B Egypt win, AWS $525M patent reversal, and 18 Dec ETF NAVs across 13 holdings.</p>
         </div>
         <div className={styles.researchMeta}>
           <span>Cut-off</span>
-          <strong>2026-12-12 02:30 UTC</strong>
+          <strong>2026-12-19 04:05 UTC</strong>
         </div>
       </header>
       <MobileToc headings={headings} label="Jump to section" />
