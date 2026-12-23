@@ -2,8 +2,10 @@ import { useId, useMemo, useState } from "react";
 import Link from "next/link";
 import Navbar from "../../components/Layout/Navbar";
 import SeoHead from "../../components/Common/SeoHead";
+import ShareBar from "../../components/Common/ShareBar";
 import { useTheme } from "../../hooks/useTheme";
 import { getAllArticles } from "../../lib/articles";
+import { absoluteUrl, copyrightCurrentYear, copyrightOwner, defaultOgImage, siteName } from "../../lib/site";
 import styles from "../../styles/Articles.module.css";
 
 const formatDate = (date) => new Intl.DateTimeFormat("zh-CN", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" }).format(new Date(`${date}T00:00:00Z`));
@@ -26,16 +28,33 @@ export default function Articles({ articles }) {
   }, [articles, query, activeTag]);
 
   const isFiltering = Boolean(query.trim() || activeTag);
+  const pageTitle = `分析文章 | ${siteName}`;
+  const pageDesc = "按时间整理的投资分析、财报复盘与组合研究文章。";
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: pageTitle,
+    description: pageDesc,
+    url: absoluteUrl("/articles"),
+    image: absoluteUrl(defaultOgImage),
+    inLanguage: "zh-CN",
+    author: { "@type": "Person", name: copyrightOwner, url: absoluteUrl("/") },
+    copyrightHolder: { "@type": "Person", name: copyrightOwner, url: absoluteUrl("/") },
+    copyrightYear: copyrightCurrentYear,
+  };
 
   return (
     <>
       <Navbar activeSection="articles" darkMode={darkMode} toggleDarkMode={toggleDarkMode} />
-      <SeoHead title="分析文章 | TMs Portfolio" description="按时间整理的投资分析、财报复盘与组合研究文章。" path="/articles" />
+      <SeoHead title={pageTitle} description={pageDesc} path="/articles" structuredData={structuredData} />
       <main className={styles.page}>
         <section className={styles.masthead}>
           <div className={styles.mastheadLead}>
             <h1 id="main-content" tabIndex={-1}>分析文章</h1>
             <p>按发布时间倒序整理财报复盘、估值模型与长期研究笔记。</p>
+            <div style={{ marginBlockStart: "0.85rem" }}>
+              <ShareBar title={pageTitle} description={pageDesc} path="/articles" />
+            </div>
           </div>
           <div className={styles.archiveStat}><b>{articles.length}</b><span>篇研究笔记</span></div>
         </section>

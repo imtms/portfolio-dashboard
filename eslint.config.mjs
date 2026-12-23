@@ -2,7 +2,7 @@ import { defineConfig } from "eslint/config";
 import nextVitals from "eslint-config-next/core-web-vitals";
 
 const FORBIDDEN_PUBLIC_SECRETS =
-  "^NEXT_PUBLIC_(CRON_SECRET|ACCESS_TOKEN|AUTH_API_ENDPOINT|HOLDINGS_API_ENDPOINT|PERFORMANCE_API_ENDPOINT)$";
+  "^NEXT_PUBLIC_(CRON_SECRET|ACCESS_TOKEN|AUTH_API_ENDPOINT|HOLDINGS_API_ENDPOINT|PERFORMANCE_API_ENDPOINT|WECHAT_APP_SECRET)$";
 
 export default defineConfig([
   ...nextVitals,

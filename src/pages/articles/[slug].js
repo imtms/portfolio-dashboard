@@ -2,10 +2,12 @@ import { useEffect, useRef } from "react";
 import Link from "next/link";
 import Navbar from "../../components/Layout/Navbar";
 import SeoHead from "../../components/Common/SeoHead";
+import ShareBar from "../../components/Common/ShareBar";
+import ContentCopyright from "../../components/Common/ContentCopyright";
 import { DesktopToc, MarkdownBody, MobileToc, useActiveHeading, useMarkdownHeadings } from "../../components/Common/MarkdownTocView";
 import { useTheme } from "../../hooks/useTheme";
 import { getAllArticles, getArticleBySlug } from "../../lib/articles";
-import { absoluteUrl, siteName } from "../../lib/site";
+import { absoluteUrl, copyrightCurrentYear, copyrightOwner, defaultOgImage, defaultWeChatImage, siteName } from "../../lib/site";
 import styles from "../../styles/Articles.module.css";
 
 const formatDate = (date) => new Intl.DateTimeFormat("zh-CN", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" }).format(new Date(`${date}T00:00:00Z`));
@@ -41,7 +43,14 @@ export default function Article({ article }) {
   const headings = useMarkdownHeadings(article.content, 2, 3);
   const activeId = useActiveHeading(headings);
   const path = `/articles/${article.slug}`;
-  const publisher = { "@type": "Organization", name: siteName, url: absoluteUrl() };
+  const author = { "@type": "Person", name: copyrightOwner, url: absoluteUrl() };
+  const publisher = {
+    "@type": "Organization",
+    name: siteName,
+    url: absoluteUrl(),
+    logo: { "@type": "ImageObject", url: absoluteUrl(defaultWeChatImage) },
+  };
+  const copyrightYear = Number((article.updated || article.date || "").slice(0, 4)) || copyrightCurrentYear;
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -49,10 +58,13 @@ export default function Article({ article }) {
     mainEntityOfPage: { "@type": "WebPage", "@id": absoluteUrl(path) },
     headline: article.title,
     description: article.summary,
+    image: absoluteUrl(defaultOgImage),
     datePublished: article.date,
     ...(article.updated ? { dateModified: article.updated } : {}),
-    author: publisher,
+    author,
     publisher,
+    copyrightHolder: author,
+    copyrightYear,
     inLanguage: "zh-CN",
     keywords: article.tags,
   };
@@ -72,12 +84,15 @@ export default function Article({ article }) {
               <header className={styles.articleHeader}>
                 <h1 id="main-content" tabIndex={-1}>{article.title}</h1>
                 <div className={styles.articleByline}>
-                  <span>{siteName}</span><span aria-hidden="true">·</span>
+                  <span>{copyrightOwner} · {siteName}</span><span aria-hidden="true">·</span>
                   <time dateTime={article.date}>{formatDate(article.date)}</time><span aria-hidden="true">·</span>
                   <span>{article.readingMinutes} 分钟阅读</span>
                   {article.updated && article.updated !== article.date && (
                     <><span aria-hidden="true">·</span><span>更新于 <time dateTime={article.updated}>{formatDate(article.updated)}</time></span></>
                   )}
+                </div>
+                <div style={{ marginBlockStart: "0.75rem" }}>
+                  <ShareBar title={`${article.title} | ${siteName}`} description={article.summary} path={path} />
                 </div>
                 <p>{article.summary}</p>
                 {article.tags.length > 0 && <div className={styles.articleTopics}>{article.tags.join(" · ")}</div>}
@@ -86,6 +101,7 @@ export default function Article({ article }) {
               <div className={styles.articleDivider} />
               <MarkdownBody markdown={article.content} className={styles.markdown} minLevel={2} maxLevel={3} tableLabel="数据表格" />
             </article>
+            <ContentCopyright path={path} date={article.updated || article.date} kind="分析文章" />
             <footer className={styles.articleFooter}>
               <a href="#top">回到顶部 ↑</a>
               <Link href="/articles">浏览全部文章 →</Link>

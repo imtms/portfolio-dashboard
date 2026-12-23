@@ -2,10 +2,12 @@ import { useEffect, useRef } from "react";
 import Link from "next/link";
 import Navbar from "../../components/Layout/Navbar";
 import SeoHead from "../../components/Common/SeoHead";
+import ShareBar from "../../components/Common/ShareBar";
+import ContentCopyright from "../../components/Common/ContentCopyright";
 import { DesktopToc, MarkdownBody, MobileToc, useActiveHeading, useMarkdownHeadings } from "../../components/Common/MarkdownTocView";
 import { useTheme } from "../../hooks/useTheme";
 import { getAdjacentReports, getAllReports, getReportBySlug } from "../../lib/reports";
-import { absoluteUrl, siteName } from "../../lib/site";
+import { absoluteUrl, copyrightCurrentYear, copyrightOwner, defaultOgImage, defaultWeChatImage, siteName } from "../../lib/site";
 import styles from "../../styles/Reports.module.css";
 
 const formatDate = (date) =>
@@ -46,7 +48,14 @@ export default function ReportDetail({ report, prev, next }) {
   const headings = useMarkdownHeadings(report.content, 2, 3);
   const activeId = useActiveHeading(headings);
   const path = `/reports/${report.slug}`;
-  const publisher = { "@type": "Organization", name: siteName, url: absoluteUrl() };
+  const author = { "@type": "Person", name: copyrightOwner, url: absoluteUrl() };
+  const publisher = {
+    "@type": "Organization",
+    name: siteName,
+    url: absoluteUrl(),
+    logo: { "@type": "ImageObject", url: absoluteUrl(defaultWeChatImage) },
+  };
+  const copyrightYear = Number((report.updated || report.date || "").slice(0, 4)) || copyrightCurrentYear;
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -54,10 +63,13 @@ export default function ReportDetail({ report, prev, next }) {
     mainEntityOfPage: { "@type": "WebPage", "@id": absoluteUrl(path) },
     headline: report.title,
     description: report.summary,
+    image: absoluteUrl(defaultOgImage),
     datePublished: report.date,
     ...(report.updated ? { dateModified: report.updated } : {}),
-    author: publisher,
+    author,
     publisher,
+    copyrightHolder: author,
+    copyrightYear,
     inLanguage: "zh-CN",
     keywords: report.tags,
   };
@@ -97,12 +109,15 @@ export default function ReportDetail({ report, prev, next }) {
                 </div>
                 <h1 id="main-content" tabIndex={-1}>{report.title}</h1>
                 <div className={styles.reportByline}>
-                  <span>{siteName}</span><span aria-hidden="true">·</span>
+                  <span>{copyrightOwner} · {siteName}</span><span aria-hidden="true">·</span>
                   <time dateTime={report.date}>{formatDate(report.date)}</time><span aria-hidden="true">·</span>
                   <span>{report.readingMinutes} 分钟阅读</span>
                   {report.updated && report.updated !== report.date && (
                     <><span aria-hidden="true">·</span><span>更新于 <time dateTime={report.updated}>{formatDate(report.updated)}</time></span></>
                   )}
+                </div>
+                <div style={{ marginBlockStart: "0.75rem" }}>
+                  <ShareBar title={`${report.title} | ${siteName}`} description={report.summary} path={path} />
                 </div>
                 <p className={styles.reportSummaryLead}>{report.summary}</p>
                 {report.volumeOrder > 0 && (
@@ -135,6 +150,8 @@ export default function ReportDetail({ report, prev, next }) {
               <div className={styles.reportDivider} />
               <MarkdownBody markdown={report.content} className={styles.markdown} minLevel={2} maxLevel={3} tableLabel="研报数据表格" />
             </article>
+
+            <ContentCopyright path={path} date={report.updated || report.date} kind="研报" />
 
             {(prev || next) && (
               <nav className={styles.reportPager} aria-label="相邻研报导航">

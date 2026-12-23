@@ -5,7 +5,9 @@ import { useTheme } from "../hooks/useTheme";
 import Navbar from "../components/Layout/Navbar";
 import LoadingSpinner from "../components/Common/LoadingSpinner";
 import SeoHead from "../components/Common/SeoHead";
+import ShareBar from "../components/Common/ShareBar";
 import ResearchReport from "../components/Dashboard/ResearchReport";
+import { absoluteUrl, copyrightCurrentYear, copyrightOwner, defaultOgImage, siteName } from "../lib/site";
 import styles from "../styles/Dashboard.module.css";
 
 const PerformanceChart = dynamic(() => import("../components/Dashboard/PerformanceChart"), { loading: () => <LoadingSpinner />, ssr: false });
@@ -79,9 +81,23 @@ export default function Home() {
     },
   ];
 
+  const homeTitle = "TMs Portfolio | Wealth Console";
+  const homeDesc = "Portfolio performance, asset allocation, currency exposure, and latest results research.";
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: siteName,
+    url: absoluteUrl("/"),
+    description: homeDesc,
+    image: absoluteUrl(defaultOgImage),
+    author: { "@type": "Person", name: copyrightOwner, url: absoluteUrl("/") },
+    copyrightHolder: { "@type": "Person", name: copyrightOwner, url: absoluteUrl("/") },
+    copyrightYear: copyrightCurrentYear,
+  };
+
   return (
     <>
-      <SeoHead title="TMs Portfolio | Wealth Console" description="Portfolio performance, asset allocation, currency exposure, and latest results research." path="/" locale="en_US" />
+      <SeoHead title={homeTitle} description={homeDesc} path="/" locale="en_US" structuredData={structuredData} />
       <Navbar
         activeSection="portfolio"
         accounts={portfolio.accounts}
@@ -138,7 +154,10 @@ export default function Home() {
                 </button>
               ))}
             </div>
-            <span className={styles.sectionMeta}>Base currency normalized</span>
+            <div style={{ display: "flex", alignItems: "center", gap: "0.75rem", flexWrap: "wrap" }}>
+              <span className={styles.sectionMeta}>Base currency normalized</span>
+              <ShareBar title={homeTitle} description={homeDesc} path="/" lang="en" compact />
+            </div>
           </div>
 
           <div className={styles.contentArea} role="tabpanel" aria-labelledby={`tab-${activeTab}`} tabIndex={0}>

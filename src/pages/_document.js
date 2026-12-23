@@ -1,4 +1,5 @@
 import { Html, Head, Main, NextScript } from "next/document";
+import { copyrightOwner, siteName } from "../lib/site";
 
 const themeInitScript = `
 (function(){
@@ -16,11 +17,20 @@ const themeInitScript = `
 `;
 
 export default function Document({ __NEXT_DATA__ }) {
+  const page = __NEXT_DATA__?.page || "/";
+  const isZh = page.startsWith("/articles") || page.startsWith("/reports");
+
   return (
-    <Html lang={__NEXT_DATA__.page.startsWith("/articles") ? "zh-CN" : "en"}>
+    <Html lang={isZh ? "zh-CN" : "en"}>
       <Head>
         <meta name="color-scheme" content="light dark" />
         <meta name="theme-color" content="#f3f5f6" />
+        <meta name="application-name" content={siteName} />
+        <meta name="author" content={copyrightOwner} />
+        <meta name="copyright" content={`© ${copyrightOwner}`} />
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+        <link rel="icon" href="/favicon.png" sizes="64x64" type="image/png" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </Head>
       <body>

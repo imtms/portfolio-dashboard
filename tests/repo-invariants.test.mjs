@@ -55,7 +55,7 @@ test("vercel.json uses schedules (not legacy crons) targeting real API routes", 
 });
 
 test("server-only secrets are never referenced via NEXT_PUBLIC_ environment variables", () => {
-  const forbidden = /\bNEXT_PUBLIC_(?:CRON_SECRET|ACCESS_TOKEN|AUTH_API_ENDPOINT|HOLDINGS_API_ENDPOINT|PERFORMANCE_API_ENDPOINT)\b/;
+  const forbidden = /\bNEXT_PUBLIC_(?:CRON_SECRET|ACCESS_TOKEN|AUTH_API_ENDPOINT|HOLDINGS_API_ENDPOINT|PERFORMANCE_API_ENDPOINT|WECHAT_APP_SECRET)\b/;
   for (const file of walkFiles(path.join(root, "src"))) {
     const content = fs.readFileSync(file, "utf8");
     assert.doesNotMatch(content, forbidden, `${path.relative(root, file)} must not reference server secrets as NEXT_PUBLIC_`);

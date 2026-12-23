@@ -2,8 +2,10 @@ import { useId, useMemo, useState } from "react";
 import Link from "next/link";
 import Navbar from "../../components/Layout/Navbar";
 import SeoHead from "../../components/Common/SeoHead";
+import ShareBar from "../../components/Common/ShareBar";
 import { useTheme } from "../../hooks/useTheme";
 import { getAllReports } from "../../lib/reports";
+import { absoluteUrl, copyrightCurrentYear, copyrightOwner, defaultOgImage, siteName } from "../../lib/site";
 import styles from "../../styles/Reports.module.css";
 
 const REPORT_VOLUMES = [
@@ -63,14 +65,30 @@ export default function Reports({ reports }) {
   );
 
   const isFiltering = Boolean(query.trim() || activeVolume);
+  const pageTitle = `深度研报 | ${siteName}`;
+  const pageDesc =
+    "十二家全球行业龙头长期基本面与统一严苛 FCFF DCF 估值深度研究合集，涵盖数字平台、AI 算力、高端制造、能源基建与全球医疗制药。";
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: pageTitle,
+    description: pageDesc,
+    url: absoluteUrl("/reports"),
+    image: absoluteUrl(defaultOgImage),
+    inLanguage: "zh-CN",
+    author: { "@type": "Person", name: copyrightOwner, url: absoluteUrl("/") },
+    copyrightHolder: { "@type": "Person", name: copyrightOwner, url: absoluteUrl("/") },
+    copyrightYear: copyrightCurrentYear,
+  };
 
   return (
     <>
       <Navbar activeSection="reports" darkMode={darkMode} toggleDarkMode={toggleDarkMode} />
       <SeoHead
-        title="深度研报 | TMs Portfolio"
-        description="十二家全球行业龙头长期基本面与统一严苛 FCFF DCF 估值深度研究合集，涵盖数字平台、AI 算力、高端制造、能源基建与全球医疗制药。"
+        title={pageTitle}
+        description={pageDesc}
         path="/reports"
+        structuredData={structuredData}
       />
       <main className={styles.page}>
         <section className={styles.masthead}>
@@ -80,6 +98,9 @@ export default function Reports({ reports }) {
             <p>
               基于统一长期全资私有化持有视角、自下而上 10 年期 FCFF DCF 与归母所有者收益（OE）交叉验证体系，系统覆盖十二家全球行业龙头与跨行业综合比较。文中股价、汇率与估值均锚定各自研究基准日，不构成交易指令。
             </p>
+            <div style={{ marginBlockStart: "0.9rem" }}>
+              <ShareBar title={pageTitle} description={pageDesc} path="/reports" />
+            </div>
           </div>
           <div className={styles.archiveStats}>
             <div className={styles.archiveStat}><b>{companyReports.length}</b><span>家全球龙头</span></div>

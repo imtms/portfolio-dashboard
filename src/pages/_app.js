@@ -2,6 +2,7 @@ import "../styles/globals.css";
 import Head from "next/head";
 import { Inter, Newsreader } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
+import SiteFooter from "../components/Layout/SiteFooter";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -26,7 +27,12 @@ export default function MyApp({ Component, pageProps }) {
           --font-newsreader: ${newsreader.style.fontFamily};
         }
       `}</style>
-      <Component {...pageProps} />
+      <div className="app-shell">
+        <div className="app-shell-body">
+          <Component {...pageProps} />
+        </div>
+        <SiteFooter />
+      </div>
       <Analytics />
     </>
   );

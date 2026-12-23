@@ -266,6 +266,27 @@ a { color: inherit; text-decoration: none; }
   margin-block-end: 0;
 }
 
+.app-shell {
+  min-block-size: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+.app-shell-body {
+  flex: 1 0 auto;
+}
+
+/* Kept rendered offscreen (not display:none) so WeChat built-in WebView extracts the square cover image */
+.wechat-share-thumb {
+  position: fixed;
+  inset-block-start: -9999px;
+  inset-inline-start: -9999px;
+  inline-size: 0;
+  block-size: 0;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
 @media (forced-colors: active) {
   :root { --border: CanvasText; --border-strong: CanvasText; --accent: Highlight; --accent-strong: LinkText; --positive: CanvasText; --negative: CanvasText; }
 }
