@@ -12,7 +12,7 @@ export default function Navbar({
   return (
     <header className={styles.topbar}>
       <a href="#main-content" className={`visually-hidden ${styles.skipLink}`}>
-        {activeSection === "articles" ? "跳至正文" : "Skip to main content"}
+        {activeSection === "articles" || activeSection === "reports" ? "跳至正文" : "Skip to main content"}
       </a>
       <div className={styles.topbarInner}>
         <Link href="/" className={styles.brand} aria-label="TMs Portfolio home">
@@ -22,6 +22,7 @@ export default function Navbar({
 
         <nav className={styles.productNav} aria-label="Primary">
           <Link href="/" aria-current={activeSection === "portfolio" ? "page" : undefined}>Portfolio</Link>
+          <Link href="/reports" aria-current={activeSection === "reports" ? "page" : undefined}>Reports</Link>
           <Link href="/articles" aria-current={activeSection === "articles" ? "page" : undefined}>Articles</Link>
           <a href="https://assets.mengshi.de/" target="_blank" rel="noopener noreferrer">Assets <span className={styles.externalArrow} aria-hidden="true">↗</span></a>
           <a href="https://xh.tms.im" target="_blank" rel="noopener noreferrer">Analysis <span className={styles.externalArrow} aria-hidden="true">↗</span></a>

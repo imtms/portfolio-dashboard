@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { getAllArticles, getArticleBySlug, parseArticleSource } from "../src/lib/articles.js";
+import { getAllReports } from "../src/lib/reports.js";
 import { extractMarkdownHeadings } from "../src/lib/markdownHeadings.js";
 import { absoluteUrl } from "../src/lib/site.js";
 import { getServerSideProps as getRobotsProps } from "../src/pages/robots.txt.js";
@@ -89,11 +90,17 @@ test("robots.txt and sitemap.xml derive canonical URLs from src/lib/site.js and 
   assert.match(sitemapRes.headers["Content-Type"], /application\/xml/);
   const entries = [...sitemapRes.body.matchAll(/<url><loc>([^<]+)<\/loc>(?:<lastmod>([^<]+)<\/lastmod>)?<\/url>/g)];
   const articles = getAllArticles();
-  assert.equal(entries.length, articles.length + 2);
+  const reports = getAllReports();
+  assert.equal(entries.length, articles.length + reports.length + 3);
   for (const article of articles) {
     const match = entries.find((entry) => entry[1] === absoluteUrl(`/articles/${article.slug}`));
     assert.ok(match, `sitemap must include /articles/${article.slug}`);
     assert.equal(match[2], article.updated || undefined, "sitemap lastmod must only reflect explicit article.updated");
+  }
+  for (const report of reports) {
+    const match = entries.find((entry) => entry[1] === absoluteUrl(`/reports/${report.slug}`));
+    assert.ok(match, `sitemap must include /reports/${report.slug}`);
+    assert.equal(match[2], report.updated || undefined, "sitemap lastmod must only reflect explicit report.updated");
   }
 });
 

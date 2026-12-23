@@ -1,7 +1,11 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { Children, isValidElement, useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { createHeadingIdGenerator, extractMarkdownHeadings, extractTextFromNode } from "../../lib/markdownHeadings";
+import MermaidDiagram from "./MermaidDiagram";
+
+const REMARK_PLUGINS = [[remarkGfm, { singleTilde: false }]];
 
 export function useActiveHeading(headings) {
   const [activeId, setActiveId] = useState("");
@@ -80,6 +84,26 @@ export function MarkdownBody({ markdown, className = "", minLevel = 2, maxLevel 
   const components = {
     h2: makeHeading("h2", 2),
     h3: makeHeading("h3", 3),
+    a: ({ href, children, ...props }) => {
+      if (typeof href === "string" && href.startsWith("/") && !href.startsWith("//")) {
+        return <Link href={href} {...props}>{children}</Link>;
+      }
+      if (typeof href === "string" && /^https?:\/\//i.test(href)) {
+        return <a href={href} target="_blank" rel="noopener noreferrer" {...props}>{children}</a>;
+      }
+      return <a href={href} {...props}>{children}</a>;
+    },
+    pre: ({ children, ...props }) => {
+      const childArray = Children.toArray(children);
+      if (childArray.length === 1 && isValidElement(childArray[0])) {
+        const childClass = String(childArray[0].props?.className || "");
+        if (/\blanguage-mermaid\b/.test(childClass)) {
+          const chart = extractTextFromNode(childArray[0].props?.children).trim();
+          return <MermaidDiagram chart={chart} />;
+        }
+      }
+      return <pre {...props}>{children}</pre>;
+    },
     table: ({ children, ...props }) => (
       <div className="table-scroll" tabIndex={0} role="region" aria-label={tableLabel}>
         <table {...props}>{children}</table>
@@ -89,7 +113,7 @@ export function MarkdownBody({ markdown, className = "", minLevel = 2, maxLevel 
 
   return (
     <div className={`prose ${className}`.trim()}>
-      <ReactMarkdown remarkPlugins={[remarkGfm]} components={components}>{markdown}</ReactMarkdown>
+      <ReactMarkdown remarkPlugins={REMARK_PLUGINS} components={components}>{markdown}</ReactMarkdown>
     </div>
   );
 }
