@@ -28,6 +28,15 @@ test("content/reports loads all 13 structured research reports in deterministic 
   assert.equal(adj.next?.slug, reports[2].slug);
 });
 
+test("only the opening synthesis carries comparisons across the covered companies", () => {
+  const [opening, ...companies] = getAllReports();
+  assert.match(opening.content, /十二大龙头全景比较/);
+  for (const report of companies) {
+    const raw = fs.readFileSync(path.join(reportsDir, `${report.slug}.md`), "utf8");
+    assert.doesNotMatch(raw, /^rank:|总排刷新|核心跟踪标的|统一赔率横向对比|跨标的组合|跨行业复利对标|严苛 DCF 排序/m, report.slug);
+  }
+});
+
 test("published reports contain zero local paths, scripts, private workspace jargon, raw LaTeX, or broken internal links", () => {
   const reports = getAllReports();
   const validSlugs = new Set(reports.map((r) => r.slug));

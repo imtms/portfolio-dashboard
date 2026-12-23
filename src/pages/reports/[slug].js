@@ -104,7 +104,6 @@ export default function ReportDetail({ report, prev, next }) {
                   <span>{report.volume}</span>
                   <span aria-hidden="true">·</span>
                   <span>{report.ticker}</span>
-                  {report.rank > 0 && <><span aria-hidden="true">·</span><span>统一严苛估值总排 #{report.rank}</span></>}
                 </div>
                 <h1 id="main-content" tabIndex={-1}>{report.title}</h1>
                 <div className={styles.reportByline}>

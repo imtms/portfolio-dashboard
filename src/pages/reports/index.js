@@ -58,11 +58,6 @@ export default function Reports({ reports }) {
     return groups;
   }, [filteredCompanies]);
 
-  const rankedCompanies = useMemo(
-    () => [...filteredCompanies].sort((a, b) => (a.rank || 999) - (b.rank || 999)),
-    [filteredCompanies],
-  );
-
   const isFiltering = Boolean(query.trim() || activeVolume);
   const pageTitle = `深度研报 | ${siteName}`;
   const pageDesc =
@@ -121,7 +116,7 @@ export default function Reports({ reports }) {
                   <span>五大商业模式谱系 · 五大财务核查准则 · 跨币种股债利差 · 2029 共振风险图谱</span>
                 </div>
               </div>
-              <span className={styles.featuredCta}>阅读综合总论 <span aria-hidden="true">→</span></span>
+              <span className={styles.featuredCta}>12 企全景比较 <span aria-hidden="true">→</span></span>
             </Link>
           </section>
         )}
@@ -154,7 +149,7 @@ export default function Reports({ reports }) {
                   分卷卡片
                 </button>
                 <button type="button" className={styles.viewBtn} aria-pressed={viewMode === "matrix"} onClick={() => setViewMode("matrix")}>
-                  估值总览表
+                  研报目录表
                 </button>
               </div>
             </div>
@@ -188,40 +183,28 @@ export default function Reports({ reports }) {
             </button>
           </section>
         ) : viewMode === "matrix" ? (
-          <section className={styles.matrixSection} aria-label="统一严苛估值总览表">
-            <div className="table-scroll" tabIndex={0} role="region" aria-label="十二大龙头统一严苛估值总览表">
+          <section className={styles.matrixSection} aria-label="研报目录">
+            <div className="table-scroll" tabIndex={0} role="region" aria-label="按分卷浏览研报目录">
               <table className={styles.matrixTable}>
                 <thead>
                   <tr>
-                    <th>排位</th>
-                    <th>标的</th>
-                    <th>代码</th>
-                    <th>基准日</th>
-                    <th className={styles.numCell}>锚定市价</th>
-                    <th className={styles.numCell}>严苛 DCF 基准</th>
-                    <th className={styles.numCell}>安全边际</th>
-                    <th className={styles.numCell}>隐含 IRR</th>
-                    <th className={styles.numCell}>悲观下行</th>
-                    <th>商业定性</th>
+                    <th scope="col">公司</th>
+                    <th scope="col">代码</th>
+                    <th scope="col">分卷</th>
+                    <th scope="col">更新日期</th>
+                    <th scope="col" className={styles.numCell}>阅读时间</th>
                   </tr>
                 </thead>
                 <tbody>
-                  {rankedCompanies.map((r) => (
+                  {filteredCompanies.map((r) => (
                     <tr key={r.slug}>
-                      <td>#{r.rank}</td>
                       <td>
                         <Link href={`/reports/${r.slug}`} className={styles.tableLink}>{r.company}</Link>
                       </td>
                       <td><code>{r.ticker}</code></td>
+                      <td>{r.volume}</td>
                       <td><time dateTime={r.updated || r.date}>{r.updated || r.date}</time></td>
-                      <td className={styles.numCell}>{r.price}</td>
-                      <td className={styles.numCell}>{r.dcf}</td>
-                      <td className={styles.numCell}>
-                        <span className={`${styles.mosPill} ${mosClass(r.mosTone)}`}>{r.mos}</span>
-                      </td>
-                      <td className={styles.numCell}>{r.irr}</td>
-                      <td className={styles.numCell}>{r.bearDownside || "—"}</td>
-                      <td>{r.rating}</td>
+                      <td className={styles.numCell}>{r.readingMinutes} 分钟</td>
                     </tr>
                   ))}
                 </tbody>

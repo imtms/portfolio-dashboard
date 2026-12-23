@@ -81,7 +81,6 @@ export function parseReportSource(fileName, source) {
 
   const volumeOrder = Number(data.volumeOrder);
   const reportOrder = Number(data.reportOrder);
-  const rank = data.rank !== undefined ? Number(data.rank) : 0;
   if (!Number.isInteger(volumeOrder) || volumeOrder < 0) {
     throw new Error(`Report ${fileName} has invalid volumeOrder`);
   }
@@ -110,7 +109,6 @@ export function parseReportSource(fileName, source) {
     irr,
     bearDownside,
     rating,
-    rank,
     summary,
     tags,
     readingMinutes: readingTime(content),
