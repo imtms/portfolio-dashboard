@@ -9,10 +9,18 @@ jobs:
   verify:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: "24"
           cache: npm
       - run: npm ci --no-audit --no-fund
+      - uses: actions/cache@v6
+        id: next-cache
+        with:
+          path: .next/cache/turbopack
+          key: ${{ runner.os }}-next-${{ hashFiles('package-lock.json') }}-${{ hashFiles('src/**', 'content/**', 'next.config.*') }}
+          restore-keys: ${{ runner.os }}-next-${{ hashFiles('package-lock.json') }}-
+      - if: steps.next-cache.outputs.cache-hit != 'true'
+        run: mkdir -p .next/cache
       - run: npm run check
