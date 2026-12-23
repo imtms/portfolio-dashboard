@@ -22,10 +22,3 @@ export function getCopyrightNotice(lang = "zh-CN") {
     ? `© ${range} ${copyrightOwner} · ${siteName}. All rights reserved.`
     : `© ${range} ${copyrightOwner} · ${siteName} 版权所有`;
 }
-
-export function buildWeChatShareText({ title, description, url }) {
-  const lines = [title];
-  if (description) lines.push("", description);
-  lines.push("", url, `—— ${siteName} (© ${copyrightOwner})`);
-  return lines.join("\n");
-}

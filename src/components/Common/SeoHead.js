@@ -18,7 +18,7 @@ export default function SeoHead({
   const ogImgUrl = absoluteUrl(ogImage);
   const wechatImgUrl = absoluteUrl(wechatImage);
 
-  useWeChatShare({ title, description, url, imgUrl: wechatImgUrl });
+  const thumbnailRef = useWeChatShare({ title, description, url, imgUrl: wechatImgUrl });
 
   return (
     <>
@@ -66,7 +66,7 @@ export default function SeoHead({
       {/* Offscreen >=300x300 cover image (not display:none) for WeChat WebView fallback thumbnail scraping */}
       <div className="wechat-share-thumb" aria-hidden="true">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={wechatImgUrl} width={600} height={600} alt="" loading="lazy" decoding="async" />
+        <img ref={thumbnailRef} src={wechatImgUrl} width={600} height={600} alt="" loading="lazy" decoding="async" />
       </div>
     </>
   );

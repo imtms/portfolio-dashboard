@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 
 const WX_SDK_SRC = "https://res.wx.qq.com/open/js/jweixin-1.6.0.js";
 let wxSdkPromise = null;
@@ -25,8 +25,12 @@ function loadWeChatSdk() {
 }
 
 export function useWeChatShare({ title, description, url, imgUrl }) {
+  const thumbnailRef = useRef(null);
+
   useEffect(() => {
     if (!isWeChatBrowser()) return undefined;
+    // Load the offscreen fallback in WeChat even when the SDK is disabled.
+    if (thumbnailRef.current) thumbnailRef.current.loading = "eager";
     let cancelled = false;
     const currentUrl = window.location.href.split("#")[0];
     const shareLink = url || currentUrl;
@@ -74,4 +78,6 @@ export function useWeChatShare({ title, description, url, imgUrl }) {
       cancelled = true;
     };
   }, [title, description, url, imgUrl]);
+
+  return thumbnailRef;
 }

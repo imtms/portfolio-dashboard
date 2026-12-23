@@ -22,7 +22,6 @@
     "gray-matter": "^4.0.3",
     "mermaid": "^13.0.0",
     "next": "16.0.7",
-    "qrcode": "^1.5.4",
     "react": "^18",
     "react-dom": "^18",
     "react-markdown": "^10.1.0",

@@ -2,7 +2,6 @@ import { useEffect, useRef } from "react";
 import Link from "next/link";
 import Navbar from "../../components/Layout/Navbar";
 import SeoHead from "../../components/Common/SeoHead";
-import ShareBar from "../../components/Common/ShareBar";
 import ContentCopyright from "../../components/Common/ContentCopyright";
 import { DesktopToc, MarkdownBody, MobileToc, useActiveHeading, useMarkdownHeadings } from "../../components/Common/MarkdownTocView";
 import { useTheme } from "../../hooks/useTheme";
@@ -90,9 +89,6 @@ export default function Article({ article }) {
                   {article.updated && article.updated !== article.date && (
                     <><span aria-hidden="true">·</span><span>更新于 <time dateTime={article.updated}>{formatDate(article.updated)}</time></span></>
                   )}
-                </div>
-                <div style={{ marginBlockStart: "0.75rem" }}>
-                  <ShareBar title={`${article.title} | ${siteName}`} description={article.summary} path={path} />
                 </div>
                 <p>{article.summary}</p>
                 {article.tags.length > 0 && <div className={styles.articleTopics}>{article.tags.join(" · ")}</div>}

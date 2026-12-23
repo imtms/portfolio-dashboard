@@ -5,7 +5,6 @@ import { useTheme } from "../hooks/useTheme";
 import Navbar from "../components/Layout/Navbar";
 import LoadingSpinner from "../components/Common/LoadingSpinner";
 import SeoHead from "../components/Common/SeoHead";
-import ShareBar from "../components/Common/ShareBar";
 import ResearchReport from "../components/Dashboard/ResearchReport";
 import { absoluteUrl, copyrightCurrentYear, copyrightOwner, defaultOgImage, siteName } from "../lib/site";
 import styles from "../styles/Dashboard.module.css";
@@ -154,10 +153,7 @@ export default function Home() {
                 </button>
               ))}
             </div>
-            <div style={{ display: "flex", alignItems: "center", gap: "0.75rem", flexWrap: "wrap" }}>
-              <span className={styles.sectionMeta}>Base currency normalized</span>
-              <ShareBar title={homeTitle} description={homeDesc} path="/" lang="en" compact />
-            </div>
+            <span className={styles.sectionMeta}>Base currency normalized</span>
           </div>
 
           <div className={styles.contentArea} role="tabpanel" aria-labelledby={`tab-${activeTab}`} tabIndex={0}>

@@ -2,7 +2,6 @@ import { useEffect, useRef } from "react";
 import Link from "next/link";
 import Navbar from "../../components/Layout/Navbar";
 import SeoHead from "../../components/Common/SeoHead";
-import ShareBar from "../../components/Common/ShareBar";
 import ContentCopyright from "../../components/Common/ContentCopyright";
 import { DesktopToc, MarkdownBody, MobileToc, useActiveHeading, useMarkdownHeadings } from "../../components/Common/MarkdownTocView";
 import { useTheme } from "../../hooks/useTheme";
@@ -115,9 +114,6 @@ export default function ReportDetail({ report, prev, next }) {
                   {report.updated && report.updated !== report.date && (
                     <><span aria-hidden="true">·</span><span>更新于 <time dateTime={report.updated}>{formatDate(report.updated)}</time></span></>
                   )}
-                </div>
-                <div style={{ marginBlockStart: "0.75rem" }}>
-                  <ShareBar title={`${report.title} | ${siteName}`} description={report.summary} path={path} />
                 </div>
                 <p className={styles.reportSummaryLead}>{report.summary}</p>
                 {report.volumeOrder > 0 && (

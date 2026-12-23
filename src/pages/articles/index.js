@@ -2,7 +2,6 @@ import { useId, useMemo, useState } from "react";
 import Link from "next/link";
 import Navbar from "../../components/Layout/Navbar";
 import SeoHead from "../../components/Common/SeoHead";
-import ShareBar from "../../components/Common/ShareBar";
 import { useTheme } from "../../hooks/useTheme";
 import { getAllArticles } from "../../lib/articles";
 import { absoluteUrl, copyrightCurrentYear, copyrightOwner, defaultOgImage, siteName } from "../../lib/site";
@@ -52,9 +51,6 @@ export default function Articles({ articles }) {
           <div className={styles.mastheadLead}>
             <h1 id="main-content" tabIndex={-1}>分析文章</h1>
             <p>按发布时间倒序整理财报复盘、估值模型与长期研究笔记。</p>
-            <div style={{ marginBlockStart: "0.85rem" }}>
-              <ShareBar title={pageTitle} description={pageDesc} path="/articles" />
-            </div>
           </div>
           <div className={styles.archiveStat}><b>{articles.length}</b><span>篇研究笔记</span></div>
         </section>

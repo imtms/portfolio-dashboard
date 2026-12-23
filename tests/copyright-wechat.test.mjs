@@ -4,31 +4,19 @@ import path from "node:path";
 import { test } from "node:test";
 import {
   absoluteUrl,
-  buildWeChatShareText,
   copyrightOwner,
   defaultOgImage,
   defaultWeChatImage,
   getCopyrightNotice,
-  siteName,
 } from "../src/lib/site.js";
 import handler, { isAllowedShareUrl, signWeChatJsApi } from "../src/pages/api/wechat-signature.js";
 
 const root = process.cwd();
 
-test("site metadata exposes TMs copyright and formatted WeChat share text", () => {
+test("site metadata exposes TMs copyright in both languages", () => {
   assert.equal(copyrightOwner, "TMs");
   assert.match(getCopyrightNotice("zh-CN"), /© \d{4}(?:–\d{4})? TMs · TMs Portfolio 版权所有/);
   assert.match(getCopyrightNotice("en"), /© \d{4}(?:–\d{4})? TMs · TMs Portfolio\. All rights reserved\./);
-
-  const snippet = buildWeChatShareText({
-    title: "深度研报 | TMs Portfolio",
-    description: "全球龙头深度研究",
-    url: absoluteUrl("/reports"),
-  });
-  assert.ok(snippet.includes("深度研报 | TMs Portfolio"));
-  assert.ok(snippet.includes("全球龙头深度研究"));
-  assert.ok(snippet.includes(absoluteUrl("/reports")));
-  assert.ok(snippet.includes(`—— ${siteName} (© ${copyrightOwner})`));
 });
 
 test("static brand icons and WeChat/OG share images exist and meet WeChat size limits", () => {

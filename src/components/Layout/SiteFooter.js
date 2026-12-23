@@ -18,7 +18,7 @@ export default function SiteFooter() {
           </div>
           <p className={styles.disclaimer}>
             {isZh
-              ? "本站内容与深度研报仅供长期研究与个人记录参考，不构成任何投资建议；欢迎通过微信分享页面链接，未经授权禁止商业转载。"
+              ? "本站内容与深度研报仅供长期研究与个人记录参考，不构成投资建议。未经授权禁止商业转载。"
               : "Portfolio records and research notes are for informational and personal research purposes only, not investment advice. Commercial redistribution without permission is prohibited."}
           </p>
         </div>

@@ -14,7 +14,7 @@ async function request(path, contentType) {
   assert.equal(response.status, 200, `${path} must return 200 without a redirect`);
   assert.ok(response.headers.get("content-type")?.includes(contentType), `${path} must return ${contentType}`);
   assert.doesNotMatch(response.headers.get("x-robots-tag") || "", /noindex/i, `${path} must allow indexing`);
-  return response.text();
+  return contentType === "image/png" ? response.bytes() : response.text();
 }
 
 function checkHead(html, path, type = "website") {
@@ -23,7 +23,10 @@ function checkHead(html, path, type = "website") {
   const canonical = [...head.matchAll(/<link\b[^>]*rel="canonical"[^>]*>/g)];
   assert.equal(canonical.length, 1, `${path} must have exactly one canonical`);
   assert.ok(canonical[0][0].includes(`href="${absoluteUrl(path)}"`), `${path} canonical must use the production URL`);
-  assert.match(head, /<title[^>]*>[^<]+<\/title>/);
+  const title = head.match(/<title[^>]*>([^<]+)<\/title>/)?.[1];
+  assert.ok(title?.trim(), `${path} must include a title`);
+  assert.ok(head.includes(`<meta property="og:title" content="${title}"`), `${path} must share its page title`);
+  assert.equal(head.match(/<meta itemprop="name" content="([^"]+)"/i)?.[1], title, `${path} WeChat title`);
   assert.match(head, /<meta name="description" content="[^"]+"/);
   assert.ok(head.includes(`<meta property="og:url" content="${absoluteUrl(path)}"`));
   assert.ok(head.includes(`<meta property="og:type" content="${type}"`));
@@ -40,6 +43,10 @@ const [robots, sitemap, home, archive, reportsArchive] = await Promise.all([
   request("/articles", "text/html"),
   request("/reports", "text/html"),
 ]);
+for (const path of [defaultOgImage, defaultWeChatImage]) {
+  const bytes = await request(path, "image/png");
+  assert.ok(bytes.length > 0, `${path} must include a share image`);
+}
 assert.match(robots, /^User-agent: \*$/m);
 assert.match(robots, /^Allow: \/$/m);
 assert.doesNotMatch(robots, /^Disallow:\s*\/$/m);
