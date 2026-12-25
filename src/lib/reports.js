@@ -7,9 +7,10 @@ const reportsDirectory = path.join(process.cwd(), "content", "reports");
 
 export const REPORT_VOLUMES = [
   { order: 0, key: "综合总论", label: "卷首 · 综合总论", shortLabel: "综合总论" },
-  { order: 1, key: "科技与 AI 算力", label: "第一卷 · 数字平台与 AI 算力基础设施", shortLabel: "科技与 AI 算力" },
-  { order: 2, key: "高端制造与能源", label: "第二卷 · 全球高端制造、能源基建与周期龙头", shortLabel: "高端制造与能源" },
+  { order: 1, key: "科技与 AI 算力", label: "第一卷 · 数字平台、AI 算力与半导体设备", shortLabel: "科技与 AI 算力" },
+  { order: 2, key: "高端制造与能源", label: "第二卷 · 全球高端制造、电网基建与周期龙头", shortLabel: "高端制造与能源" },
   { order: 3, key: "全球医疗与制药", label: "第三卷 · 全球医疗与创新药边界", shortLabel: "全球医疗与制药" },
+  { order: 4, key: "全球消费与品牌", label: "第四卷 · 全球消费品与多品牌运营", shortLabel: "全球消费与品牌" },
 ];
 
 let cacheList = null;

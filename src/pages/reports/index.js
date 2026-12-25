@@ -8,9 +8,10 @@ import { absoluteUrl, copyrightCurrentYear, copyrightOwner, defaultOgImage, site
 import styles from "../../styles/Reports.module.css";
 
 const REPORT_VOLUMES = [
-  { order: 1, key: "科技与 AI 算力", label: "第一卷 · 数字平台与 AI 算力基础设施", shortLabel: "科技与 AI 算力" },
-  { order: 2, key: "高端制造与能源", label: "第二卷 · 全球高端制造、能源基建与周期龙头", shortLabel: "高端制造与能源" },
+  { order: 1, key: "科技与 AI 算力", label: "第一卷 · 数字平台、AI 算力与半导体设备", shortLabel: "科技与 AI 算力" },
+  { order: 2, key: "高端制造与能源", label: "第二卷 · 全球高端制造、电网基建与周期龙头", shortLabel: "高端制造与能源" },
   { order: 3, key: "全球医疗与制药", label: "第三卷 · 全球医疗与创新药边界", shortLabel: "全球医疗与制药" },
+  { order: 4, key: "全球消费与品牌", label: "第四卷 · 全球消费品与多品牌运营", shortLabel: "全球消费与品牌" },
 ];
 
 const formatDate = (date) =>
@@ -61,7 +62,7 @@ export default function Reports({ reports }) {
   const isFiltering = Boolean(query.trim() || activeVolume);
   const pageTitle = `深度研报 | ${siteName}`;
   const pageDesc =
-    "十二家全球行业龙头长期基本面与统一严苛 FCFF DCF 估值深度研究合集，涵盖数字平台、AI 算力、高端制造、能源基建与全球医疗制药。";
+    "十八家全球行业龙头长期基本面与统一严苛 FCFF DCF 估值深度研究合集，涵盖数字平台、AI 算力与半导体设备、高端制造与电网基建、全球医疗制药及多品牌消费运营。";
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
@@ -90,7 +91,7 @@ export default function Reports({ reports }) {
             <p className={styles.mastheadEyebrow}>Deep Equity Research Compendium</p>
             <h1 id="main-content" tabIndex={-1}>深度研报合集</h1>
             <p>
-              基于统一长期全资私有化持有视角、自下而上 10 年期 FCFF DCF 与归母所有者收益（OE）交叉验证体系，系统覆盖十二家全球行业龙头与跨行业综合比较。文中股价、汇率与估值均锚定各自研究基准日，不构成交易指令。
+              基于统一长期全资私有化持有视角、自下而上 10 年期 FCFF DCF 与归母所有者收益（OE）交叉验证体系，系统覆盖十八家全球行业龙头与跨行业综合比较。文中股价、汇率与估值均锚定各自研究基准日，不构成交易指令。
             </p>
           </div>
           <div className={styles.archiveStats}>
@@ -106,17 +107,17 @@ export default function Reports({ reports }) {
                 <div className={styles.featuredBadge}>
                   <span>卷首 · 跨行业综合总论</span>
                   <span aria-hidden="true">·</span>
-                  <time dateTime={synthesis.date}>{formatDate(synthesis.date)}</time>
+                  <time dateTime={synthesis.updated || synthesis.date}>{formatDate(synthesis.updated || synthesis.date)}</time>
                 </div>
                 <h2>{synthesis.title}</h2>
                 <p>{synthesis.summary}</p>
                 <div className={styles.featuredMeta}>
                   <span>{synthesis.readingMinutes} 分钟阅读</span>
                   <span aria-hidden="true">·</span>
-                  <span>五大商业模式谱系 · 五大财务核查准则 · 跨币种股债利差 · 2029 共振风险图谱</span>
+                  <span>六大商业模式谱系 · 五大财务核查准则 · 跨币种股债利差 · 2029 共振风险图谱</span>
                 </div>
               </div>
-              <span className={styles.featuredCta}>12 企全景比较 <span aria-hidden="true">→</span></span>
+              <span className={styles.featuredCta}>{companyReports.length} 企全景比较 <span aria-hidden="true">→</span></span>
             </Link>
           </section>
         )}
