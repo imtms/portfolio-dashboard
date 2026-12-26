@@ -62,7 +62,7 @@ export default function Reports({ reports }) {
   const isFiltering = Boolean(query.trim() || activeVolume);
   const pageTitle = `深度研报 | ${siteName}`;
   const pageDesc =
-    "十八家全球行业龙头长期基本面与统一严苛 FCFF DCF 估值深度研究合集，涵盖数字平台、AI 算力与半导体设备、高端制造与电网基建、全球医疗制药及多品牌消费运营。";
+    "二十三家全球行业龙头长期基本面与统一严苛 FCFF DCF 估值深度研究合集，涵盖数字平台、AI 算力与半导体设备、高端制造与能源资源、全球医疗制药及多品牌消费运营。";
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
@@ -91,7 +91,7 @@ export default function Reports({ reports }) {
             <p className={styles.mastheadEyebrow}>Deep Equity Research Compendium</p>
             <h1 id="main-content" tabIndex={-1}>深度研报合集</h1>
             <p>
-              基于统一长期全资私有化持有视角、自下而上 10 年期 FCFF DCF 与归母所有者收益（OE）交叉验证体系，系统覆盖十八家全球行业龙头与跨行业综合比较。文中股价、汇率与估值均锚定各自研究基准日，不构成交易指令。
+              基于统一长期全资私有化持有视角、自下而上 10 年期 FCFF DCF 与归母所有者收益（OE）交叉验证体系，系统覆盖二十三家全球行业龙头与跨行业综合比较。文中股价、汇率与估值均锚定各自研究基准日，不构成交易指令。
             </p>
           </div>
           <div className={styles.archiveStats}>

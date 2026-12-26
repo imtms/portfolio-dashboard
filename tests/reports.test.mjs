@@ -6,9 +6,9 @@ import { getAdjacentReports, getAllReports, getReportBySlug } from "../src/lib/r
 
 const reportsDir = path.join(process.cwd(), "content", "reports");
 
-test("content/reports loads all 19 structured research reports in deterministic volume order", () => {
+test("content/reports loads all 24 structured research reports in deterministic volume order", () => {
   const reports = getAllReports();
-  assert.equal(reports.length, 19, "expected 1 synthesis + 18 company deep reports");
+  assert.equal(reports.length, 24, "expected 1 synthesis + 23 company deep reports");
   assert.equal(reports[0].volumeOrder, 0, "first report must be the cross-sector synthesis");
 
   for (let i = 0; i < reports.length; i += 1) {
@@ -30,7 +30,7 @@ test("content/reports loads all 19 structured research reports in deterministic 
 
 test("only the opening synthesis carries comparisons across the covered companies", () => {
   const [opening, ...companies] = getAllReports();
-  assert.match(opening.content, /十八大龙头全景比较/);
+  assert.match(opening.content, /二十三大龙头全景比较/);
   for (const report of companies) {
     const raw = fs.readFileSync(path.join(reportsDir, `${report.slug}.md`), "utf8");
     assert.doesNotMatch(raw, /^rank:|总排刷新|核心跟踪标的|统一赔率横向对比|跨标的组合|跨行业复利对标|严苛 DCF 排序/m, report.slug);
@@ -83,5 +83,5 @@ test("every Mermaid diagram block in content/reports uses valid supported diagra
       assert.doesNotMatch(body, /工作区|本仓库/, `${report.slug}.md Mermaid label contains internal workspace term`);
     }
   }
-  assert.ok(diagramCount >= 18, `expected at least 18 Mermaid diagrams across all reports, found ${diagramCount}`);
+  assert.ok(diagramCount >= 20, `expected at least 20 Mermaid diagrams across all reports, found ${diagramCount}`);
 });
