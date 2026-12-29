@@ -6,9 +6,9 @@ import { getAdjacentReports, getAllReports, getReportBySlug } from "../src/lib/r
 
 const reportsDir = path.join(process.cwd(), "content", "reports");
 
-test("content/reports loads all 24 structured research reports in deterministic volume order", () => {
+test("content/reports loads all 30 structured research reports in deterministic volume order", () => {
   const reports = getAllReports();
-  assert.equal(reports.length, 24, "expected 1 synthesis + 23 company deep reports");
+  assert.equal(reports.length, 30, "expected 1 synthesis + 29 company deep reports");
   assert.equal(reports[0].volumeOrder, 0, "first report must be the cross-sector synthesis");
 
   for (let i = 0; i < reports.length; i += 1) {
@@ -30,7 +30,7 @@ test("content/reports loads all 24 structured research reports in deterministic 
 
 test("only the opening synthesis carries comparisons across the covered companies", () => {
   const [opening, ...companies] = getAllReports();
-  assert.match(opening.content, /二十三大龙头全景比较/);
+  assert.match(opening.content, /二十九大龙头全景比较/);
   for (const report of companies) {
     const raw = fs.readFileSync(path.join(reportsDir, `${report.slug}.md`), "utf8");
     assert.doesNotMatch(raw, /^rank:|总排刷新|核心跟踪标的|统一赔率横向对比|跨标的组合|跨行业复利对标|严苛 DCF 排序/m, report.slug);
@@ -42,10 +42,10 @@ test("published reports contain zero local paths, scripts, private workspace jar
   const validSlugs = new Set(reports.map((r) => r.slug));
 
   const forbiddenPatterns = [
-    { name: "local macOS/Unix path", re: /\/Users\/|\/home\/|file:\/\// },
-    { name: "relative markdown file link", re: /\]\(\.\.\/|\]\(\.\/|\]\([^)]+\.(?:md|py|html)\)/i },
-    { name: "script reference", re: /\b[\w-]+\.py\b|Python\s*验算|独立\s*Python|stock-analysis-web|AZN\.html/i },
-    { name: "internal workspace jargon", re: /工作区|本仓库|前序研究|旧稿|旧模型|旧锚|挂起项|投资分析框架\s*v1\.0|六大专题分析模块|待后续核查|待进一步验证/ },
+    { name: "local macOS/Unix/server path", re: /\/Users\/|\/home\/|\/srv\/|file:\/\/|\bawshk\b/ },
+    { name: "relative markdown file link", re: /\]\(\.\.\/|\]\(\.\/|\]\([^)]+\.(?:md|py|html|svg|png)\)/i },
+    { name: "script reference", re: /\b[\w-]+\.py\b|Python\s*验算|独立\s*Python|stock-analysis-web|AZN\.html|strict-screen/i },
+    { name: "internal workspace jargon", re: /工作区|本仓库|前序研究|旧稿|旧模型|旧锚|挂起项|投资分析框架\s*v1\.0|六大专题分析模块|待后续核查|待进一步验证|析衡后台|DECISIONS\.md/ },
     { name: "raw LaTeX math", re: /\$\$|\\text\{|\\frac\{|\\underbrace\{|\\beta_U|\\Delta\\text/ },
     { name: "UTF-8 replacement char", re: /\uFFFD/ },
   ];
