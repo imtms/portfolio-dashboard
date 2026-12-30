@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 620" width="1220" height="620" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1220" height="620" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1188" height="588" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="52" font-size="19.5" font-weight="700" fill="#0F172A">图 2｜万华化学三板块 SOTP 与 2026-12-30 NCI 扣债法证纠偏桥</text>
+  <text x="40" y="74" font-size="12" fill="#64748B">纠偏原 12/11 模型将 -¥93.34B 母公司净债按 12.2% 转嫁给少数股东的公式偏差 (-¥3.70/股)，叠加周期低谷与统一严尺</text>
+  <line x1="40" y1="86" x2="1180" y2="86" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="40" y="102" width="550" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="128" font-size="13.5" font-weight="700" fill="#0F172A">左：三板块 SOTP 价值拆分 (EV ¥314.0B) 与资本错配</text>
+<text x="56" y="146" font-size="11" fill="#64748B">聚氨酯单板块占 EV 72.1%；七年 ¥210.4B 资本开支大头投向仅值 ¥85.3B 的石化+新材</text>
+<text x="238" y="192" font-size="10.4" fill="#0F172A" text-anchor="end">聚氨酯 (MDI/TDI · 25毛利83.5%)</text>
+<rect x="246" y="179" width="224.6" height="20" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="476.6" y="193" font-size="10.4" font-weight="700" fill="#1D4ED8">¥226.4B (72.1%)</text>
+<text x="238" y="240" font-size="10.4" fill="#0F172A" text-anchor="end">精细化学品及新材料 (POE/PC/电池)</text>
+<rect x="246" y="227" width="56.3" height="20" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="308.3" y="241" font-size="10.4" font-weight="700" fill="#0F766E">¥56.8B (18.1%)</text>
+<text x="238" y="288" font-size="10.4" fill="#0F172A" text-anchor="end">石化及贸易 (25毛利率仅 0.58%)</text>
+<rect x="246" y="275" width="28.3" height="20" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="280.3" y="289" font-size="10.4" font-weight="700" fill="#B45309">¥28.5B (9.1%)</text>
+<text x="238" y="336" font-size="10.4" fill="#0F172A" text-anchor="end">其他及总部抵销</text>
+<rect x="246" y="323" width="4.0" height="20" rx="3" fill="#94A3B8" opacity="0.88"/>
+<text x="256.0" y="337" font-size="10.4" font-weight="700" fill="#94A3B8">¥2.2B (0.7%)</text>
+<rect x="56" y="386" width="518" height="172" rx="6" fill="#FEE2E2" stroke="#B91C1C" stroke-opacity="0.4"/>
+<text x="66" y="408" font-size="12" font-weight="700" fill="#B91C1C">★ 2026-12-30 重大法证纠偏（保留 12/11 ¥62.94 历史审计线索）</text>
+<text x="66" y="430" font-size="10.6" fill="#0F172A">1. 修复 NCI 扣债公式错配 (<tspan font-weight="700" fill="#B91C1C">-¥3.70/股</tspan>)：原 12/11 公式把母公司净债</text>
+<text x="80" y="448" font-size="10.5" fill="#0F172A">-¥93.34B 的 12.2% (+¥11.39B) 误摊给少数股东；纠偏后 9.0% 由 ¥62.94 → ¥59.24</text>
+<text x="66" y="470" font-size="10.6" fill="#0F172A">2. 嵌入 Y3/Y7 两轮化工低谷 + 债务偿还约束 + 对齐全系列统一标尺 9.5%：</text>
+<text x="80" y="488" font-size="10.8" font-weight="700" fill="#B91C1C">法证基准下修至 ¥46.56/股（较 12/11 原值 -¥16.38 / -26.0%）</text>
+<text x="66" y="510" font-size="10.6" fill="#0F172A">3. 化工周期严尺 WACC 10.0% + 两轮低谷 + 债务约束：<tspan font-weight="700" fill="#B91C1C">¥41.78/股</tspan></text>
+<text x="66" y="532" font-size="10.3" fill="#334155">注：有息负债 ¥134.15B（一年内短债 ¥72.58B = 非受限现金 1.69×）须由归母全额承担</text>
+<text x="66" y="550" font-size="10.2" font-weight="700" fill="#B45309">万华福建 (持股 80%) 贡献 2025 年少数损益 63.6%，12.2% 分流长期刚性</text>
+<rect x="608" y="102" width="572" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="624" y="128" font-size="13.5" font-weight="700" fill="#0F172A">右：12/30 法证纠偏股权桥 (WACC 9.5% 两轮低谷，¥B)</text>
+<text x="624" y="146" font-size="11" fill="#64748B">NCI 仅扣经营 EV (12.2%)，¥134.15B 债务全额由归母承担 → 股权 ¥145.8B (¥46.56/股)</text>
+<line x1="920" y1="170" x2="920" y2="508" stroke="#334155" stroke-width="1.2"/>
+<text x="622" y="195" font-size="10.8" font-weight="700" fill="#0F172A">法证经营 EV (9.5%+低谷)</text>
+<rect x="920" y="181" width="193.9" height="22" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="1119.9" y="196" font-size="10.5" font-weight="700" fill="#1D4ED8">¥269.4B</text>
+<text x="622" y="243" font-size="10.8" font-weight="400" fill="#0F172A">- 少数股东权益 (12.2%×EV)</text>
+<rect x="896.3" y="229" width="23.7" height="22" rx="3" fill="#DC2626" opacity="0.88"/>
+<text x="890.3" y="244" font-size="10.5" font-weight="700" fill="#DC2626" text-anchor="end">-¥32.9B</text>
+<text x="622" y="291" font-size="10.8" font-weight="400" fill="#0F172A">+ 超额现金 (扣受限/储备)</text>
+<rect x="920" y="277" width="22.0" height="22" rx="3" fill="#15803D" opacity="0.88"/>
+<text x="948.0" y="292" font-size="10.5" font-weight="700" fill="#15803D">+¥30.6B</text>
+<text x="622" y="339" font-size="10.8" font-weight="400" fill="#0F172A">- 全部有息负债 (归母承担)</text>
+<rect x="823.4" y="325" width="96.6" height="22" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="817.4" y="340" font-size="10.5" font-weight="700" fill="#B91C1C" text-anchor="end">-¥134.2B</text>
+<text x="622" y="387" font-size="10.8" font-weight="400" fill="#0F172A">+ 长期股权投资 (80%折价)</text>
+<rect x="920" y="373" width="7.3" height="22" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="933.3" y="388" font-size="10.5" font-weight="700" fill="#0F766E">+¥10.2B</text>
+<text x="622" y="435" font-size="10.8" font-weight="400" fill="#0F172A">+ 72 天时间滚存 (+1.81%)</text>
+<rect x="920" y="421" width="4.0" height="22" rx="3" fill="#0D9488" opacity="0.88"/>
+<text x="930.0" y="436" font-size="10.5" font-weight="700" fill="#0D9488">+¥2.6B</text>
+<text x="622" y="483" font-size="10.8" font-weight="700" fill="#0F172A">= 12/30 法证归母股权价值</text>
+<rect x="920" y="469" width="104.9" height="22" rx="3" fill="#0F172A" opacity="0.88"/>
+<text x="1030.9" y="484" font-size="10.5" font-weight="700" fill="#0F172A">¥145.8B</text>
+<rect x="622" y="526" width="544" height="32" rx="4" fill="#DBEAFE"/>
+<text x="630" y="546" font-size="10.5" font-weight="700" fill="#1D4ED8">对比 12/11 历史原桥 (9.0%)：EV ¥314.0B → 误按合并权益扣 NCI (-¥26.9B) → ¥62.94/股</text>
+  <text x="40" y="594" font-size="10.5" fill="#64748B">来源：万华化学 2025 年报 / 2026Q3 财报与全周期 DCF 估值模型（含 12/30 核查纠偏） | 原报告日 2026-12-11 (¥69.81) | B = 十亿人民币</text>
+</svg>

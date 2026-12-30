@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 650" width="1240" height="650" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1240" height="650" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1208" height="618" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="50" font-size="19" font-weight="700" fill="#0F172A">图 3｜葛兰素史克多情景、IFRS 16 租赁桥纠偏、统一标尺与红队压测矩阵</text>
+  <text x="40" y="72" font-size="12" fill="#64748B">统一标尺 WACC 9.5% 仅值 £12.96 (-42.9%)；2026-12-30 IFRS 16 纠偏 (-£0.59~-£0.82) 与 ViiV 敏感性均明确低于 £18.52</text>
+  <line x1="40" y1="84" x2="1200" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="36" y="98" width="592" height="502" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="52" y="124" font-size="13.8" font-weight="700" fill="#0F172A">左：估值情景、IFRS 16 纠偏与统一标尺 (9.5%/10.0%) vs £18.52</text>
+<text x="52" y="142" font-size="11" fill="#64748B">仅忽略常态并购 (BD=0%) 或乐观情景高于现价；IFRS 16 纠偏后 MoS 由 -14.8% 扩至 -19%~-21%</text>
+<rect x="340.7" y="164" width="10.8" height="369" fill="#15803D" opacity="0.16"/>
+<line x1="393.9" y1="162" x2="393.9" y2="537" stroke="#0F172A" stroke-width="1.8" stroke-dasharray="5,3"/>
+<text x="393.9" y="158" font-size="10.4" font-weight="700" fill="#0F172A" text-anchor="middle">现价 £18.52</text>
+<text x="246" y="186" font-size="10.8" fill="#0F172A" text-anchor="end">乐观情景 (2031 £46B+, 8.0%)</text>
+<rect x="254" y="173" width="246.5" height="19" rx="3" fill="#15803D" opacity="0.88"/>
+<text x="506.5" y="186" font-size="10.2" font-weight="700" fill="#15803D">£32.62 (+43.2%)</text>
+<text x="246" y="227" font-size="10.8" fill="#0F172A" text-anchor="end">管理层视角 (忽略常态 BD=0%)</text>
+<rect x="254" y="214" width="159.8" height="19" rx="3" fill="#64748B" opacity="0.88"/>
+<text x="419.8" y="227" font-size="10.2" font-weight="700" fill="#64748B">£21.15 (+12.4%)</text>
+<text x="246" y="268" font-size="10.8" fill="#0F172A" text-anchor="end">12/21 保留基准 (WACC 8.5%)</text>
+<rect x="254" y="255" width="121.9" height="19" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="381.9" y="268" font-size="10.2" font-weight="700" fill="#1D4ED8">£16.13 (-14.8%)</text>
+<text x="246" y="309" font-size="10.8" fill="#0F172A" text-anchor="end">12/30 纠偏 B：现金租金法 (8.5%)</text>
+<rect x="254" y="296" width="117.4" height="19" rx="3" fill="#0284C7" opacity="0.88"/>
+<text x="377.4" y="309" font-size="10.2" font-weight="700" fill="#0284C7">£15.54 (-19.2%)</text>
+<text x="246" y="350" font-size="10.8" fill="#0F172A" text-anchor="end">12/30 纠偏 A：Debt+ROU 0.6%</text>
+<rect x="254" y="337" width="115.6" height="19" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="375.6" y="350" font-size="10.2" font-weight="700" fill="#0F766E">£15.30 (-21.0%)</text>
+<text x="246" y="391" font-size="10.8" fill="#0F172A" text-anchor="end">欧系严尺 (WACC 9.0%)</text>
+<rect x="254" y="378" width="109.0" height="19" rx="3" fill="#4F46E5" opacity="0.88"/>
+<text x="369.0" y="391" font-size="10.2" font-weight="700" fill="#4F46E5">£14.43 (-28.3%)</text>
+<text x="246" y="432" font-size="10.8" fill="#0F172A" text-anchor="end">全系列统一严尺 (WACC 9.5%)</text>
+<rect x="254" y="419" width="97.9" height="19" rx="3" fill="#6D28D9" opacity="0.88"/>
+<text x="357.9" y="432" font-size="10.2" font-weight="700" fill="#6D28D9">£12.96 (-42.9%)</text>
+<text x="246" y="473" font-size="10.8" fill="#0F172A" text-anchor="end">极限严尺 (WACC 10.0%)</text>
+<rect x="254" y="460" width="88.2" height="19" rx="3" fill="#7C3AED" opacity="0.88"/>
+<text x="348.2" y="473" font-size="10.2" font-weight="700" fill="#7C3AED">£11.67 (-58.7%)</text>
+<text x="246" y="514" font-size="10.8" fill="#0F172A" text-anchor="end">悲观情景 (DTG断崖, 9.25%)</text>
+<rect x="254" y="501" width="42.5" height="19" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="302.5" y="514" font-size="10.2" font-weight="700" fill="#B91C1C">£5.62 (-229.5%)</text>
+<rect x="50" y="558" width="564" height="28" rx="4" fill="#CCFBF1"/>
+<text x="58" y="576" font-size="10.4" font-weight="700" fill="#0F766E">绿色区 = 20%–25% 安全边际带：12/21 原基准 £12.10–£12.90｜IFRS 16 纠偏后下移至 £11.48–£12.24</text>
+<rect x="644" y="98" width="560" height="502" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="660" y="124" font-size="13.8" font-weight="700" fill="#0F172A">右：标准化红队压测 (RT1–RT5) 与 ViiV NCI × CCL 敏感性矩阵</text>
+<text x="660" y="142" font-size="11" fill="#64748B">五维专项压力测试测算：全部 5 项红队压测均低于 £18.52 (-14.9%~-30.9%)</text>
+<line x1="1078.8" y1="162" x2="1078.8" y2="378" stroke="#0F172A" stroke-width="1.6" stroke-dasharray="5,3"/>
+<text x="1078.8" y="158" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="middle">£18.52</text>
+<text x="854" y="186" font-size="10.8" fill="#0F172A" text-anchor="end">RT1: IFRS 16 纠偏 (Debt+ROU)</text>
+<rect x="862" y="173" width="179.1" height="19" rx="3" fill="#B91C1C" opacity="0.86"/>
+<text x="1047.1" y="186" font-size="10.2" font-weight="700" fill="#B91C1C">£15.30 (-17.4%)</text>
+<text x="854" y="228" font-size="10.8" fill="#0F172A" text-anchor="end">RT2: 全系列统一标尺 9.5%</text>
+<rect x="862" y="215" width="151.7" height="19" rx="3" fill="#991B1B" opacity="0.86"/>
+<text x="1019.7" y="228" font-size="10.2" font-weight="700" fill="#991B1B">£12.96 (-30.0%)</text>
+<text x="854" y="270" font-size="10.8" fill="#0F172A" text-anchor="end">RT3: ViiV NCI £3.6B+CCL £7.5B</text>
+<rect x="862" y="257" width="184.6" height="19" rx="3" fill="#B91C1C" opacity="0.86"/>
+<text x="1052.6" y="270" font-size="10.2" font-weight="700" fill="#B91C1C">£15.77 (-14.9%)</text>
+<text x="854" y="312" font-size="10.8" fill="#0F172A" text-anchor="end">RT4: DTG悬崖 OPM -300bp</text>
+<rect x="862" y="299" width="149.9" height="19" rx="3" fill="#991B1B" opacity="0.86"/>
+<text x="1017.9" y="312" font-size="10.2" font-weight="700" fill="#991B1B">£12.80 (-30.9%)</text>
+<text x="854" y="354" font-size="10.8" fill="#0F172A" text-anchor="end">RT5: 零增长 Y10 终值</text>
+<rect x="862" y="341" width="151.1" height="19" rx="3" fill="#991B1B" opacity="0.86"/>
+<text x="1019.1" y="354" font-size="10.2" font-weight="700" fill="#991B1B">£12.91 (-30.3%)</text>
+<rect x="658" y="398" width="532" height="186" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="670" y="420" font-size="12" font-weight="700" fill="#0F172A">ViiV 经济 NCI × 集团 CCL 二维敏感性矩阵 (12/21 原口径 £/股，*为基准)</text>
+<text x="670" y="438" font-size="9.8" fill="#64748B">注：叠加 12/30 IFRS 16 纠偏 (-£0.59~-£0.82)，整表区间由 £15.77–£16.48 下移至 £14.95–£15.89</text>
+<rect x="666" y="448" width="516" height="24" rx="3" fill="#E2E8F0"/>
+<text x="670" y="464" font-size="10.6" font-weight="700" fill="#0F172A">ViiV 经济 NCI \ 集团 CCL</text>
+<text x="864" y="464" font-size="10.6" font-weight="700" fill="#0F172A">CCL £5.80B</text>
+<text x="989" y="464" font-size="10.6" font-weight="700" fill="#0F172A">CCL £6.63B*</text>
+<text x="1112" y="464" font-size="10.6" font-weight="700" fill="#0F172A">CCL £7.50B</text>
+<text x="670" y="493" font-size="10.5" font-weight="600" fill="#334155">NCI £2.4B (乐观低估)</text>
+<text x="864" y="493" font-size="10.8" font-weight="700" fill="#0F766E">£16.48</text>
+<text x="989" y="493" font-size="10.8" font-weight="700" fill="#0F766E">£16.28</text>
+<text x="1112" y="493" font-size="10.8" font-weight="700" fill="#0F766E">£16.06</text>
+<rect x="666" y="505" width="516" height="24" rx="3" fill="#DBEAFE" opacity="0.5"/>
+<text x="670" y="521" font-size="10.5" font-weight="600" fill="#334155">NCI £3.0B (2026.04 交易锚*)</text>
+<text x="864" y="521" font-size="10.8" font-weight="700" fill="#0F766E">£16.33</text>
+<text x="989" y="521" font-size="10.8" font-weight="700" fill="#1D4ED8">£16.13*</text>
+<text x="1112" y="521" font-size="10.8" font-weight="700" fill="#B91C1C">£15.91</text>
+<text x="670" y="549" font-size="10.5" font-weight="600" fill="#334155">NCI £3.6B (压力上沿)</text>
+<text x="864" y="549" font-size="10.8" font-weight="700" fill="#0F766E">£16.18</text>
+<text x="989" y="549" font-size="10.8" font-weight="700" fill="#B91C1C">£15.98</text>
+<text x="1112" y="549" font-size="10.8" font-weight="700" fill="#B91C1C">£15.77</text>
+  <text x="40" y="626" font-size="10.2" fill="#64748B">来源：GSK FY2025 20-F、Q3 2026 6-K、ViiV/Nuvalent 6-K与全周期 DCF 估值模型（含 2026-12-30 IFRS 16 租赁桥纠偏） | 原锚定日 2026-12-21</text>
+</svg>

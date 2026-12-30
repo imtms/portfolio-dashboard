@@ -413,3 +413,23 @@ flowchart TD
   - [Form 12b-25（`2026-12-04` 季报延期与内控缺陷预告）](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm)
   - [黄仁勋辞任 8-K（`2026-11-12`）](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm) · [复职 8-K（`2026-11-23`）](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm)
   - SEC XBRL CompanyFacts（FY2017–FY2026 十年审计年报数据）
+
+---
+
+## 量化模型与财务可视化图表
+
+### 图 1：英伟达 (NVDA)：十年六分部营收、毛利收敛与扣生态融资 FCFF 轨迹
+
+![英伟达 (NVDA)：十年六分部营收、毛利收敛与扣生态融资 FCFF 轨迹](/images/reports/nvidia-nvda-deep-research-2026/chart_01_ten_year_revenue_margin_fcff.svg)
+
+### 图 2：英伟达 (NVDA)：六分部 SOTP、法证股权桥与 PD×LGD 信用担保矩阵
+
+![英伟达 (NVDA)：六分部 SOTP、法证股权桥与 PD×LGD 信用担保矩阵](/images/reports/nvidia-nvda-deep-research-2026/chart_02_sotp_and_forensic_bridge.svg)
+
+### 图 3：英伟达 (NVDA)：多情景、统一标尺 (9.5%/10.0%) 与 RT1–RT5 红队压测
+
+![英伟达 (NVDA)：多情景、统一标尺 (9.5%/10.0%) 与 RT1–RT5 红队压测](/images/reports/nvidia-nvda-deep-research-2026/chart_03_scenarios_rulers_and_redteam.svg)
+
+### 图 4：英伟达 (NVDA)：终值经济学检验与 10Y 股东持有 IRR / 买价阶梯
+
+![英伟达 (NVDA)：终值经济学检验与 10Y 股东持有 IRR / 买价阶梯](/images/reports/nvidia-nvda-deep-research-2026/chart_04_tv_check_and_irr_ladder.svg)

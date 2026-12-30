@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 620" width="1220" height="620" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1220" height="620" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1188" height="588" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="52" font-size="19.5" font-weight="700" fill="#0F172A">图 1｜宁德时代 2027–2036E 五分部显式营收、利润率与自由现金流轨迹</text>
+  <text x="40" y="74" font-size="12" fill="#64748B">严格锚定 2026Q3 毛利率低谷与出口退税归零/4% 消费税冲击，显式纳入 ¥802.9B 十年重资本开支与 ¥25.0B 账期回吐</text>
+  <line x1="40" y1="86" x2="1180" y2="86" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="40" y="102" width="560" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="128" font-size="13.5" font-weight="700" fill="#0F172A">左：2027–2036E 五分部显式营收与核心 EBIT 率轨迹 (¥B)</text>
+<text x="56" y="146" font-size="11" fill="#64748B">营收由 ¥631.9B 增至 ¥1129.5B；EBIT 率穿越双税负低谷由 11.2% 修复至 12.8%</text>
+<line x1="90" y1="489.0" x2="554" y2="489.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="83" y="493.0" font-size="10" fill="#64748B" text-anchor="end">¥0B</text>
+<line x1="90" y1="416.3" x2="554" y2="416.3" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="83" y="420.3" font-size="10" fill="#64748B" text-anchor="end">¥300B</text>
+<line x1="90" y1="343.6" x2="554" y2="343.6" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="83" y="347.6" font-size="10" fill="#64748B" text-anchor="end">¥600B</text>
+<line x1="90" y1="270.9" x2="554" y2="270.9" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="83" y="274.9" font-size="10" fill="#64748B" text-anchor="end">¥900B</text>
+<line x1="90" y1="198.2" x2="554" y2="198.2" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="83" y="202.2" font-size="10" fill="#64748B" text-anchor="end">¥1200B</text>
+<text x="560" y="493.0" font-size="10" fill="#B45309">0%</text>
+<text x="560" y="414.2" font-size="10" fill="#B45309">5%</text>
+<text x="560" y="335.5" font-size="10" fill="#B45309">10%</text>
+<text x="560" y="256.8" font-size="10" fill="#B45309">15%</text>
+<text x="560" y="178.0" font-size="10" fill="#B45309">20%</text>
+<rect x="100.2" y="424.9" width="26.0" height="64.1" fill="#1D4ED8" opacity="0.86"/>
+<rect x="100.2" y="386.2" width="26.0" height="38.7" fill="#0F766E" opacity="0.86"/>
+<rect x="100.2" y="353.7" width="26.0" height="32.5" fill="#15803D" opacity="0.86"/>
+<rect x="100.2" y="343.0" width="26.0" height="10.7" fill="#6D28D9" opacity="0.86"/>
+<rect x="100.2" y="335.9" width="26.0" height="7.1" fill="#94A3B8" opacity="0.86"/>
+<text x="113.2" y="330.9" font-size="9.2" font-weight="700" fill="#0F172A" text-anchor="middle">632</text>
+<text x="113.2" y="506" font-size="10" fill="#334155" text-anchor="middle">27E</text>
+<rect x="146.6" y="420.4" width="26.0" height="68.6" fill="#1D4ED8" opacity="0.86"/>
+<rect x="146.6" y="376.0" width="26.0" height="44.4" fill="#0F766E" opacity="0.86"/>
+<rect x="146.6" y="337.5" width="26.0" height="38.6" fill="#15803D" opacity="0.86"/>
+<rect x="146.6" y="325.8" width="26.0" height="11.7" fill="#6D28D9" opacity="0.86"/>
+<rect x="146.6" y="317.5" width="26.0" height="8.3" fill="#94A3B8" opacity="0.86"/>
+<text x="159.6" y="506" font-size="10" fill="#334155" text-anchor="middle">28E</text>
+<rect x="193.0" y="416.3" width="26.0" height="72.7" fill="#1D4ED8" opacity="0.86"/>
+<rect x="193.0" y="366.4" width="26.0" height="49.8" fill="#0F766E" opacity="0.86"/>
+<rect x="193.0" y="322.0" width="26.0" height="44.4" fill="#15803D" opacity="0.86"/>
+<rect x="193.0" y="309.3" width="26.0" height="12.7" fill="#6D28D9" opacity="0.86"/>
+<rect x="193.0" y="299.9" width="26.0" height="9.4" fill="#94A3B8" opacity="0.86"/>
+<text x="206.0" y="506" font-size="10" fill="#334155" text-anchor="middle">29E</text>
+<rect x="239.4" y="412.7" width="26.0" height="76.3" fill="#1D4ED8" opacity="0.86"/>
+<rect x="239.4" y="357.8" width="26.0" height="54.9" fill="#0F766E" opacity="0.86"/>
+<rect x="239.4" y="307.8" width="26.0" height="50.0" fill="#15803D" opacity="0.86"/>
+<rect x="239.4" y="294.2" width="26.0" height="13.6" fill="#6D28D9" opacity="0.86"/>
+<rect x="239.4" y="283.8" width="26.0" height="10.4" fill="#94A3B8" opacity="0.86"/>
+<text x="252.4" y="278.8" font-size="9.2" font-weight="700" fill="#0F172A" text-anchor="middle">847</text>
+<text x="252.4" y="506" font-size="10" fill="#334155" text-anchor="middle">30E</text>
+<rect x="285.8" y="408.9" width="26.0" height="80.1" fill="#1D4ED8" opacity="0.86"/>
+<rect x="285.8" y="349.3" width="26.0" height="59.7" fill="#0F766E" opacity="0.86"/>
+<rect x="285.8" y="294.4" width="26.0" height="54.8" fill="#15803D" opacity="0.86"/>
+<rect x="285.8" y="280.0" width="26.0" height="14.4" fill="#6D28D9" opacity="0.86"/>
+<rect x="285.8" y="268.6" width="26.0" height="11.4" fill="#94A3B8" opacity="0.86"/>
+<text x="298.8" y="506" font-size="10" fill="#334155" text-anchor="middle">31E</text>
+<rect x="332.2" y="405.5" width="26.0" height="83.5" fill="#1D4ED8" opacity="0.86"/>
+<rect x="332.2" y="341.3" width="26.0" height="64.2" fill="#0F766E" opacity="0.86"/>
+<rect x="332.2" y="281.8" width="26.0" height="59.5" fill="#15803D" opacity="0.86"/>
+<rect x="332.2" y="266.6" width="26.0" height="15.2" fill="#6D28D9" opacity="0.86"/>
+<rect x="332.2" y="254.3" width="26.0" height="12.3" fill="#94A3B8" opacity="0.86"/>
+<text x="345.2" y="506" font-size="10" fill="#334155" text-anchor="middle">32E</text>
+<rect x="378.6" y="403.1" width="26.0" height="85.9" fill="#1D4ED8" opacity="0.86"/>
+<rect x="378.6" y="335.1" width="26.0" height="68.0" fill="#0F766E" opacity="0.86"/>
+<rect x="378.6" y="271.6" width="26.0" height="63.6" fill="#15803D" opacity="0.86"/>
+<rect x="378.6" y="255.8" width="26.0" height="15.8" fill="#6D28D9" opacity="0.86"/>
+<rect x="378.6" y="242.6" width="26.0" height="13.2" fill="#94A3B8" opacity="0.86"/>
+<text x="391.6" y="237.6" font-size="9.2" font-weight="700" fill="#0F172A" text-anchor="middle">1017</text>
+<text x="391.6" y="506" font-size="10" fill="#334155" text-anchor="middle">33E</text>
+<rect x="425.0" y="401.1" width="26.0" height="87.9" fill="#1D4ED8" opacity="0.86"/>
+<rect x="425.0" y="329.6" width="26.0" height="71.5" fill="#0F766E" opacity="0.86"/>
+<rect x="425.0" y="262.3" width="26.0" height="67.3" fill="#15803D" opacity="0.86"/>
+<rect x="425.0" y="246.0" width="26.0" height="16.3" fill="#6D28D9" opacity="0.86"/>
+<rect x="425.0" y="232.1" width="26.0" height="13.9" fill="#94A3B8" opacity="0.86"/>
+<text x="438.0" y="506" font-size="10" fill="#334155" text-anchor="middle">34E</text>
+<rect x="471.4" y="399.5" width="26.0" height="89.5" fill="#1D4ED8" opacity="0.86"/>
+<rect x="471.4" y="324.9" width="26.0" height="74.6" fill="#0F766E" opacity="0.86"/>
+<rect x="471.4" y="254.2" width="26.0" height="70.7" fill="#15803D" opacity="0.86"/>
+<rect x="471.4" y="237.5" width="26.0" height="16.7" fill="#6D28D9" opacity="0.86"/>
+<rect x="471.4" y="222.9" width="26.0" height="14.6" fill="#94A3B8" opacity="0.86"/>
+<text x="484.4" y="506" font-size="10" fill="#334155" text-anchor="middle">35E</text>
+<rect x="517.8" y="398.4" width="26.0" height="90.6" fill="#1D4ED8" opacity="0.86"/>
+<rect x="517.8" y="321.1" width="26.0" height="77.3" fill="#0F766E" opacity="0.86"/>
+<rect x="517.8" y="247.5" width="26.0" height="73.6" fill="#15803D" opacity="0.86"/>
+<rect x="517.8" y="230.5" width="26.0" height="17.1" fill="#6D28D9" opacity="0.86"/>
+<rect x="517.8" y="215.3" width="26.0" height="15.1" fill="#94A3B8" opacity="0.86"/>
+<text x="530.8" y="210.3" font-size="9.2" font-weight="700" fill="#0F172A" text-anchor="middle">1130</text>
+<text x="530.8" y="506" font-size="10" fill="#334155" text-anchor="middle">36E</text>
+<polyline points="113.2,312.8 159.6,309.0 206.0,300.1 252.4,292.9 298.8,287.6 345.2,287.7 391.6,286.6 438.0,287.0 484.4,287.4 530.8,287.2" fill="none" stroke="#B45309" stroke-width="2.5"/>
+<circle cx="113.2" cy="312.8" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<text x="113.2" y="304.8" font-size="9.5" font-weight="700" fill="#B45309" text-anchor="middle">11.2%</text>
+<circle cx="159.6" cy="309.0" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="206.0" cy="300.1" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="252.4" cy="292.9" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="298.8" cy="287.6" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<text x="298.8" y="279.6" font-size="9.5" font-weight="700" fill="#B45309" text-anchor="middle">12.8%</text>
+<circle cx="345.2" cy="287.7" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="391.6" cy="286.6" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="438.0" cy="287.0" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="484.4" cy="287.4" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="530.8" cy="287.2" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<text x="530.8" y="279.2" font-size="9.5" font-weight="700" fill="#B45309" text-anchor="middle">12.8%</text>
+<rect x="64.0" y="524" width="10" height="10" rx="2" fill="#1D4ED8"/>
+<text x="78.0" y="533" font-size="10" fill="#334155">国内动力</text>
+<rect x="160.0" y="524" width="10" height="10" rx="2" fill="#0F766E"/>
+<text x="174.0" y="533" font-size="10" fill="#334155">海外动力</text>
+<rect x="256.0" y="524" width="10" height="10" rx="2" fill="#15803D"/>
+<text x="270.0" y="533" font-size="10" fill="#334155">储能系统</text>
+<rect x="352.0" y="524" width="10" height="10" rx="2" fill="#6D28D9"/>
+<text x="366.0" y="533" font-size="10" fill="#334155">材料/矿产</text>
+<rect x="448.0" y="524" width="10" height="10" rx="2" fill="#94A3B8"/>
+<text x="462.0" y="533" font-size="10" fill="#334155">LRS/其他</text>
+<line x1="64" y1="551" x2="82" y2="551" stroke="#B45309" stroke-width="2.5"/>
+<text x="88" y="555" font-size="10.5" fill="#B45309">右轴折线：主营核心 EBIT 率（2027E 11.2% 双税负低谷 → 2036E 12.8% 稳态）</text>
+<rect x="618" y="102" width="562" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="634" y="128" font-size="13.5" font-weight="700" fill="#0F172A">右：欧洲 2.7× 重资本开支约束下的 10 年 FCFF 释放轨 (¥B)</text>
+<text x="634" y="146" font-size="11" fill="#64748B">10Y 累计 CapEx ¥802.9B（含欧厂 ¥4.2–5.0B/10GWh），27E 账期回吐后 FCFF 升至 ¥101.6B</text>
+<line x1="668" y1="489.0" x2="1158" y2="489.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="661" y="493.0" font-size="10" fill="#64748B" text-anchor="end">¥0B</text>
+<line x1="668" y1="410.2" x2="1158" y2="410.2" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="661" y="414.2" font-size="10" fill="#64748B" text-anchor="end">¥30B</text>
+<line x1="668" y1="331.5" x2="1158" y2="331.5" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="661" y="335.5" font-size="10" fill="#64748B" text-anchor="end">¥60B</text>
+<line x1="668" y1="252.8" x2="1158" y2="252.8" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="661" y="256.8" font-size="10" fill="#64748B" text-anchor="end">¥90B</text>
+<line x1="668" y1="174.0" x2="1158" y2="174.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="661" y="178.0" font-size="10" fill="#64748B" text-anchor="end">¥120B</text>
+<rect x="676.5" y="324.1" width="14" height="164.8" rx="2" fill="#B91C1C" opacity="0.75"/>
+<rect x="694.5" y="471.3" width="14" height="17.7" rx="2" fill="#0F766E" opacity="0.88"/>
+<text x="701.5" y="466.3" font-size="9.2" font-weight="700" fill="#0F766E" text-anchor="middle">6.8</text>
+<text x="692.5" y="506" font-size="10" fill="#334155" text-anchor="middle">27E</text>
+<rect x="725.5" y="292.5" width="14" height="196.5" rx="2" fill="#B91C1C" opacity="0.75"/>
+<rect x="743.5" y="404.5" width="14" height="84.5" rx="2" fill="#0F766E" opacity="0.88"/>
+<text x="741.5" y="506" font-size="10" fill="#334155" text-anchor="middle">28E</text>
+<rect x="774.5" y="273.3" width="14" height="215.7" rx="2" fill="#B91C1C" opacity="0.75"/>
+<rect x="792.5" y="382.9" width="14" height="106.1" rx="2" fill="#0F766E" opacity="0.88"/>
+<text x="790.5" y="506" font-size="10" fill="#334155" text-anchor="middle">29E</text>
+<rect x="823.5" y="263.0" width="14" height="226.0" rx="2" fill="#B91C1C" opacity="0.75"/>
+<rect x="841.5" y="354.3" width="14" height="134.7" rx="2" fill="#0F766E" opacity="0.88"/>
+<text x="848.5" y="349.3" font-size="9.2" font-weight="700" fill="#0F766E" text-anchor="middle">51.3</text>
+<text x="839.5" y="506" font-size="10" fill="#334155" text-anchor="middle">30E</text>
+<rect x="872.5" y="264.5" width="14" height="224.5" rx="2" fill="#B91C1C" opacity="0.75"/>
+<rect x="890.5" y="320.5" width="14" height="168.5" rx="2" fill="#0F766E" opacity="0.88"/>
+<text x="888.5" y="506" font-size="10" fill="#334155" text-anchor="middle">31E</text>
+<rect x="921.5" y="267.0" width="14" height="222.0" rx="2" fill="#B91C1C" opacity="0.75"/>
+<rect x="939.5" y="294.1" width="14" height="194.9" rx="2" fill="#0F766E" opacity="0.88"/>
+<text x="937.5" y="506" font-size="10" fill="#334155" text-anchor="middle">32E</text>
+<rect x="970.5" y="273.7" width="14" height="215.3" rx="2" fill="#B91C1C" opacity="0.75"/>
+<rect x="988.5" y="267.1" width="14" height="221.9" rx="2" fill="#0F766E" opacity="0.88"/>
+<text x="995.5" y="262.1" font-size="9.2" font-weight="700" fill="#0F766E" text-anchor="middle">84.6</text>
+<text x="986.5" y="506" font-size="10" fill="#334155" text-anchor="middle">33E</text>
+<rect x="1019.5" y="270.6" width="14" height="218.4" rx="2" fill="#B91C1C" opacity="0.75"/>
+<rect x="1037.5" y="254.0" width="14" height="235.0" rx="2" fill="#0F766E" opacity="0.88"/>
+<text x="1035.5" y="506" font-size="10" fill="#334155" text-anchor="middle">34E</text>
+<rect x="1068.5" y="273.4" width="14" height="215.6" rx="2" fill="#B91C1C" opacity="0.75"/>
+<rect x="1086.5" y="240.0" width="14" height="249.0" rx="2" fill="#0F766E" opacity="0.88"/>
+<text x="1084.5" y="506" font-size="10" fill="#334155" text-anchor="middle">35E</text>
+<rect x="1117.5" y="280.3" width="14" height="208.7" rx="2" fill="#B91C1C" opacity="0.75"/>
+<rect x="1135.5" y="222.4" width="14" height="266.6" rx="2" fill="#0F766E" opacity="0.88"/>
+<text x="1142.5" y="217.4" font-size="9.2" font-weight="700" fill="#0F766E" text-anchor="middle">101.6</text>
+<text x="1133.5" y="506" font-size="10" fill="#334155" text-anchor="middle">36E</text>
+<polyline points="692.5,396.5 741.5,383.5 790.5,370.0 839.5,357.8 888.5,348.2 937.5,341.2 986.5,336.7 1035.5,332.6 1084.5,329.9 1133.5,328.9" fill="none" stroke="#1D4ED8" stroke-width="2.2" stroke-dasharray="4,2"/>
+<circle cx="692.5" cy="396.5" r="3.0" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<circle cx="741.5" cy="383.5" r="3.0" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<circle cx="790.5" cy="370.0" r="3.0" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<circle cx="839.5" cy="357.8" r="3.0" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<circle cx="888.5" cy="348.2" r="3.0" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<circle cx="937.5" cy="341.2" r="3.0" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<circle cx="986.5" cy="336.7" r="3.0" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<circle cx="1035.5" cy="332.6" r="3.0" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<circle cx="1084.5" cy="329.9" r="3.0" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<circle cx="1133.5" cy="328.9" r="3.0" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<rect x="668" y="524" width="11" height="11" rx="2" fill="#0F766E"/>
+<text x="683" y="533" font-size="10.2" fill="#334155">无杠杆 FCFF (10Y 累计 ¥639.6B)</text>
+<rect x="886" y="524" width="11" height="11" rx="2" fill="#B91C1C" opacity="0.75"/>
+<text x="901" y="533" font-size="10.2" fill="#334155">年度 CapEx (10Y ¥802.9B)</text>
+<line x1="668" y1="551" x2="686" y2="551" stroke="#1D4ED8" stroke-width="2.2" stroke-dasharray="4,2"/>
+<text x="692" y="555" font-size="10.5" fill="#1D4ED8">虚线：D&amp;A 折旧回流（2027E ¥35.3B → 2036E ¥61.0B，欧洲扩产高折旧摊薄）</text>
+  <text x="40" y="594" font-size="10.5" fill="#64748B">来源：宁德时代 2025 年报 / 2026H1&amp;Q3 财报与全周期 DCF 估值模型测算 | 报告基准日 2026-12-11（锚定 12/10 收盘 ¥202.12）| B = 十亿人民币</text>
+</svg>

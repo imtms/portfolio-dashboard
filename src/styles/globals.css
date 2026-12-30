@@ -216,6 +216,18 @@ a { color: inherit; text-decoration: none; }
 .prose pre { margin: 0 0 1.4em; padding: 0.875rem 1rem; overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface-subtle); }
 .prose pre code { padding: 0; border: 0; background: transparent; }
 .prose hr { margin-block: 2.25em; border: 0; border-block-start: 1px solid var(--border); }
+.prose img {
+  display: block;
+  inline-size: 100%;
+  max-inline-size: 100%;
+  block-size: auto;
+  margin: 1.25em auto;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: #ffffff;
+  box-shadow: var(--shadow-sm);
+}
 
 .table-scroll {
   inline-size: 100%;

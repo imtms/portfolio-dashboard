@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 650" width="1240" height="650" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1240" height="650" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1208" height="618" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="50" font-size="19" font-weight="700" fill="#0F172A">图 2｜葛兰素史克股权价值桥与 2026-12-30 IFRS 16 租赁桥法证纠偏</text>
+  <text x="40" y="72" font-size="12" fill="#64748B">保留 12/21 原基准 £16.13 同时显式列示 IFRS 16 双法纠偏 (£15.30 / £15.54)，彻底穿透 ViiV 盐野义双重分流</text>
+  <line x1="40" y1="84" x2="1200" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="36" y="98" width="606" height="502" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="52" y="124" font-size="13.8" font-weight="700" fill="#0F172A">左：零重复扣减 EV → 股权桥 (£B，保留 12/21 WACC 8.5%)</text>
+<text x="52" y="142" font-size="11" fill="#64748B">经营 EV £96.73B + 净桥 £-31.04B = 股权 £65.69B (£16.13/股，12/30 租赁纠偏见右)</text>
+<line x1="354" y1="158" x2="354" y2="545" stroke="#334155" stroke-width="1.2"/>
+<text x="52" y="179" font-size="10.8" font-weight="500" fill="#0F172A">显性期 10Y FCFF 现值 (45.9%)</text>
+<rect x="354" y="166" width="126.6" height="18" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="486.6" y="179" font-size="10.4" font-weight="700" fill="#0F766E">+£44.40B</text>
+<text x="52" y="222" font-size="10.8" font-weight="500" fill="#0F172A">永续终值现值 PV(TV) (54.1%)</text>
+<rect x="354" y="209" width="149.1" height="18" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="509.1" y="222" font-size="10.4" font-weight="700" fill="#1D4ED8">+£52.32B</text>
+<text x="52" y="265" font-size="10.8" font-weight="500" fill="#0F172A">Q3 报告净债 (含 Nuvalent 新债)</text>
+<rect x="294.9" y="252" width="59.1" height="18" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="288.9" y="265" font-size="10.4" font-weight="700" fill="#B91C1C" text-anchor="end">-£20.74B</text>
+<text x="52" y="308" font-size="10.8" font-weight="500" fill="#0F172A">Q4 FCF − Q2/Q3 除权两期股息</text>
+<rect x="352.0" y="295" width="2.0" height="18" rx="3" fill="#DC2626" opacity="0.88"/>
+<text x="346.0" y="308" font-size="10.4" font-weight="700" fill="#DC2626" text-anchor="end">-£0.05B</text>
+<text x="52" y="351" font-size="10.8" font-weight="500" fill="#0F172A">最低营运周转现金 (2% 营收)</text>
+<rect x="352.0" y="338" width="2.0" height="18" rx="3" fill="#EA580C" opacity="0.88"/>
+<text x="346.0" y="351" font-size="10.4" font-weight="700" fill="#EA580C" text-anchor="end">-£0.68B</text>
+<text x="52" y="394" font-size="10.8" font-weight="500" fill="#0F172A">全口径或有对价负债 CCL (盐野义£5.30B)</text>
+<rect x="335.1" y="381" width="18.9" height="18" rx="3" fill="#991B1B" opacity="0.88"/>
+<text x="329.1" y="394" font-size="10.4" font-weight="700" fill="#991B1B" text-anchor="end">-£6.63B</text>
+<text x="52" y="437" font-size="10.8" font-weight="500" fill="#0F172A">ViiV 21.7% 盐野义经济 NCI (非账面负值)</text>
+<rect x="345.4" y="424" width="8.6" height="18" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="339.4" y="437" font-size="10.4" font-weight="700" fill="#B45309" text-anchor="end">-£3.00B</text>
+<text x="52" y="480" font-size="10.8" font-weight="500" fill="#0F172A">养老金/法律 (-£0.50B) + 非经营股权 (+£0.56B)</text>
+<rect x="354" y="467" width="2.0" height="18" rx="3" fill="#15803D" opacity="0.88"/>
+<text x="362.0" y="480" font-size="10.4" font-weight="700" fill="#15803D">+£0.06B</text>
+<rect x="46" y="505" width="586" height="28" rx="4" fill="#DBEAFE" opacity="0.6"/>
+<text x="52" y="523" font-size="10.8" font-weight="700" fill="#0F172A">12/21 保留原口径归母股权 (4.073B 股)</text>
+<rect x="354" y="510" width="187.2" height="18" rx="3" fill="#0F172A" opacity="0.88"/>
+<text x="547.2" y="523" font-size="10.4" font-weight="700" fill="#0F172A">+£65.69B</text>
+<rect x="50" y="560" width="578" height="28" rx="4" fill="#FEE2E2"/>
+<text x="58" y="578" font-size="10.4" font-weight="700" fill="#B91C1C">重点警示：2026-12-30 IFRS 16 租赁桥纠偏后，真实 8.5% 内在价值为 £15.30–£15.54（见右）</text>
+<rect x="656" y="98" width="548" height="116" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-opacity="0.35"/>
+<text x="670" y="122" font-size="12.0" font-weight="700" fill="#B91C1C">2026-12-30 重大法证纠偏 ①｜IFRS 16 租赁桥口径错配修复 [E]</text>
+<text x="670" y="146" font-size="10.1" fill="#0F172A">• 原 12/21 模型净债含租约债 (~£0.95B)，da_pcts 含 ROU 折旧 (~0.60%) 却未扣持续 ROU 新增。</text>
+<text x="670" y="168" font-size="10.1" fill="#0F172A">• 法 A (Debt+ROU 新增 0.60% rev)：£15.30/股 (-0.82) [0.50–0.65% 对应 £15.24–£15.44]。</text>
+<text x="670" y="190" font-size="10.1" fill="#0F172A">• 法 B (现金租金口径，加回租债 £0.95B 并剔 ROU 折旧)：£15.54/股 (-0.59)，待 FY26 20-F 确权。</text>
+<rect x="656" y="226" width="548" height="116" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-opacity="0.35"/>
+<text x="670" y="250" font-size="12.0" font-weight="700" fill="#B45309">法证穿透 ②｜ViiV 双重分流：£6.63B CCL + £3.00B 经济 NCI</text>
+<text x="670" y="274" font-size="10.1" fill="#0F172A">• 2026.04 重组后盐野义占 ViiV 21.7%：9M26 付 CCL £1.05B，期末余额 £5.30B (集团 £6.63B)。</text>
+<text x="670" y="296" font-size="10.1" fill="#0F172A">• IFRS 账面 NCI 因 CCL 记账呈负值 (-£0.39B)；按 2026.04 交易定价应扣 £3.00B 经济 NCI。</text>
+<text x="670" y="318" font-size="10.1" fill="#0F172A">• 两项合计扣减 £9.63B (£2.36/股)，表观 10.1× Core PE 严重掩盖经济杠杆 (2.36× EBITDA)。</text>
+<rect x="656" y="354" width="548" height="116" rx="8" fill="#DBEAFE" stroke="#1D4ED8" stroke-opacity="0.35"/>
+<text x="670" y="378" font-size="12.0" font-weight="700" fill="#1D4ED8">法证穿透 ③｜9M26 Total vs Core 巨额剪刀差 (£3.63B 调整项)</text>
+<text x="670" y="402" font-size="10.1" fill="#0F172A">• 9M26 Core EBIT £8.53B (34.2%) vs 法定 IFRS EBIT £4.90B (19.7%，-28%)，差距达 14.5pp。</text>
+<text x="670" y="424" font-size="10.1" fill="#0F172A">• 含 Bellus camlipixant £1.33B + Alector £0.37B 减值、CCL 重估 £1.12B 与重构 £0.39B。</text>
+<text x="670" y="446" font-size="10.1" fill="#0F172A">• 4.75 年报告 FCF £20.69B，但整企并购耗 £16.31B (含 Nuvalent £7.14B)，真实盈余仅 £4.38B。</text>
+<rect x="656" y="482" width="548" height="116" rx="8" fill="#CCFBF1" stroke="#0F766E" stroke-opacity="0.35"/>
+<text x="670" y="506" font-size="12.0" font-weight="700" fill="#0F766E">法证穿透 ④｜双轨 OE 与 10Y 杠杆归母 OE 收敛验算</text>
+<text x="670" y="530" font-size="10.1" fill="#0F172A">• 轨道 B 严苛 OE (扣 3.5% 小并购)：£3.25B (£0.80/股)，P/OE 23.2×、收益率 4.31% (&lt;英债5.0%)。</text>
+<text x="670" y="552" font-size="10.1" fill="#0F172A">• 10Y 杠杆归母 OE 模型 (Ke 9.5%，逐年扣息/CCL/NCI)：£15.54/股，与法 B 现金租金重合。</text>
+<text x="670" y="574" font-size="10.1" fill="#0F172A">• 商誉+无形资产 £33.39B 致有形净资产深度为负 (-£15.03B)，另有 £17.05B 表外里程碑承诺。</text>
+  <text x="40" y="626" font-size="10.2" fill="#64748B">来源：GSK FY2025 20-F、Q3 2026 6-K、ViiV/Nuvalent 6-K与全周期 DCF 估值模型（含 2026-12-30 IFRS 16 租赁桥纠偏） | 原锚定日 2026-12-21</text>
+</svg>

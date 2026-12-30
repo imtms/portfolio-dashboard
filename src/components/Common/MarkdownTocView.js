@@ -109,6 +109,10 @@ export function MarkdownBody({ markdown, className = "", minLevel = 2, maxLevel 
         <table {...props}>{children}</table>
       </div>
     ),
+    img: ({ src, alt, ...props }) => (
+      // eslint-disable-next-line @next/next/no-img-element
+      <img src={src} alt={alt || ""} loading="lazy" decoding="async" {...props} />
+    ),
   };
 
   return (

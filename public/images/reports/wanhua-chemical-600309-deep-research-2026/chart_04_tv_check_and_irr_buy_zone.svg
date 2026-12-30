@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 620" width="1220" height="620" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1220" height="620" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1188" height="588" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="52" font-size="19.5" font-weight="700" fill="#0F172A">图 4｜万华化学终值经济性检验与 10 年持有 IRR / 强周期安全边际带</text>
+  <text x="40" y="74" font-size="12" fill="#64748B">现价 ¥69.81 下 10Y 现实 IRR 仅 6.91%；经 12/30 法证纠偏后，须严守观望直至深跌或连续两年实质降债</text>
+  <line x1="40" y1="86" x2="1180" y2="86" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="40" y="102" width="560" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="128" font-size="13.5" font-weight="700" fill="#0F172A">左：终值经济性检验 (TV 占 EV 51.6%) 与反向 DCF</text>
+<text x="56" y="146" font-size="11" fill="#64748B">终值占比 51.6% 属温和区间，但扣除 NCI 误计净债垫 (-¥3.70) 后零增长终值仅 ¥48.54</text>
+<rect x="64" y="170" width="247.9" height="32" rx="4" fill="#1D4ED8" opacity="0.88"/>
+<rect x="311.9" y="170" width="264.1" height="32" rx="4" fill="#B45309" opacity="0.85"/>
+<text x="188.0" y="190" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">显式期现值 ¥152.0B (48.4%)</text>
+<text x="444.0" y="190" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">ROIC 终值现值 ¥161.9B (51.6%)</text>
+<text x="226" y="241" font-size="10.4" fill="#0F172A" text-anchor="end">12/11 A 股市场现价</text>
+<rect x="234" y="228" width="247.0" height="18" rx="3" fill="#0F172A" opacity="0.88"/>
+<text x="487.0" y="241" font-size="10.2" font-weight="700" fill="#0F172A">¥69.81</text>
+<text x="226" y="280" font-size="10.4" fill="#0F172A" text-anchor="end">12/11 历史基准 (WACC 9.0%)</text>
+<rect x="234" y="267" width="222.7" height="18" rx="3" fill="#64748B" opacity="0.88"/>
+<text x="462.7" y="280" font-size="10.2" font-weight="700" fill="#64748B">¥62.94 (-10.9%)</text>
+<text x="226" y="319" font-size="10.4" fill="#0F172A" text-anchor="end">历史终值独立下调 -20%</text>
+<rect x="234" y="306" width="190.0" height="18" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="430.0" y="319" font-size="10.2" font-weight="700" fill="#0F766E">¥53.70 (-30.0%)</text>
+<text x="226" y="358" font-size="10.4" fill="#0F172A" text-anchor="end">历史 Y10 零增长终值 (扣NCI前)</text>
+<rect x="234" y="345" width="184.8" height="18" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="424.8" y="358" font-size="10.2" font-weight="700" fill="#B45309">¥52.24 (-33.6%)</text>
+<text x="226" y="397" font-size="10.4" fill="#0F172A" text-anchor="end">RT5: 零增长终值 (扣 NCI 纠偏)</text>
+<rect x="234" y="384" width="171.8" height="18" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="411.8" y="397" font-size="10.2" font-weight="700" fill="#B91C1C">¥48.54 (-43.8%)</text>
+<rect x="56" y="434" width="528" height="124" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="66" y="456" font-size="12" font-weight="700" fill="#0F172A">反向 DCF 与债务约束诊断（不混用隐含 WACC 与持有 IRR）</text>
+<text x="66" y="478" font-size="10.8" fill="#334155">• 12/11 历史模型反解现价 ¥69.81 隐含 WACC = <tspan font-weight="700" fill="#B91C1C">8.50%</tspan>（固定 9.0% 需全期 EBIT 率 +0.78pp）</text>
+<text x="66" y="498" font-size="10.8" fill="#334155">• 零增长检验：Y10 FCFF ¥27.09B 须飙升至 ¥40.50B (+49.5%) 才可支撑现价</text>
+<text x="66" y="518" font-size="10.8" fill="#334155">• 12/30 法证 9.5% 终值占 EV 49.5%；10Y 归母累计 FCFF ¥183.8B</text>
+<text x="66" y="540" font-size="10.4" font-weight="700" fill="#B45309">杠杆警示：2021–2025 五年扣息 FCF 累计 -¥27.8B；9M26 净债反升 +¥6.36B 至 ¥87.7B</text>
+<rect x="618" y="102" width="562" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="634" y="128" font-size="13.5" font-weight="700" fill="#0F172A">右：10 年股东持有 IRR（A 股 0% 税）与强周期安全边际带</text>
+<text x="634" y="146" font-size="11" fill="#64748B">统一 forensic_ext 口径（12× Y10 归母 NOPAT 退出、45% 派息、留存 75 折）</text>
+<line x1="1048.4" y1="164" x2="1048.4" y2="328" stroke="#15803D" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="1048.4" y="161" font-size="9.8" font-weight="700" fill="#15803D" text-anchor="middle">10% 门槛</text>
+<text x="818" y="187" font-size="10.4" fill="#0F172A" text-anchor="end">现实派息轨 10Y IRR (45%派息)</text>
+<rect x="826" y="174" width="153.7" height="20" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="985.7" y="188" font-size="10.5" font-weight="700" fill="#B91C1C">6.91%</text>
+<text x="818" y="227" font-size="10.4" fill="#0F172A" text-anchor="end">理性全分配轨 10Y IRR (分红+回购)</text>
+<rect x="826" y="214" width="200.8" height="20" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="1032.8" y="228" font-size="10.5" font-weight="700" fill="#B45309">9.03%</text>
+<text x="818" y="267" font-size="10.4" fill="#0F172A" text-anchor="end">对照：12/11 现价隐含无杠杆 WACC</text>
+<rect x="826" y="254" width="189.0" height="20" rx="3" fill="#64748B" opacity="0.88"/>
+<text x="1021.0" y="268" font-size="10.5" font-weight="700" fill="#64748B">8.50%</text>
+<text x="818" y="307" font-size="10.4" fill="#0F172A" text-anchor="end">对照：化工严尺 WACC (9.5% / 10.0%)</text>
+<rect x="826" y="294" width="222.4" height="20" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="1054.4" y="308" font-size="10.5" font-weight="700" fill="#1D4ED8">9.5% / 10.0%</text>
+<rect x="632" y="354" width="534" height="204" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="642" y="376" font-size="12" font-weight="700" fill="#0F172A">600309.SH 强周期高杠杆买价阶梯 (vs 12/11 现价 ¥69.81)</text>
+<rect x="640" y="386" width="518" height="22" rx="3" fill="#E2E8F0"/>
+<text x="648" y="401" font-size="10.2" font-weight="700" fill="#0F172A">纪律档位</text>
+<text x="866" y="401" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="end">买价 (¥)</text>
+<text x="934" y="401" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="end">较现价</text>
+<text x="950" y="401" font-size="10.2" font-weight="700" fill="#0F172A">定位说明</text>
+<text x="648" y="428" font-size="10.2" fill="#334155">10% 现实 10Y IRR 买价 (历史基准)</text>
+<text x="866" y="428" font-size="10.6" font-weight="700" fill="#1D4ED8" text-anchor="end">¥54.72</text>
+<text x="934" y="428" font-size="10.3" font-weight="700" fill="#B91C1C" text-anchor="end">-21.6%</text>
+<text x="950" y="428" font-size="10.0" fill="#64748B">尚未充分计入周期低谷</text>
+<rect x="640" y="440" width="518" height="25" fill="#F8FAFC"/>
+<text x="648" y="456" font-size="10.2" fill="#334155">12% 现实 10Y IRR / 历史 25% 边际</text>
+<text x="866" y="456" font-size="10.6" font-weight="700" fill="#1D4ED8" text-anchor="end">¥47.05</text>
+<text x="934" y="456" font-size="10.3" font-weight="700" fill="#B91C1C" text-anchor="end">-32.6%</text>
+<text x="950" y="456" font-size="10.0" fill="#64748B">紧贴 12/30 法证 9.5% 锚 ¥46.56</text>
+<text x="648" y="484" font-size="10.2" fill="#334155">12/30 法证 9.5% 基准 (0% 折价)</text>
+<text x="866" y="484" font-size="10.6" font-weight="700" fill="#1D4ED8" text-anchor="end">¥46.56</text>
+<text x="934" y="484" font-size="10.3" font-weight="700" fill="#B91C1C" text-anchor="end">-33.3%</text>
+<text x="950" y="484" font-size="10.0" fill="#64748B">纠偏后合理中枢（无边际）</text>
+<rect x="640" y="496" width="518" height="25" fill="#F8FAFC"/>
+<text x="648" y="512" font-size="10.2" fill="#334155">15% 现实 10Y IRR 深度买价</text>
+<text x="866" y="512" font-size="10.6" font-weight="700" fill="#1D4ED8" text-anchor="end">¥37.88</text>
+<text x="934" y="512" font-size="10.3" font-weight="700" fill="#B91C1C" text-anchor="end">-45.7%</text>
+<text x="950" y="512" font-size="10.0" fill="#64748B">对应法证 9.5% ~19% 折价</text>
+<text x="648" y="540" font-size="10.2" fill="#334155">12/30 法证 9.5% 25% 极苛击球线</text>
+<text x="866" y="540" font-size="10.6" font-weight="700" fill="#1D4ED8" text-anchor="end">¥34.92</text>
+<text x="934" y="540" font-size="10.3" font-weight="700" fill="#B91C1C" text-anchor="end">-50.0%</text>
+<text x="950" y="540" font-size="10.0" fill="#64748B">真正周期寒冬绝对底线</text>
+  <text x="40" y="594" font-size="10.5" fill="#64748B">来源：万华化学 2025 年报 / 2026Q3 财报与全周期 DCF 估值模型（含 12/30 核查纠偏） | 原报告日 2026-12-11 (¥69.81) | B = 十亿人民币</text>
+</svg>

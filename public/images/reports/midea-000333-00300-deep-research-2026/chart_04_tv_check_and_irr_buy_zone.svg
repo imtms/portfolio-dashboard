@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 620" width="1220" height="620" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1220" height="620" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1188" height="588" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="52" font-size="19.5" font-weight="700" fill="#0F172A">图 4｜美的集团终值经济性检验与 10 年持有 IRR / 安全边际参考带</text>
+  <text x="40" y="74" font-size="12" fill="#64748B">已持仓底仓紧贴 8% 下沿（可持有收息不追高），空仓新资金严守 ¥70–¥71（12% 4引擎 / 10% FCFF IRR）击球纪律</text>
+  <line x1="40" y1="86" x2="1180" y2="86" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="40" y="102" width="560" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="128" font-size="13.5" font-weight="700" fill="#0F172A">左：终值经济性检验 (TV 占 EV 55.4%) 与反向 DCF</text>
+<text x="56" y="146" font-size="11" fill="#64748B">ROIC 终值占比 55.4%（退出 11.6× EV/EBIT）；现价需将终值现值抬高 +13.5% 方可打平</text>
+<rect x="64" y="170" width="228.5" height="32" rx="4" fill="#1D4ED8" opacity="0.88"/>
+<rect x="292.5" y="170" width="283.5" height="32" rx="4" fill="#B45309" opacity="0.85"/>
+<text x="178.3" y="190" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">显式期现值 ¥270.5B (44.6%)</text>
+<text x="434.3" y="190" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">ROIC 终值现值 ¥335.5B (55.4%)</text>
+<text x="220" y="249" font-size="10.8" fill="#0F172A" text-anchor="end">12/23 A 股市场现价</text>
+<rect x="228" y="236" width="255.0" height="20" rx="3" fill="#0F172A" opacity="0.88"/>
+<text x="489.0" y="250" font-size="10.4" font-weight="700" fill="#0F172A">¥94.93</text>
+<text x="220" y="295" font-size="10.8" fill="#0F172A" text-anchor="end">六分部基准 (WACC 8.8%)</text>
+<rect x="228" y="282" width="238.7" height="20" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="472.7" y="296" font-size="10.4" font-weight="700" fill="#1D4ED8">¥88.89 (MoS -6.8%)</text>
+<text x="220" y="341" font-size="10.8" fill="#0F172A" text-anchor="end">终值独立下调 -20% (固定桥)</text>
+<rect x="228" y="328" width="214.7" height="20" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="448.7" y="342" font-size="10.4" font-weight="700" fill="#0F766E">¥79.93 (MoS -18.8%)</text>
+<text x="220" y="387" font-size="10.8" fill="#0F172A" text-anchor="end">Y10 零增长永续替换终值</text>
+<rect x="228" y="374" width="205.9" height="20" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="439.9" y="388" font-size="10.4" font-weight="700" fill="#B45309">¥76.66 (MoS -23.8%)</text>
+<rect x="56" y="434" width="528" height="124" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="66" y="456" font-size="12" font-weight="700" fill="#0F172A">三类收益率严格分列（绝不混用 WACC / OE 收益率 / 持有 IRR）</text>
+<text x="66" y="478" font-size="10.8" fill="#334155">• 现价 ¥94.93 反解企业无杠杆隐含 WACC = <tspan font-weight="700" fill="#1D4ED8">8.37%</tspan>（对应全期 EBIT 率需 +0.71pp）</text>
+<text x="66" y="498" font-size="10.8" fill="#334155">• 零增长检验：Y10 FCFF ¥49.88B 若不增长，需达 ¥77.89B (+56.2%) 方支撑现价</text>
+<text x="66" y="518" font-size="10.8" fill="#334155">• 纯 A 股 4 引擎 Core-EPS 模型 (14×退出, g=4%): 10Y IRR = <tspan font-weight="700" fill="#0F766E">8.03%</tspan>（紧贴 8% 底仓下沿）</text>
+<text x="66" y="540" font-size="10.4" font-weight="700" fill="#B45309">A/H 通道提示：港股通 20% 红利税损耗 -0.99pp/年，须 H 折价 ≥14.1% 才优于免税 A 股</text>
+<rect x="618" y="102" width="562" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="634" y="128" font-size="13.5" font-weight="700" fill="#0F172A">右：标准 10 年股东持有 IRR 与目标买价阶梯 (0% A 股税)</text>
+<text x="634" y="146" font-size="11" fill="#64748B">统一 forensic_ext 口径（14× Y10 NOPAT 退出、65% 派息、留存 75 折）vs 纯 A 股 4 引擎对照</text>
+<line x1="1060.3" y1="164" x2="1060.3" y2="328" stroke="#15803D" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="1060.3" y="161" font-size="9.8" font-weight="700" fill="#15803D" text-anchor="middle">10% 门槛</text>
+<text x="824" y="187" font-size="10.3" fill="#0F172A" text-anchor="end">统一 FCFF 现实轨 10Y IRR (65%派息)</text>
+<rect x="832" y="174" width="142.9" height="20" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="980.9" y="188" font-size="10.5" font-weight="700" fill="#B91C1C">6.26%</text>
+<text x="824" y="227" font-size="10.3" fill="#0F172A" text-anchor="end">统一 FCFF 理性全分配轨 10Y IRR</text>
+<rect x="832" y="214" width="160.7" height="20" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="998.7" y="228" font-size="10.5" font-weight="700" fill="#B45309">7.04%</text>
+<text x="824" y="267" font-size="10.3" fill="#0F172A" text-anchor="end">纯 A 股 4 引擎模型 (Core EPS 14×)</text>
+<rect x="832" y="254" width="183.4" height="20" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="1021.4" y="268" font-size="10.5" font-weight="700" fill="#0F766E">8.03%</text>
+<text x="824" y="307" font-size="10.3" fill="#0F172A" text-anchor="end">对照：现价隐含无杠杆 WACC</text>
+<rect x="832" y="294" width="191.1" height="20" rx="3" fill="#64748B" opacity="0.88"/>
+<text x="1029.1" y="308" font-size="10.5" font-weight="700" fill="#64748B">8.37%</text>
+<rect x="632" y="354" width="534" height="204" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="642" y="376" font-size="12" font-weight="700" fill="#0F172A">000333.SZ 目标买价阶梯与目标 IRR 阈值 (vs 现价 ¥94.93)</text>
+<rect x="640" y="386" width="518" height="22" rx="3" fill="#E2E8F0"/>
+<text x="648" y="401" font-size="10.2" font-weight="700" fill="#0F172A">纪律档位</text>
+<text x="882" y="401" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="end">买价 (¥)</text>
+<text x="942" y="401" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="end">较现价</text>
+<text x="956" y="401" font-size="10.2" font-weight="700" fill="#0F172A">定位说明</text>
+<text x="648" y="428" font-size="10.2" fill="#334155">纯 A 股 10% IRR / 回购均价</text>
+<text x="882" y="428" font-size="10.5" font-weight="700" fill="#1D4ED8" text-anchor="end">¥81.5–82.0</text>
+<text x="942" y="428" font-size="10.3" font-weight="700" fill="#B91C1C" text-anchor="end">-13.6%</text>
+<text x="956" y="428" font-size="10.0" fill="#64748B">14× 核心 PE 合理加仓锚</text>
+<rect x="640" y="440" width="518" height="25" fill="#F8FAFC"/>
+<text x="648" y="456" font-size="10.2" fill="#334155">8.8% 基准 20% 长期价值击球线</text>
+<text x="882" y="456" font-size="10.5" font-weight="700" fill="#1D4ED8" text-anchor="end">¥71.11</text>
+<text x="942" y="456" font-size="10.3" font-weight="700" fill="#B91C1C" text-anchor="end">-25.1%</text>
+<text x="956" y="456" font-size="10.0" fill="#64748B">对应 12% 4引擎 / 6.1% 股息</text>
+<text x="648" y="484" font-size="10.2" fill="#334155">统一 FCFF 10% 现实 IRR 买价</text>
+<text x="882" y="484" font-size="10.5" font-weight="700" fill="#1D4ED8" text-anchor="end">¥70.42</text>
+<text x="942" y="484" font-size="10.3" font-weight="700" fill="#B91C1C" text-anchor="end">-25.8%</text>
+<text x="956" y="484" font-size="10.0" fill="#64748B">与 20% 基准击球线高度重合</text>
+<rect x="640" y="496" width="518" height="25" fill="#F8FAFC"/>
+<text x="648" y="512" font-size="10.2" fill="#334155">9.5% 统一严尺 20% 极苛击球线</text>
+<text x="882" y="512" font-size="10.5" font-weight="700" fill="#1D4ED8" text-anchor="end">¥64.43</text>
+<text x="942" y="512" font-size="10.3" font-weight="700" fill="#B91C1C" text-anchor="end">-32.1%</text>
+<text x="956" y="512" font-size="10.0" fill="#64748B">兼顾 Zero-Float 下行保护</text>
+<text x="648" y="540" font-size="10.2" fill="#334155">统一 FCFF 12% 现实 IRR 买价</text>
+<text x="882" y="540" font-size="10.5" font-weight="700" fill="#1D4ED8" text-anchor="end">¥60.47</text>
+<text x="942" y="540" font-size="10.3" font-weight="700" fill="#B91C1C" text-anchor="end">-36.3%</text>
+<text x="956" y="540" font-size="10.0" fill="#64748B">精确覆盖 RT4 极限底线 ¥60.55</text>
+  <text x="40" y="594" font-size="10.5" fill="#64748B">来源：美的集团 2025 年报 / 2026Q3 财报 / 12-12 注销公告与全周期 DCF 估值模型测算 | 12/23 滚存基准（A 股 ¥94.93）| B = 十亿人民币</text>
+</svg>

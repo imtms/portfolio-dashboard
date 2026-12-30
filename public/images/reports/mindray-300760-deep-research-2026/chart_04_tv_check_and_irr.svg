@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 650" width="1240" height="650" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1240" height="650" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1208" height="618" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="50" font-size="19" font-weight="700" fill="#0F172A">图 4｜迈瑞医疗终值经济学检验、十年持有 IRR 与目标买价阶梯</text>
+  <text x="40" y="72" font-size="12" fill="#64748B">现价 ¥184.98 仅提供 7.16% 现实 10Y 股东持有 IRR（全分配 7.92%）；需回调至 ¥120–¥140 区间方进入高胜率安全边际带</text>
+  <line x1="40" y1="84" x2="1200" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="36" y="98" width="578" height="502" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="52" y="124" font-size="13.8" font-weight="700" fill="#0F172A">左：终值经济学检验 (本部 TV 占比 56.4%) 与反向 DCF</text>
+<text x="52" y="142" font-size="11" fill="#64748B">严格区分“反向 DCF 隐含 WACC”与右图“10 年股东持有 IRR”，绝不混用口径</text>
+<text x="60" y="158" font-size="11" font-weight="700" fill="#334155">本部经营 EV (¥170.95B) 结构拆解：显性期 PV vs 永续终值 PV</text>
+<rect x="60" y="164" width="231.1" height="28" rx="4" fill="#0F766E"/>
+<rect x="291.1" y="164" width="298.9" height="28" rx="4" fill="#1D4ED8"/>
+<text x="175.5" y="182" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">显性 10Y: ¥74.5B (43.6%)</text>
+<text x="440.5" y="182" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">终值 PV: ¥96.4B (56.4%)</text>
+<line x1="86" y1="405.0" x2="584" y2="405.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="78" y="409.0" font-size="10.2" fill="#64748B" text-anchor="end">¥0</text>
+<line x1="86" y1="363.3" x2="584" y2="363.3" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="78" y="367.3" font-size="10.2" fill="#64748B" text-anchor="end">¥50</text>
+<line x1="86" y1="321.7" x2="584" y2="321.7" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="78" y="325.7" font-size="10.2" fill="#64748B" text-anchor="end">¥100</text>
+<line x1="86" y1="280.0" x2="584" y2="280.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="78" y="284.0" font-size="10.2" fill="#64748B" text-anchor="end">¥150</text>
+<line x1="86" y1="238.3" x2="584" y2="238.3" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="78" y="242.3" font-size="10.2" fill="#64748B" text-anchor="end">¥200</text>
+<rect x="120.2" y="250.9" width="56" height="154.1" rx="4" fill="#0F172A" opacity="0.88"/>
+<text x="148.2" y="244.9" font-size="11" font-weight="700" fill="#0F172A" text-anchor="middle">¥184.98</text>
+<text x="148.2" y="421" font-size="10.2" fill="#334155" text-anchor="middle">12/10 收盘价</text>
+<rect x="244.8" y="270.6" width="56" height="134.4" rx="4" fill="#1D4ED8" opacity="0.88"/>
+<text x="272.8" y="264.6" font-size="11" font-weight="700" fill="#1D4ED8" text-anchor="middle">¥161.27</text>
+<text x="272.8" y="421" font-size="10.2" fill="#334155" text-anchor="middle">12/11 基准</text>
+<text x="272.8" y="435" font-size="10.2" fill="#334155" text-anchor="middle">(g=2.5%)</text>
+<rect x="369.2" y="284.6" width="56" height="120.4" rx="4" fill="#B45309" opacity="0.88"/>
+<text x="397.2" y="278.6" font-size="11" font-weight="700" fill="#B45309" text-anchor="middle">¥144.44</text>
+<text x="397.2" y="421" font-size="10.2" fill="#334155" text-anchor="middle">RT4 联动 TV-20%</text>
+<text x="397.2" y="435" font-size="10.2" fill="#334155" text-anchor="middle">(含惠泰同步)</text>
+<rect x="493.8" y="288.5" width="56" height="116.5" rx="4" fill="#B91C1C" opacity="0.88"/>
+<text x="521.8" y="282.5" font-size="11" font-weight="700" fill="#B91C1C" text-anchor="middle">¥139.81</text>
+<text x="521.8" y="421" font-size="10.2" fill="#334155" text-anchor="middle">Y10 零增长终值</text>
+<text x="521.8" y="435" font-size="10.2" fill="#334155" text-anchor="middle">(保留再投资)</text>
+<rect x="52" y="458" width="546" height="128" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="480" font-size="12" font-weight="700" fill="#0F172A">反向 DCF 诊断（以 12/10 收盘价 ¥184.98 反解市场隐含预期）</text>
+<text x="64" y="504" font-size="11" fill="#334155">• 现价隐含 WACC = <tspan font-weight="700" fill="#B91C1C">8.13%</tspan>（低于本部 9.0% 基准 -87bp，低于全系列 9.5% 统一标尺 -137bp）</text>
+<text x="64" y="528" font-size="11" fill="#334155">• 利润率反解：保持 WACC 9.0% 与收入路径不变，需本部 OPM 全期上移 <tspan font-weight="700" fill="#B45309">+4.90pp</tspan> 至 35.87%（超 2023 峰值）</text>
+<text x="64" y="552" font-size="11" fill="#334155">• 终值压力验证：保持显性期与桥不变，支撑 ¥184.98 需本部终值现值抬升 <tspan font-weight="700" fill="#1D4ED8">+29.3%</tspan> 或 Y10 后永续 FCFF +76.0%</text>
+<text x="64" y="574" font-size="10.4" font-weight="700" fill="#64748B">注：归母 OE 模型交叉验算 Ke 9.0% = ¥162.92 (+1.0%) / Ke 9.5% = ¥151.57 / Ke 10.0% = ¥141.76</text>
+<rect x="626" y="98" width="578" height="502" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="642" y="124" font-size="13.8" font-weight="700" fill="#0F172A">右：10 年股东持有 IRR 阶梯与目标安全边际参考价位</text>
+<text x="642" y="142" font-size="11" fill="#64748B">A 股持股超 1 年股息税 0% · 10 年期末按 18× Y10 NOPAT 退出（60% 派息+留存75折）</text>
+<line x1="1068.4" y1="164" x2="1068.4" y2="355" stroke="#15803D" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="846" y="187" font-size="10.6" fill="#0F172A" text-anchor="end">10Y 现实派息轨 (60%派息+留存75折)</text>
+<rect x="854" y="175" width="153.5" height="18" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="1013.5" y="188" font-size="10.6" font-weight="700" fill="#B91C1C">7.16%</text>
+<text x="846" y="224" font-size="10.6" fill="#0F172A" text-anchor="end">10Y 理性全分配轨 (50%股息+50%回购)</text>
+<rect x="854" y="212" width="169.8" height="18" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="1029.8" y="225" font-size="10.6" font-weight="700" fill="#B45309">7.92%</text>
+<text x="846" y="261" font-size="10.6" fill="#0F172A" text-anchor="end">对照：反向 DCF 隐含 WACC (企业口径)</text>
+<rect x="854" y="249" width="174.3" height="18" rx="3" fill="#64748B" opacity="0.88"/>
+<text x="1034.3" y="262" font-size="10.6" font-weight="700" fill="#64748B">8.13%</text>
+<text x="846" y="298" font-size="10.6" fill="#0F172A" text-anchor="end">本部基准 WACC / 全系列统一尺</text>
+<rect x="854" y="286" width="203.7" height="18" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="1063.7" y="299" font-size="10.6" font-weight="700" fill="#1D4ED8">9.50%</text>
+<text x="846" y="335" font-size="10.6" fill="#0F172A" text-anchor="end">10% 长期股东持有回报底线</text>
+<rect x="854" y="323" width="214.4" height="18" rx="3" fill="#15803D" opacity="0.88"/>
+<text x="1074.4" y="336" font-size="10.6" font-weight="700" fill="#15803D">10.00%</text>
+<rect x="642" y="376" width="546" height="210" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="654" y="400" font-size="12.2" font-weight="700" fill="#0F172A">现价 ¥184.98 对应的目标 IRR 买价阶梯与安全边际参考区 (CNY/股)</text>
+<text x="654" y="426" font-size="10.8" fill="#334155">10% 持有 IRR 对应买价 (现实派息轨)</text>
+<text x="1011" y="426" font-size="11.2" font-weight="700" fill="#1D4ED8" text-anchor="end">¥146.23 (-20.9%)</text>
+<text x="1176" y="426" font-size="10.2" fill="#64748B" text-anchor="end">合理回报底线</text>
+<rect x="648" y="439" width="534" height="26" rx="3" fill="#F8FAFC"/>
+<text x="654" y="456" font-size="10.8" fill="#334155">12% 持有 IRR 对应买价 (现实派息轨)</text>
+<text x="1011" y="456" font-size="11.2" font-weight="700" fill="#0F766E" text-anchor="end">¥124.64 (-32.6%)</text>
+<text x="1176" y="456" font-size="10.2" fill="#64748B" text-anchor="end">具吸引力赔率</text>
+<text x="654" y="486" font-size="10.8" fill="#334155">15% 持有 IRR 对应买价 (现实派息轨)</text>
+<text x="1011" y="486" font-size="11.2" font-weight="700" fill="#15803D" text-anchor="end">¥98.98 (-46.5%)</text>
+<text x="1176" y="486" font-size="10.2" fill="#64748B" text-anchor="end">深度折价击球</text>
+<rect x="648" y="499" width="534" height="26" rx="3" fill="#F8FAFC"/>
+<text x="654" y="516" font-size="10.8" fill="#334155">原报告 15%–20% 左侧参考区 (9.0%尺)</text>
+<text x="1176" y="516" font-size="11.2" font-weight="700" fill="#15803D" text-anchor="end">¥129.02 – ¥140.00</text>
+<text x="654" y="546" font-size="10.8" fill="#334155">全系列 9.5% 统一标尺 20%–25% 安全边际带</text>
+<text x="1176" y="546" font-size="11.2" font-weight="700" fill="#6D28D9" text-anchor="end">¥112.76 – ¥120.28</text>
+  <text x="40" y="626" font-size="10.2" fill="#64748B">来源：迈瑞医疗/惠泰医疗 2025 年报及 2026 三季报与全周期 DCF 估值模型测算（统一 B = 十亿人民币）| 原锚定日 2026-12-11</text>
+</svg>

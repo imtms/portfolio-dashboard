@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif; }
+      .title { font-size: 18px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 12px; fill: #475569; }
+      .sec { font-size: 13.5px; font-weight: 700; fill: #1e293b; }
+      .lbl { font-size: 11px; fill: #334155; }
+      .lbl-b { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .val { font-size: 10.5px; font-weight: 700; fill: #0f172a; }
+      .muted { font-size: 10px; fill: #64748b; }
+      .grid { stroke: #e2e8f0; stroke-width: 1; }
+      .axis { stroke: #94a3b8; stroke-width: 1.2; }
+    </style>
+  </defs>
+  <rect width="960" height="470" fill="#ffffff" rx="10" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="28" y="34" class="title">图 4：欧洲与全球竞争格局坐标 + 德国股息税口径十年 IRR 阶梯与安全边际带</text>
+  <text x="28" y="54" class="subtitle">左图：Krones 规模是核心竞品 Sidel/KHS 的 3.2×，估值较 GEA/Alfa Laval 折价 30%–50%；右图：低派息现金滞留与 26.375% 德税削弱 IRR ~110bp</text>
+
+<rect x="28" y="75" width="445" height="368" fill="#f8fafc" rx="8" stroke="#e2e8f0"/>
+<text x="46" y="100" class="sec">全球液态包装与欧洲工业龙头对标（2025–2026）</text>
+<text x="42" y="128" font-size="10.5" font-weight="700" fill="#475569">公司</text>
+<text x="172" y="128" font-size="10.5" font-weight="700" fill="#475569">年营收</text>
+<text x="236" y="128" font-size="10.5" font-weight="700" fill="#475569">EBITDA%</text>
+<text x="296" y="128" font-size="10.5" font-weight="700" fill="#475569">ROCE</text>
+<text x="356" y="128" font-size="10.5" font-weight="700" fill="#475569">P/E</text>
+<text x="412" y="128" font-size="10.5" font-weight="700" fill="#475569">EV/EBITDA</text>
+<line x1="40" y1="136" x2="462" y2="136" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="38" y="144" width="424" height="28" fill="#ccfbf1" opacity="0.65" rx="4"/>
+<text x="42" y="160" font-size="10.5" font-weight="700" fill="#0f766e">Krones (XETR:KRN)</text>
+<text x="172" y="160" font-size="10.5" font-weight="700" fill="#0f172a">€5.66B</text>
+<text x="236" y="160" font-size="10.5" font-weight="700" fill="#0f172a">10.8%</text>
+<text x="296" y="160" font-size="10.5" font-weight="700" fill="#0f172a">19.1%*</text>
+<text x="356" y="160" font-size="10.5" font-weight="700" fill="#0f766e">11.2×</text>
+<text x="412" y="160" font-size="10.5" font-weight="700" fill="#0f766e">5.1×</text>
+<text x="42" y="196" font-size="10.5" font-weight="500" fill="#475569">Sidel (Tetra Laval)</text>
+<text x="172" y="196" font-size="10.5" font-weight="500" fill="#0f172a">€1.78B</text>
+<text x="236" y="196" font-size="10.5" font-weight="500" fill="#0f172a">未披露</text>
+<text x="296" y="196" font-size="10.5" font-weight="500" fill="#0f172a">非上市</text>
+<text x="356" y="196" font-size="10.5" font-weight="500" fill="#475569">非上市</text>
+<text x="412" y="196" font-size="10.5" font-weight="500" fill="#475569">非上市</text>
+<text x="42" y="232" font-size="10.5" font-weight="500" fill="#475569">KHS (Salzgitter)</text>
+<text x="172" y="232" font-size="10.5" font-weight="500" fill="#0f172a">€1.65B</text>
+<text x="236" y="232" font-size="10.5" font-weight="500" fill="#0f172a">~6–8%</text>
+<text x="296" y="232" font-size="10.5" font-weight="500" fill="#0f172a">非独立</text>
+<text x="356" y="232" font-size="10.5" font-weight="500" fill="#475569">非独立</text>
+<text x="412" y="232" font-size="10.5" font-weight="500" fill="#475569">非独立</text>
+<text x="42" y="268" font-size="10.5" font-weight="500" fill="#2563eb">GEA Group (DAX)</text>
+<text x="172" y="268" font-size="10.5" font-weight="500" fill="#0f172a">€5.4B+</text>
+<text x="236" y="268" font-size="10.5" font-weight="500" fill="#0f172a">17.2%</text>
+<text x="296" y="268" font-size="10.5" font-weight="500" fill="#0f172a">36%+</text>
+<text x="356" y="268" font-size="10.5" font-weight="500" fill="#2563eb">16.5×</text>
+<text x="412" y="268" font-size="10.5" font-weight="500" fill="#2563eb">10.3×</text>
+<text x="42" y="304" font-size="10.5" font-weight="500" fill="#7c3aed">Alfa Laval (OMX)</text>
+<text x="172" y="304" font-size="10.5" font-weight="500" fill="#0f172a">€5.9B+</text>
+<text x="236" y="304" font-size="10.5" font-weight="500" fill="#0f172a">16.8%</text>
+<text x="296" y="304" font-size="10.5" font-weight="500" fill="#0f172a">24%+</text>
+<text x="356" y="304" font-size="10.5" font-weight="500" fill="#7c3aed">21.2×</text>
+<text x="412" y="304" font-size="10.5" font-weight="500" fill="#7c3aed">13.6×</text>
+<text x="42" y="340" font-size="10.5" font-weight="500" fill="#d97706">达意隆 / 新美星 (中国)</text>
+<text x="172" y="340" font-size="10.5" font-weight="500" fill="#0f172a">~€0.2B</text>
+<text x="236" y="340" font-size="10.5" font-weight="500" fill="#0f172a">~7–9%</text>
+<text x="296" y="340" font-size="10.5" font-weight="500" fill="#0f172a">低位</text>
+<text x="356" y="340" font-size="10.5" font-weight="500" fill="#d97706">25–35×</text>
+<text x="412" y="340" font-size="10.5" font-weight="500" fill="#d97706">高估</text>
+<text x="44" y="388" class="muted">*注：Krones 报表 ROCE 19.1% 不含商誉；含商誉全资本 ROIC 为 12.5%–14.0%。</text>
+<text x="44" y="408" font-size="10.5" font-weight="700" fill="#0f766e">护城河边界：超高速无菌整线（>4万瓶/时）绝对寡头，但</text>
+<text x="44" y="424" font-size="10.5" font-weight="700" fill="#0f766e">重型机械低毛利基因（~11% EBITDA）决定其无法享 GEA 17% 估值倍。</text>
+<rect x="488" y="75" width="444" height="368" fill="#f8fafc" rx="8" stroke="#e2e8f0"/>
+<text x="506" y="100" class="sec">10 年持有 IRR 阶梯（14× 退出，按现价 €107.80）</text>
+<text x="506" y="128" class="lbl-b">A. 现实外资通道 (26.375% 德税 / 30%派息 / 现金75折)</text>
+<text x="916" y="128" text-anchor="end" font-size="10.5" font-weight="700" fill="#dc2626">EUR 9.62% (CIP套保 11.28%)</text>
+<rect x="506" y="135" width="395" height="15" fill="#e2e8f0" rx="3"/>
+<rect x="506" y="135" width="271.4" height="15" fill="#dc2626" opacity="0.88" rx="3"/>
+<text x="506" y="162" class="muted">10% / 12% / 15% EUR IRR 买价：€104.4 / €88.4 / €69.4</text>
+<text x="506" y="184" class="lbl-b">B. 中德协定退税 (10% 税 / 30%派息 / 现金75折)</text>
+<text x="916" y="184" text-anchor="end" font-size="10.5" font-weight="700" fill="#d97706">EUR 9.99% (CIP套保 11.66%)</text>
+<rect x="506" y="191" width="395" height="15" fill="#e2e8f0" rx="3"/>
+<rect x="506" y="191" width="281.9" height="15" fill="#d97706" opacity="0.88" rx="3"/>
+<text x="506" y="218" class="muted">10% / 12% / 15% EUR IRR 买价：€107.8 / €91.4 / €72.1</text>
+<text x="506" y="240" class="lbl-b">C. 理性提息+低位回购 (15% 税 / 40%余资回购)</text>
+<text x="916" y="240" text-anchor="end" font-size="10.5" font-weight="700" fill="#0284c7">EUR 10.63% (CIP套保 12.31%)</text>
+<rect x="506" y="247" width="395" height="15" fill="#e2e8f0" rx="3"/>
+<rect x="506" y="247" width="299.9" height="15" fill="#0284c7" opacity="0.88" rx="3"/>
+<text x="506" y="274" class="muted">10% / 12% / 15% EUR IRR 买价：€113.5 / €96.5 / €75.9</text>
+<text x="506" y="296" class="lbl-b">D. 理论零税上限 (0% 税 / 留存现金100%计价)</text>
+<text x="916" y="296" text-anchor="end" font-size="10.5" font-weight="700" fill="#0f766e">EUR 10.72% (CIP套保 12.40%)</text>
+<rect x="506" y="303" width="395" height="15" fill="#e2e8f0" rx="3"/>
+<rect x="506" y="303" width="302.5" height="15" fill="#0f766e" opacity="0.88" rx="3"/>
+<text x="506" y="330" class="muted">10% / 12% / 15% EUR IRR 买价：€114.4 / €97.2 / €76.7</text>
+<rect x="504" y="355" width="412" height="72" fill="#ecfdf5" stroke="#10b981" stroke-width="1.2" rx="6"/>
+<text x="518" y="376" font-size="11.5" font-weight="700" fill="#065f46">长期价值严苛安全边际带（EUR 9.0% 基准 €123.53）</text>
+<text x="518" y="396" font-size="11" fill="#047857">• 20%–25% 折价安全边际带：€92.65 – €98.82（现价 €107.80 高于上沿 +9.1%）</text>
+<text x="518" y="414" font-size="10.5" fill="#047857">• 全球 9.5% 严尺（€114.95）20%–25% 带：€86.21 – €91.96</text>
+</svg>

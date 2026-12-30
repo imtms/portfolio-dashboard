@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 560" width="1180" height="560" font-family="'PingFang SC', 'Helvetica Neue', 'Arial', sans-serif">
+  <rect width="1180" height="560" fill="#FAFBFD"/>
+  <rect x="0" y="0" width="1180" height="66" fill="#0F2942"/>
+  <text x="26" y="29" fill="#FFFFFF" font-size="18" font-weight="700">英伟达 (NVDA)：六分部 SOTP、法证股权桥与 PD×LGD 信用担保矩阵</text>
+  <text x="26" y="51" fill="#B8CCE0" font-size="11.5">左侧：六大引擎 EV 拆解与担保违约损失测算 | 右侧：Q3 FY27 全口径股权桥与内控合规提示</text>
+  <text x="1156" y="29" fill="#93C5FD" font-size="11.5" text-anchor="end" font-weight="700">NVDA: $119.56 | 基准 IV: $132.18</text>
+  <text x="1156" y="49" fill="#B8CCE0" font-size="10" text-anchor="end">研究基准日 2026-12-17 · B=十亿 · MoS=1-P/V</text>
+  <rect x="20" y="82" width="560" height="456" rx="8" fill="#FFFFFF" stroke="#DCE4EE"/>
+<text x="36" y="108" fill="#0F2942" font-size="14" font-weight="700">一、六分部 SOTP 隐含经营 EV (不含残期 $3113.1B)</text>
+<text x="36" y="126" fill="#6E7F91" font-size="10.5">数据中心全栈占 94%+ EV；高粘性 DC 高速网络互联跃升为第二大高质量价值引擎</text>
+<text x="206" y="170" fill="#0F2942" font-size="10" font-weight="700" text-anchor="end">① 超大规模算力 (Hyperscale)</text>
+<rect x="216" y="156" width="159.6" height="20" rx="3" fill="#1E6BB8" opacity="0.9"/>
+<text x="383.6" y="170" fill="#1E6BB8" font-size="10" font-weight="700">$1023B · $42.3/股 (32.9%)</text>
+<text x="206" y="217" fill="#0F2942" font-size="10" font-weight="700" text-anchor="end">② DC 高速网络互联 (NVLink/CPO)</text>
+<rect x="216" y="203" width="150.4" height="20" rx="3" fill="#138A72" opacity="0.9"/>
+<text x="374.4" y="217" fill="#138A72" font-size="10" font-weight="700">$964B · $39.9/股 (31.0%)</text>
+<text x="206" y="264" fill="#0F2942" font-size="10" font-weight="700" text-anchor="end">③ ACIE 算力 (Neocloud/主权)</text>
+<rect x="216" y="250" width="131.0" height="20" rx="3" fill="#D97706" opacity="0.9"/>
+<text x="355.0" y="264" fill="#D97706" font-size="10" font-weight="700">$839B · $34.7/股 (27.0%)</text>
+<text x="206" y="311" fill="#4A5A6A" font-size="10" font-weight="500" text-anchor="end">④ 游戏与专业视觉</text>
+<rect x="216" y="297" width="18.8" height="20" rx="3" fill="#64748B" opacity="0.9"/>
+<text x="242.8" y="311" fill="#64748B" font-size="10" font-weight="700">$121B · $5.0/股 (3.9%)</text>
+<text x="206" y="358" fill="#4A5A6A" font-size="10" font-weight="500" text-anchor="end">⑤ 软件与开源生态 (NIM/HF)</text>
+<rect x="216" y="344" width="15.2" height="20" rx="3" fill="#6D28D9" opacity="0.9"/>
+<text x="239.2" y="358" fill="#6D28D9" font-size="10" font-weight="700">$98B · $4.0/股 (3.1%)</text>
+<text x="206" y="405" fill="#4A5A6A" font-size="10" font-weight="500" text-anchor="end">⑥ 汽车与物理 AI</text>
+<rect x="216" y="391" width="10.6" height="20" rx="3" fill="#0284C7" opacity="0.9"/>
+<text x="234.6" y="405" fill="#0284C7" font-size="10" font-weight="700">$68B · $2.8/股 (2.2%)</text>
+<rect x="36" y="440" width="528" height="84" rx="6" fill="#FEF2F2" stroke="#C83737"/>
+<text x="50" y="461" fill="#C83737" font-size="11" font-weight="700">专项法证：客户担保 PD × LGD 参数化信用矩阵 (敞口 $80B–$90B)</text>
+<text x="50" y="481" fill="#4A5A6A" font-size="9.8">• 轻度压力 (PD 10% × LGD 40%)：预期损失 $3.2B → 每股 $132.87</text>
+<text x="50" y="498" fill="#0F2942" font-size="9.8" font-weight="700">• 基准等效 (PD 50% × LGD 50%)：预期损失 $20.0B → 每股 $132.18</text>
+<text x="50" y="515" fill="#C83737" font-size="9.8">• 极端违约 (PD 60% × LGD 70%)：预期损失 $37.8B → 每股 $131.44 (53→52周另扣 -2.45)</text>
+<rect x="598" y="82" width="562" height="456" rx="8" fill="#FFFFFF" stroke="#DCE4EE"/>
+<text x="614" y="108" fill="#0F2942" font-size="14" font-weight="700">二、Q3 FY27 法证股权桥 (总 EV $3134.9B → 权益 $3196.9B)</text>
+<text x="614" y="126" fill="#6E7F91" font-size="10.5">存量 $114.4B 股权仅认 55%，新增扣 Poolside/Groq 尾款与台湾出口罚款准备</text>
+<text x="882" y="164" fill="#4A5A6A" font-size="9.5" text-anchor="end">存量战略股权投资 ($114.4B × 55% 折价)</text>
+<rect x="890" y="152" width="134.2" height="16" rx="2.5" fill="#138A72" opacity="0.9"/>
+<text x="1030.2" y="164" fill="#138A72" font-size="9.5" font-weight="700">+62.93B ($+2.60)</text>
+<text x="882" y="200" fill="#4A5A6A" font-size="9.5" text-anchor="end">Q4 已过 53 天累积现金流 (已扣 $11B 期后投资)</text>
+<rect x="890" y="188" width="55.1" height="16" rx="2.5" fill="#138A72" opacity="0.9"/>
+<text x="951.1" y="200" fill="#138A72" font-size="9.5" font-weight="700">+25.85B ($+1.07)</text>
+<text x="882" y="236" fill="#4A5A6A" font-size="9.5" text-anchor="end">季末自由净现金 (现金+债基 $53.5B − 债 $32.4B)</text>
+<rect x="890" y="224" width="45.1" height="16" rx="2.5" fill="#0D9488" opacity="0.9"/>
+<text x="941.1" y="236" fill="#0D9488" font-size="9.5" font-weight="700">+21.14B ($+0.87)</text>
+<text x="882" y="272" fill="#4A5A6A" font-size="9.5" text-anchor="end">扣：信用担保 ($118B上限) 与云/租约风险准备</text>
+<rect x="890" y="260" width="42.6" height="16" rx="2.5" fill="#C83737" opacity="0.9"/>
+<text x="938.6" y="272" fill="#C83737" font-size="9.5" font-weight="700">-20.00B ($-0.83)</text>
+<text x="882" y="308" fill="#4A5A6A" font-size="9.5" text-anchor="end">扣：Hugging Face 现金收购对价 (Note 16)</text>
+<rect x="890" y="296" width="25.4" height="16" rx="2.5" fill="#991B1B" opacity="0.9"/>
+<text x="921.4" y="308" fill="#991B1B" font-size="9.5" font-weight="700">-11.90B ($-0.49)</text>
+<text x="882" y="344" fill="#4A5A6A" font-size="9.5" text-anchor="end">扣：Q4 已除息现金股息 ($0.25 × 24.186B)</text>
+<rect x="890" y="332" width="12.9" height="16" rx="2.5" fill="#D97706" opacity="0.9"/>
+<text x="908.9" y="344" fill="#D97706" font-size="9.5" font-weight="700">-6.05B ($-0.25)</text>
+<text x="882" y="380" fill="#4A5A6A" font-size="9.5" text-anchor="end">扣：Poolside($4B)+Groq($1B) 未付尾款</text>
+<rect x="890" y="368" width="10.7" height="16" rx="2.5" fill="#D97706" opacity="0.9"/>
+<text x="906.7" y="380" fill="#D97706" font-size="9.5" font-weight="700">-5.00B ($-0.21)</text>
+<text x="882" y="416" fill="#4A5A6A" font-size="9.5" text-anchor="end">扣：台湾单一客户出口管制罚款准备 (Note 10)</text>
+<rect x="890" y="404" width="10.7" height="16" rx="2.5" fill="#C83737" opacity="0.9"/>
+<text x="906.7" y="416" fill="#C83737" font-size="9.5" font-weight="700">-5.00B ($-0.21)</text>
+<rect x="614" y="446" width="530" height="78" rx="6" fill="#FFFBEB" stroke="#D97706"/>
+<text x="628" y="467" fill="#0F2942" font-size="11" font-weight="700">净非经营桥梁 = +61.97B (+2.56/股) · 53→52 周与治理红旗提示</text>
+<text x="628" y="486" fill="#4A5A6A" font-size="9.8">• 12/09 10-Q 确认 20 年首次 ICFR 重大缺陷、PwC 撤销 FY26 内控意见及 DOJ/SEC/大陪审团调查。</text>
+<text x="628" y="504" fill="#4A5A6A" font-size="9.8">• 若 2027H1 出口罚款封顶 &lt;$5B 且内控整改恢复，WACC 可由 11.5% 下调至 10.5% (+$17/股)。</text>
+</svg>

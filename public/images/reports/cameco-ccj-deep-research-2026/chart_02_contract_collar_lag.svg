@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 560" width="1040" height="560" style="background:#FFFFFF;font-family:'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;">
+  <title>Cameco 长协领口定价与滞后曲线</title>
+  <rect width="1040" height="560" fill="#FFFFFF"/>
+  <text x="36" y="40" font-size="21" font-weight="700" fill="#0F172A">Cameco 长协“领口（Collar）”定价机制：现货价 vs 官方预期实现价（US$/lb）</text>
+  <text x="36" y="65" font-size="13" fill="#64748B">数据原件：Cameco 2026Q3 MD&amp;A（截至 2026-09-30）官方敏感性表；地板托底保生存，天花板滞后压制牛市弹性</text>
+  <line x1="85" y1="485.0" x2="820" y2="485.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="73" y="489.0" text-anchor="end" font-size="12" fill="#64748B">$40</text>
+  <line x1="85.0" y1="95" x2="85.0" y2="485" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="85.0" y="507" text-anchor="middle" font-size="12" fill="#64748B">$40</text>
+  <line x1="85" y1="420.0" x2="820" y2="420.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="73" y="424.0" text-anchor="end" font-size="12" fill="#64748B">$60</text>
+  <line x1="207.5" y1="95" x2="207.5" y2="485" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="207.5" y="507" text-anchor="middle" font-size="12" fill="#64748B">$60</text>
+  <line x1="85" y1="355.0" x2="820" y2="355.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="73" y="359.0" text-anchor="end" font-size="12" fill="#64748B">$80</text>
+  <line x1="330.0" y1="95" x2="330.0" y2="485" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="330.0" y="507" text-anchor="middle" font-size="12" fill="#64748B">$80</text>
+  <line x1="85" y1="290.0" x2="820" y2="290.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="73" y="294.0" text-anchor="end" font-size="12" fill="#64748B">$100</text>
+  <line x1="452.5" y1="95" x2="452.5" y2="485" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="452.5" y="507" text-anchor="middle" font-size="12" fill="#64748B">$100</text>
+  <line x1="85" y1="225.0" x2="820" y2="225.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="73" y="229.0" text-anchor="end" font-size="12" fill="#64748B">$120</text>
+  <line x1="575.0" y1="95" x2="575.0" y2="485" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="575.0" y="507" text-anchor="middle" font-size="12" fill="#64748B">$120</text>
+  <line x1="85" y1="160.0" x2="820" y2="160.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="73" y="164.0" text-anchor="end" font-size="12" fill="#64748B">$140</text>
+  <line x1="697.5" y1="95" x2="697.5" y2="485" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="697.5" y="507" text-anchor="middle" font-size="12" fill="#64748B">$140</text>
+  <line x1="85" y1="95.0" x2="820" y2="95.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="73" y="99.0" text-anchor="end" font-size="12" fill="#64748B">$160</text>
+  <line x1="820.0" y1="95" x2="820.0" y2="485" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="820.0" y="507" text-anchor="middle" font-size="12" fill="#64748B">$160</text>
+  <rect x="85.0" y="95" width="153.1" height="390" fill="#ECFDF5" opacity="0.55"/>
+  <text x="161.6" y="117" text-anchor="middle" font-size="11.5" font-weight="700" fill="#059669">地板保护区（抗熊市）</text>
+  <rect x="452.5" y="95" width="367.5" height="390" fill="#FEF2F2" opacity="0.55"/>
+  <text x="636.2" y="117" text-anchor="middle" font-size="11.5" font-weight="700" fill="#DC2626">天花板封顶区（现货暴涨但实现价严重滞后）</text>
+  <line x1="85.0" y1="485.0" x2="820.0" y2="95.0" stroke="#64748B" stroke-width="1.8" stroke-dasharray="6,5"/>
+  <text x="526.0" y="221.8" font-size="11.5" font-weight="600" fill="#64748B" transform="rotate(-29,526.0,221.8)">1:1 现货基准线</text>
+  <line x1="345.3" y1="95" x2="345.3" y2="485" stroke="#D97706" stroke-width="1.6" stroke-dasharray="4,4"/>
+  <text x="345.3" y="87" text-anchor="middle" font-size="11.5" font-weight="700" fill="#D97706">长期价值均衡铀价锚 $82.5</text>
+  <polyline fill="none" stroke="#94A3B8" stroke-width="2.2" points="85.0,410.2 207.5,403.8 330.0,397.2 452.5,394.0 575.0,394.0 697.5,390.8 820.0,390.8"/>
+  <circle cx="85.0" cy="410.2" r="4.2" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="207.5" cy="403.8" r="4.2" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="330.0" cy="397.2" r="4.2" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="452.5" cy="394.0" r="4.2" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="575.0" cy="394.0" r="4.2" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="697.5" cy="390.8" r="4.2" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="820.0" cy="390.8" r="4.2" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.2"/>
+  <text x="830.0" y="394.8" font-size="12" font-weight="700" fill="#94A3B8">$69 · 2026E（高度锁价）</text>
+  <polyline fill="none" stroke="#DC2626" stroke-width="2.8" points="85.0,462.2 207.5,426.5 330.0,394.0 452.5,377.8 575.0,374.5 697.5,368.0 820.0,364.8"/>
+  <circle cx="85.0" cy="462.2" r="4.2" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="207.5" cy="426.5" r="4.2" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="330.0" cy="394.0" r="4.2" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="452.5" cy="377.8" r="4.2" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="575.0" cy="374.5" r="4.2" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="697.5" cy="368.0" r="4.2" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="820.0" cy="364.8" r="4.2" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+  <text x="830.0" y="368.8" font-size="12" font-weight="700" fill="#DC2626">$77 · 2027E（上限封顶最显著）</text>
+  <polyline fill="none" stroke="#D97706" stroke-width="2.6" points="85.0,452.5 207.5,420.0 330.0,381.0 452.5,355.0 575.0,345.2 697.5,332.2 820.0,322.5"/>
+  <circle cx="85.0" cy="452.5" r="4.2" fill="#D97706" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="207.5" cy="420.0" r="4.2" fill="#D97706" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="330.0" cy="381.0" r="4.2" fill="#D97706" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="452.5" cy="355.0" r="4.2" fill="#D97706" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="575.0" cy="345.2" r="4.2" fill="#D97706" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="697.5" cy="332.2" r="4.2" fill="#D97706" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="820.0" cy="322.5" r="4.2" fill="#D97706" stroke="#FFFFFF" stroke-width="1.2"/>
+  <text x="830.0" y="326.5" font-size="12" font-weight="700" fill="#D97706">$90 · 2028E（长协逐步滚动）</text>
+  <polyline fill="none" stroke="#2563EB" stroke-width="3.0" points="85.0,439.5 207.5,410.2 330.0,368.0 452.5,329.0 575.0,309.5 697.5,293.2 820.0,277.0"/>
+  <circle cx="85.0" cy="439.5" r="4.2" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="207.5" cy="410.2" r="4.2" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="330.0" cy="368.0" r="4.2" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="452.5" cy="329.0" r="4.2" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="575.0" cy="309.5" r="4.2" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="697.5" cy="293.2" r="4.2" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="820.0" cy="277.0" r="4.2" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+  <text x="830.0" y="281.0" font-size="12" font-weight="700" fill="#2563EB">$104 · 2030E（旧约到期弹性释放）</text>
+  <line x1="452.5" y1="290.0" x2="452.5" y2="377.8" stroke="#DC2626" stroke-width="2" stroke-dasharray="3,2"/>
+  <rect x="464.5" y="393.8" width="210" height="58" rx="8" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.2"/>
+  <text x="474.5" y="413.8" font-size="11.5" font-weight="700" fill="#DC2626">现货 $100 时，2027 仅实现 $73！</text>
+  <text x="474.5" y="431.8" font-size="11" fill="#334155">折让 -$27/lb；若被迫现货补库</text>
+  <text x="474.5" y="445.8" font-size="11" fill="#334155">履约，短期甚至出现倒挂反噬</text>
+  <text x="452.5" y="542" text-anchor="middle" font-size="13" font-weight="600" fill="#0F172A">假设市场现货铀价（US$/lb U₃O₈）</text>
+  <text x="24" y="290.0" text-anchor="middle" font-size="13" font-weight="600" fill="#0F172A" transform="rotate(-90,24,290.0)">Cameco 预期平均实现价（US$/lb）</text>
+</svg>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 640" width="1240" height="640" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1240" height="640" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1208" height="608" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="50" font-size="19.5" font-weight="700" fill="#0F172A">图 3｜网易现金权重敏感性（50%/70%/85%）、递延收入回吐与五大红队压测</text>
+  <text x="40" y="72" font-size="12" fill="#64748B">5/5 红队全部高于现价 HK$171.90（即使 50% 现金叠加 -¥15B 递延收入回吐仍有 HK$193.60），下行保护扎实</text>
+  <line x1="40" y1="84" x2="1200" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="40" y="98" width="575" height="492" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="124" font-size="13.8" font-weight="700" fill="#0F172A">左：情景、全系列统一标尺与现金权重（50%/70%/85%）敏感性</text>
+<text x="56" y="142" font-size="11" fill="#64748B">即便现金打五折（HK$198.35）或 WACC 提至 10.5%（HK$192.22），仍显著高于现价 HK$171.90</text>
+<line x1="403.1" y1="162" x2="403.1" y2="542" stroke="#0F172A" stroke-width="1.6" stroke-dasharray="5,3"/>
+<rect x="355.1" y="148" width="96" height="16" rx="3" fill="#0F172A"/>
+<text x="403.1" y="160" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">现价 HK$171.90</text>
+<text x="257" y="187" font-size="10.0" fill="#0F172A" text-anchor="end">乐观情景 (WACC 9.0%, 现金 85%)</text>
+<rect x="265" y="175" width="218.5" height="18" rx="3" fill="#15803D" opacity="0.88"/>
+<text x="489.5" y="188" font-size="9.8" font-weight="700" fill="#15803D">HK$271.92 (+36.8%)</text>
+<text x="257" y="221" font-size="10.0" fill="#0F172A" text-anchor="end">纯 DCF 100% 现金认列 (WACC 9.5%)</text>
+<rect x="265" y="209" width="183.4" height="18" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="454.4" y="222" font-size="9.8" font-weight="700" fill="#0F766E">HK$228.31 (+24.7%)</text>
+<text x="257" y="255" font-size="10.0" fill="#0F172A" text-anchor="end">高返还情景：现金权重 85%</text>
+<rect x="265" y="243" width="176.2" height="18" rx="3" fill="#0D9488" opacity="0.88"/>
+<text x="447.2" y="256" font-size="9.8" font-weight="700" fill="#0D9488">HK$219.32 (+21.6%)</text>
+<text x="257" y="289" font-size="10.0" fill="#0F172A" text-anchor="end">法证基准：现金权重 70% (WACC 9.5%)</text>
+<rect x="265" y="277" width="169.0" height="18" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="440.0" y="290" font-size="9.8" font-weight="700" fill="#1D4ED8">HK$210.33 (+18.3%)</text>
+<text x="257" y="323" font-size="10.0" fill="#0F172A" text-anchor="end">全系列周期严尺：WACC 10.0%</text>
+<rect x="265" y="311" width="161.3" height="18" rx="3" fill="#1E40AF" opacity="0.88"/>
+<text x="432.3" y="324" font-size="9.8" font-weight="700" fill="#1E40AF">HK$200.72 (+14.4%)</text>
+<text x="257" y="357" font-size="10.0" fill="#0F172A" text-anchor="end">保守折价：现金权重 50%</text>
+<rect x="265" y="345" width="159.4" height="18" rx="3" fill="#6D28D9" opacity="0.88"/>
+<text x="430.4" y="358" font-size="9.8" font-weight="700" fill="#6D28D9">HK$198.35 (+13.3%)</text>
+<text x="257" y="391" font-size="10.0" fill="#0F172A" text-anchor="end">50%现金 + 递延收入回吐 -¥10B</text>
+<rect x="265" y="379" width="156.8" height="18" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="427.8" y="392" font-size="9.8" font-weight="700" fill="#B45309">HK$195.19 (+11.9%)</text>
+<text x="257" y="425" font-size="10.0" fill="#0F172A" text-anchor="end">50%现金 + 递延收入回吐 -¥15B</text>
+<rect x="265" y="413" width="155.6" height="18" rx="3" fill="#D97706" opacity="0.88"/>
+<text x="426.6" y="426" font-size="9.8" font-weight="700" fill="#D97706">HK$193.60 (+11.2%)</text>
+<text x="257" y="459" font-size="10.0" fill="#0F172A" text-anchor="end">港股严尺：WACC 10.5% (70% 现金)</text>
+<rect x="265" y="447" width="154.4" height="18" rx="3" fill="#475569" opacity="0.88"/>
+<text x="425.4" y="460" font-size="9.8" font-weight="700" fill="#475569">HK$192.22 (+10.6%)</text>
+<text x="257" y="493" font-size="10.0" fill="#0F172A" text-anchor="end">极端压力：现金权重 0% (1,645亿清零)</text>
+<rect x="265" y="481" width="135.3" height="18" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="406.3" y="494" font-size="9.8" font-weight="700" fill="#B91C1C">HK$168.39 (-2.1%)</text>
+<text x="257" y="527" font-size="10.0" fill="#0F172A" text-anchor="end">悲观情景 (WACC 10.0%, 利润-4.5pp)</text>
+<rect x="265" y="515" width="114.2" height="18" rx="3" fill="#991B1B" opacity="0.88"/>
+<text x="385.2" y="528" font-size="9.8" font-weight="700" fill="#991B1B">HK$142.08 (-21.0%)</text>
+<rect x="56" y="550" width="543" height="28" rx="5" fill="#CCFBF1"/>
+<text x="64" y="568" font-size="10.2" font-weight="700" fill="#0F766E">现金敏感度：权重每升/降 15pp 影响 ±HK$8.99/股；递延回吐 -¥10B/-¥15B 拖累 -HK$3.16/-HK$4.75</text>
+<rect x="635" y="98" width="565" height="492" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="651" y="124" font-size="13.8" font-weight="700" fill="#0F172A">右：五大专属红队压测（RT1–RT5 压力测试）</text>
+<text x="651" y="142" font-size="11" fill="#64748B">5/5 红队全部守在现价 HK$171.90 上方（区间 HK$187.93–HK$197.87，+9.3%~+15.1%）</text>
+<line x1="1027.3" y1="166" x2="1027.3" y2="410" stroke="#0F172A" stroke-width="1.6" stroke-dasharray="5,3"/>
+<rect x="979.3" y="152" width="96" height="16" rx="3" fill="#0F172A"/>
+<text x="1027.3" y="164" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">现价 HK$171.90</text>
+<text x="860" y="189" font-size="10.8" font-weight="700" fill="#0F766E" text-anchor="end">RT1</text>
+<text x="860" y="204" font-size="9.4" fill="#334155" text-anchor="end">老游戏衰减 + 新品接棒失利 (OPM -350bp)</text>
+<rect x="870" y="181" width="176.9" height="22" rx="3" fill="#0F766E" opacity="0.86"/>
+<text x="1053.9" y="196" font-size="10.2" font-weight="700" fill="#0F766E">HK$193.32 (+12.5%)</text>
+<text x="860" y="237" font-size="10.8" font-weight="700" fill="#1D4ED8" text-anchor="end">RT2</text>
+<text x="860" y="252" font-size="9.4" fill="#334155" text-anchor="end">现金滞留恶化 (现金权重 70%→50%) + 递延回吐</text>
+<rect x="870" y="229" width="181.0" height="22" rx="3" fill="#1D4ED8" opacity="0.86"/>
+<text x="1058.0" y="244" font-size="10.2" font-weight="700" fill="#1D4ED8">HK$197.87 (+15.1%)</text>
+<text x="860" y="285" font-size="10.8" font-weight="700" fill="#2563EB" text-anchor="end">RT3</text>
+<text x="860" y="300" font-size="9.4" fill="#334155" text-anchor="end">版号/未成年监管收紧 (增速 -2.5%/yr)</text>
+<rect x="870" y="277" width="171.9" height="22" rx="3" fill="#2563EB" opacity="0.86"/>
+<text x="1048.9" y="292" font-size="10.2" font-weight="700" fill="#2563EB">HK$187.93 (+9.3%)</text>
+<text x="860" y="333" font-size="10.8" font-weight="700" fill="#6D28D9" text-anchor="end">RT4</text>
+<text x="860" y="348" font-size="9.4" fill="#334155" text-anchor="end">港股周期严尺 WACC 10.5%</text>
+<rect x="870" y="325" width="175.9" height="22" rx="3" fill="#6D28D9" opacity="0.86"/>
+<text x="1052.9" y="340" font-size="10.2" font-weight="700" fill="#6D28D9">HK$192.22 (+11.8%)</text>
+<text x="860" y="381" font-size="10.8" font-weight="700" fill="#15803D" text-anchor="end">RT5</text>
+<text x="860" y="396" font-size="9.4" fill="#334155" text-anchor="end">零增长 Y10 终值</text>
+<rect x="870" y="373" width="181.0" height="22" rx="3" fill="#15803D" opacity="0.86"/>
+<text x="1058.0" y="388" font-size="10.2" font-weight="700" fill="#15803D">HK$197.79 (+15.1%)</text>
+<rect x="651" y="430" width="533" height="146" rx="7" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="663" y="452" font-size="12" font-weight="700" fill="#0F172A">递延收入 NWC 回吐与老游戏衰减双核检验</text>
+<text x="663" y="475" font-size="10.4" fill="#334155">• 26Q3 末合同负债 <tspan font-weight="700" fill="#0F172A">¥20.21B</tspan>（较上年末 -¥0.30B）；显式期已按 ΔNWC=0 零计入浮存流入</text>
+<text x="663" y="497" font-size="10.4" fill="#334155">• 压力口径核对：forensic_ext RT2 计提 -HK$0.47（HK$197.87）；若按合同负债腰斩/深回吐</text>
+<text x="663" y="518" font-size="10.4" fill="#334155">  -¥10B / -¥15B 全额扣现（-HK$3.16 / -HK$4.75），叠加 50% 现金仍守在 <tspan font-weight="700" fill="#0F766E">HK$195.19 / HK$193.60</tspan></text>
+<text x="663" y="540" font-size="10.4" fill="#334155">• 存量替代红线：若占 70% 的成熟游戏同比降 10%，新品单季须补 <tspan font-weight="700" fill="#B45309">¥1.61B</tspan> 确认收入填坑</text>
+<text x="663" y="562" font-size="10.2" font-weight="700" fill="#1D4ED8">反向 DCF：9.5% 折现 + 70% 现金下，现价已定价未来十年游戏收入年均萎缩 -2.16%（隐含 WACC 11.98%）</text>
+  <text x="40" y="614" font-size="10.2" fill="#64748B">来源：NetEase FY2025 20-F、Q3 2026 6-K与全周期 DCF 估值模型测算 | 报告锚定日 2026-12-15（09999.HK HK$171.90，B = 十亿）</text>
+</svg>

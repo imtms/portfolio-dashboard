@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 640" width="1240" height="640" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1240" height="640" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1208" height="608" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="50" font-size="19.5" font-weight="700" fill="#0F172A">图 3｜华明装备情景、统一标尺、owner=98.8% 敏感性与治理/地缘红队压测</text>
+  <text x="40" y="72" font-size="12" fill="#64748B">WACC 10.0% 严尺降至 ¥14.86；长征诉讼财务敞口可控（-¥0.32/股），但海外地缘 -25%/-50% 将击穿至 ¥13.61/¥11.69</text>
+  <line x1="40" y1="84" x2="1200" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="40" y="98" width="575" height="492" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="124" font-size="13.8" font-weight="700" fill="#0F172A">左：三情景、全系列统一标尺与 owner=98.8% 敏感性</text>
+<text x="56" y="142" font-size="11" fill="#64748B">除乐观情景外，全线标尺（9.0%–10.5%）与少数股东敏感带均远低于现价 ¥20.17</text>
+<line x1="439.6" y1="162" x2="439.6" y2="536" stroke="#0F172A" stroke-width="1.6" stroke-dasharray="5,3"/>
+<rect x="397.6" y="148" width="84" height="16" rx="3" fill="#0F172A"/>
+<text x="439.6" y="160" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">现价 ¥20.17</text>
+<text x="256" y="187" font-size="10.0" fill="#0F172A" text-anchor="end">乐观情景 (WACC 8.5%, 替代 MR 加速)</text>
+<rect x="264" y="175" width="218.1" height="19" rx="3" fill="#15803D" opacity="0.88"/>
+<text x="488.1" y="188" font-size="9.9" font-weight="700" fill="#15803D">¥25.06 (+20%)</text>
+<text x="256" y="224" font-size="10.0" fill="#0F172A" text-anchor="end">宽松标尺 (WACC 9.0% / g=2.5%)</text>
+<rect x="264" y="212" width="149.6" height="19" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="419.6" y="225" font-size="9.9" font-weight="700" fill="#0F766E">¥17.19 (-17%)</text>
+<text x="256" y="261" font-size="10.0" fill="#0F172A" text-anchor="end">归母敏感性上限 (owner = 100.0%)</text>
+<rect x="264" y="249" width="140.4" height="19" rx="3" fill="#0D9488" opacity="0.88"/>
+<text x="410.4" y="262" font-size="9.9" font-weight="700" fill="#0D9488">¥16.13 (-25%)</text>
+<text x="256" y="298" font-size="10.0" fill="#0F172A" text-anchor="end">剔除 -0.250 亿回购重叠边界</text>
+<rect x="264" y="286" width="139.0" height="19" rx="3" fill="#2563EB" opacity="0.88"/>
+<text x="409.0" y="299" font-size="9.9" font-weight="700" fill="#2563EB">¥15.96 (-26%)</text>
+<text x="256" y="335" font-size="10.0" fill="#0F172A" text-anchor="end">法证基准 (WACC 9.5% · owner 98.8%)</text>
+<rect x="264" y="323" width="138.7" height="19" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="408.7" y="336" font-size="9.9" font-weight="700" fill="#1D4ED8">¥15.94 (-27%)</text>
+<text x="256" y="372" font-size="10.0" fill="#0F172A" text-anchor="end">归母敏感性下限 (owner = 97.5%)</text>
+<rect x="264" y="360" width="136.9" height="19" rx="3" fill="#3B82F6" opacity="0.88"/>
+<text x="406.9" y="373" font-size="9.9" font-weight="700" fill="#3B82F6">¥15.73 (-28%)</text>
+<text x="256" y="409" font-size="10.0" fill="#0F172A" text-anchor="end">独立剥离数控机床 (SOTP 核验)</text>
+<rect x="264" y="397" width="136.4" height="19" rx="3" fill="#64748B" opacity="0.88"/>
+<text x="406.4" y="410" font-size="9.9" font-weight="700" fill="#64748B">¥15.68 (-29%)</text>
+<text x="256" y="446" font-size="10.0" fill="#0F172A" text-anchor="end">全系列周期严尺 (WACC 10.0% 对齐KLAC)</text>
+<rect x="264" y="434" width="129.3" height="19" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="399.3" y="447" font-size="9.9" font-weight="700" fill="#B45309">¥14.86 (-36%)</text>
+<text x="256" y="483" font-size="10.0" fill="#0F172A" text-anchor="end">高折现严尺 (WACC 10.5% 对齐LRCX)</text>
+<rect x="264" y="471" width="121.1" height="19" rx="3" fill="#D97706" opacity="0.88"/>
+<text x="391.1" y="484" font-size="9.9" font-weight="700" fill="#D97706">¥13.91 (-45%)</text>
+<text x="256" y="520" font-size="10.0" fill="#0F172A" text-anchor="end">悲观情景 (WACC 10.5%, 出海受阻)</text>
+<rect x="264" y="508" width="79.2" height="19" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="349.2" y="521" font-size="9.9" font-weight="700" fill="#B91C1C">¥9.10 (-122%)</text>
+<rect x="56" y="550" width="543" height="28" rx="5" fill="#DBEAFE"/>
+<text x="64" y="568" font-size="10.2" font-weight="700" fill="#1D4ED8">交叉验算：同源杠杆 OE (Ke=9.7%) = ¥15.86（与基准 ¥15.94 偏差 -0.45%）</text>
+<rect x="635" y="98" width="565" height="492" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="651" y="124" font-size="13.8" font-weight="700" fill="#0F172A">右：治理、长征诉讼、H 股增发与海外地缘红队压测</text>
+<text x="651" y="142" font-size="11" fill="#64748B">全部红队压测均远低于现价 ¥20.17；海外地缘/关税冲击是最大下行因子（-¥2.32 ~ -¥4.25/股）</text>
+<line x1="1056.8" y1="164" x2="1056.8" y2="441" stroke="#0F172A" stroke-width="1.6" stroke-dasharray="5,3"/>
+<rect x="1014.8" y="150" width="84" height="16" rx="3" fill="#0F172A"/>
+<text x="1056.8" y="162" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">现价 ¥20.17</text>
+<rect x="977.9" y="168" width="7.7" height="273" fill="#15803D" opacity="0.16"/>
+<text x="855" y="190" font-size="10.0" fill="#0F172A" text-anchor="end">H 股折价15%增发10% (出海高回报 14%)</text>
+<rect x="863" y="178" width="160.6" height="20" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="1029.6" y="192" font-size="9.9" font-weight="700" fill="#0F766E">¥16.72 (+0.78)</text>
+<text x="855" y="229" font-size="10.0" fill="#0F172A" text-anchor="end">H 股折价15%增发10% (资金中性 9.5%)</text>
+<rect x="863" y="217" width="153.7" height="20" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="1022.7" y="231" font-size="9.9" font-weight="700" fill="#1D4ED8">¥16.00 (+0.06)</text>
+<text x="855" y="268" font-size="10.0" fill="#0F172A" text-anchor="end">长征电气 2.77亿诉讼 50% 穿透损失</text>
+<rect x="863" y="256" width="151.6" height="20" rx="3" fill="#6366F1" opacity="0.88"/>
+<text x="1020.6" y="270" font-size="9.9" font-weight="700" fill="#6366F1">¥15.78 (-0.16)</text>
+<text x="855" y="307" font-size="10.0" fill="#0F172A" text-anchor="end">长征电气 2.77亿诉讼 100% 全额穿透</text>
+<rect x="863" y="295" width="150.1" height="20" rx="3" fill="#6D28D9" opacity="0.88"/>
+<text x="1019.1" y="309" font-size="9.9" font-weight="700" fill="#6D28D9">¥15.62 (-0.32)</text>
+<text x="855" y="346" font-size="10.0" fill="#0F172A" text-anchor="end">H 股折价15%增发10% (资金低效 6.0%)</text>
+<rect x="863" y="334" width="148.4" height="20" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="1017.4" y="348" font-size="9.9" font-weight="700" fill="#B45309">¥15.44 (-0.49)</text>
+<text x="855" y="385" font-size="10.0" fill="#0F172A" text-anchor="end">海外地缘/关税冲击 -25% (毛利-200bp)</text>
+<rect x="863" y="373" width="130.8" height="20" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="999.8" y="387" font-size="9.9" font-weight="700" fill="#B91C1C">¥13.61 (-2.32)</text>
+<text x="855" y="424" font-size="10.0" fill="#0F172A" text-anchor="end">海外地缘/关税冲击 -50% (极端脱钩)</text>
+<rect x="863" y="412" width="112.3" height="20" rx="3" fill="#991B1B" opacity="0.88"/>
+<text x="981.3" y="426" font-size="9.9" font-weight="700" fill="#991B1B">¥11.69 (-4.25)</text>
+<rect x="651" y="458" width="533" height="118" rx="7" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="661" y="479" font-size="11.6" font-weight="700" fill="#B91C1C">三大治理与筹码警示（决定严苛安全边际门槛）</text>
+<text x="661" y="501" font-size="10.2" fill="#334155">• 高分红后赴港增发：2023–25 分红 ¥1.768B（占净利 94.7%）后递表港股 IPO 募资。</text>
+<text x="661" y="522" font-size="10.2" fill="#334155">• 长征电气隔离瑕疵：100 万元向原法人参股 1% 空壳甩卖以隔离 ¥0.277B 诉讼，存在合规问询风险。</text>
+<text x="661" y="543" font-size="10.2" fill="#334155">• 北向资金 9 个月减持 13.3% 股本（20.91% → 7.59%）；绿色阴影带为 20%–25% 安全边际带 ¥11.95–¥12.75。</text>
+<text x="661" y="564" font-size="10.2" font-weight="700" fill="#0F766E">• 正面支撑：肖氏家族持股 43.53% 零质押，长征诉讼 100% 穿透仅 -¥0.32/股，核心风险在海外地缘。</text>
+  <text x="40" y="614" font-size="10.2" fill="#64748B">来源：华明装备 2025 年报、2026 半年报/三季报原件与全周期 DCF 估值模型测算 | 报告锚定日 2026-12-25（现价 ¥20.17，法定总股本 0.8962B，B = 十亿）</text>
+</svg>

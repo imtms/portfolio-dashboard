@@ -403,3 +403,23 @@ tags:
 | **2026 年 11 月修订股份月报** | `2026-12-09` | [HKEXnews PDF](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1209/2026120900925.pdf) | 已核对原件 | 核对截至 `2026-11-30` 已发行股本 `2,796,653,300` 股（库存股 0）、2029 CB 调整后转股价 `HK$97.78` 及潜在转股 `125,088,464` 股。 |
 | **2026 中期股息公告** | `2026-08-26` | [HKEXnews PDF](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600225.pdf) | 已核对原件 | 核对 `HK$1.51/股` 除权日 `2026-09-08`、实付日 `2026-09-22`，确认 `2026-06-30` 滚存桥需扣减该笔 `¥36.37 亿` 现金流出。 |
 | **Amer Sports Q3 / PUMA Q3 及 12 月预警** | `2026-10`–`12` | NYSE:AS Q3 业绩稿 / PUMA Q3 季报与 12 月盈利预警 | *(公开行情与公告转引)* | 核对 AS Q3 营收 `$21.69 亿`（+24%）、净现金 `$5.94 亿`、FY26 指引 EPS `$1.32–$1.35` 与 `$10 亿` 回购；PUMA Q3 营收 `-6.3%`、净债 `€10.78 亿` 及 12 月 United Legwear `€30M` 坏账预警。注：以上为三季报与最新公告口径。 |
+
+---
+
+## 量化模型与财务可视化图表
+
+### 图 1：安踏体育 (02020.HK)：十年显式三引擎营收、利润率与真实 FCFF 轨迹
+
+![安踏体育 (02020.HK)：十年显式三引擎营收、利润率与真实 FCFF 轨迹](/images/reports/anta-02020-deep-research-2026/chart_01_ten_year_revenue_margin_fcff.svg)
+
+### 图 2：安踏体育 (02020.HK)：六层归母 SOTP 价值拆分与资产负债表法证净桥
+
+![安踏体育 (02020.HK)：六层归母 SOTP 价值拆分与资产负债表法证净桥](/images/reports/anta-02020-deep-research-2026/chart_02_sotp_and_forensic_bridge.svg)
+
+### 图 3：安踏体育 (02020.HK)：多情景估值、统一标尺与红队压力测试套件
+
+![安踏体育 (02020.HK)：多情景估值、统一标尺与红队压力测试套件](/images/reports/anta-02020-deep-research-2026/chart_03_scenarios_rulers_and_redteam.svg)
+
+### 图 4：安踏体育 (02020.HK)：终值经济学检验与 CB 转股口径港股 10Y IRR 阶梯
+
+![安踏体育 (02020.HK)：终值经济学检验与 CB 转股口径港股 10Y IRR 阶梯](/images/reports/anta-02020-deep-research-2026/chart_04_tv_check_and_hk_irr_ladder.svg)

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 640" width="1240" height="640" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1240" height="640" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1208" height="608" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="50" font-size="19.5" font-weight="700" fill="#0F172A">图 4｜网易终值经济检验（45.4%）与 10 年持有 IRR / 目标买价阶梯</text>
+  <text x="40" y="72" font-size="12" fill="#64748B">现价隐含 WACC 11.98% 显著高于 9.5% 门槛，但若现金继续滞留且 20% 港股通税下现实 10Y IRR 仅 7.91%（理性全分配 9.65%）</text>
+  <line x1="40" y1="84" x2="1200" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="40" y="98" width="575" height="492" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="124" font-size="13.8" font-weight="700" fill="#0F172A">左：低终值依赖（45.4%）检验与现金回收期折价曲线</text>
+<text x="56" y="142" font-size="11" fill="#64748B">显式期现值占比高达 54.6%，终值仅 45.4%；第十年零增长终值仍达 HK$197.79（高出现价 +15.1%）</text>
+<rect x="60" y="164" width="292.4" height="34" rx="4" fill="#0F766E" opacity="0.88"/>
+<rect x="354.4" y="164" width="240.6" height="34" rx="4" fill="#1D4ED8" opacity="0.85"/>
+<text x="206.2" y="185" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">显式期现值 ¥247.7B (54.6%)</text>
+<text x="473.7" y="185" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">终值现值 ¥205.6B (45.4%)</text>
+<rect x="60.0" y="212" width="127.8" height="64" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="68.0" y="229" font-size="9.3" fill="#64748B">立即返还 (扣 7.5% 税)</text>
+<text x="68.0" y="251" font-size="14" font-weight="700" fill="#0F766E">92.5%</text>
+<text x="68.0" y="267" font-size="9.0" fill="#334155">理论上限</text>
+<rect x="195.8" y="212" width="127.8" height="64" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="203.8" y="229" font-size="9.3" fill="#64748B">8 年等额返还 (贴近基准)</text>
+<text x="203.8" y="251" font-size="14" font-weight="700" fill="#1D4ED8">69.7%</text>
+<text x="203.8" y="267" font-size="9.0" fill="#334155">对应基准 70%</text>
+<rect x="331.5" y="212" width="127.8" height="64" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="339.5" y="229" font-size="9.3" fill="#64748B">10 年等额返还压力</text>
+<text x="339.5" y="251" font-size="14" font-weight="700" fill="#B45309">66.1%</text>
+<text x="339.5" y="267" font-size="9.0" fill="#334155">较基准 -HK$2.36</text>
+<rect x="467.2" y="212" width="127.8" height="64" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="475.2" y="229" font-size="9.3" fill="#64748B">12 年等额返还压力</text>
+<text x="475.2" y="251" font-size="14" font-weight="700" fill="#B45309">62.8%</text>
+<text x="475.2" y="267" font-size="9.0" fill="#334155">较基准 -HK$4.32</text>
+<text x="60" y="302" font-size="12" font-weight="700" fill="#0F172A">终值剥离与资本回收期压力对照（HK$/股）</text>
+<line x1="418.8" y1="316" x2="418.8" y2="526" stroke="#0F172A" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="418.8" y="313" font-size="9.5" font-weight="700" fill="#0F172A" text-anchor="middle">现价 HK$171.90</text>
+<text x="232" y="338" font-size="10.2" fill="#0F172A" text-anchor="end">纯 DCF（100% 现金认列）</text>
+<rect x="240" y="326" width="237.4" height="20" rx="3" fill="#15803D" opacity="0.88"/>
+<text x="483.4" y="340" font-size="10.2" font-weight="700" fill="#15803D">HK$228.31 (+24.7%)</text>
+<text x="232" y="380" font-size="10.2" fill="#0F172A" text-anchor="end">法证基准（70% 现金，TV 45.4%）</text>
+<rect x="240" y="368" width="218.7" height="20" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="464.7" y="382" font-size="10.2" font-weight="700" fill="#1D4ED8">HK$210.33 (+18.3%)</text>
+<text x="232" y="422" font-size="10.2" fill="#0F172A" text-anchor="end">10 年现金回收期（66.1% 现金）</text>
+<rect x="240" y="410" width="216.3" height="20" rx="3" fill="#2563EB" opacity="0.88"/>
+<text x="462.3" y="424" font-size="10.2" font-weight="700" fill="#2563EB">HK$207.97 (+17.3%)</text>
+<text x="232" y="464" font-size="10.2" fill="#0F172A" text-anchor="end">第十年 FCFF 零增长永续</text>
+<rect x="240" y="452" width="205.7" height="20" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="451.7" y="466" font-size="10.2" font-weight="700" fill="#0F766E">HK$197.79 (+13.1%)</text>
+<text x="232" y="506" font-size="10.2" fill="#0F172A" text-anchor="end">终值现值下调 -20%</text>
+<rect x="240" y="494" width="202.9" height="20" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="448.9" y="508" font-size="10.2" font-weight="700" fill="#B45309">HK$195.14 (+11.9%)</text>
+<rect x="56" y="546" width="543" height="30" rx="5" fill="#DCFCE7"/>
+<text x="64" y="565" font-size="10.3" font-weight="700" fill="#15803D">终值优势：终值仅占 EV 45.4%（退出 10.1× EBIT），即使 2036E 后零增长仍比现价高 +15.1%</text>
+<rect x="635" y="98" width="565" height="492" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="651" y="124" font-size="13.8" font-weight="700" fill="#0F172A">右：隐含 WACC vs 10 年持有 IRR（暴露滞留折价）与买价阶梯</text>
+<text x="651" y="142" font-size="11" fill="#64748B">现价隐含 WACC 达 11.98%，但低派息+港股通 20% 税把现实 10Y IRR 压至 7.91%</text>
+<line x1="1049.3" y1="164" x2="1049.3" y2="318" stroke="#1D4ED8" stroke-width="1.4" stroke-dasharray="4,3"/>
+<text x="1049.3" y="161" font-size="9.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">10% 持有门槛</text>
+<text x="852" y="186" font-size="10.2" fill="#0F172A" text-anchor="end">现实 10Y IRR (45%派息/20%税/13×PE)</text>
+<rect x="860" y="174" width="149.7" height="20" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="1015.7" y="188" font-size="10.5" font-weight="700" fill="#B91C1C">7.91%</text>
+<text x="852" y="224" font-size="10.2" fill="#0F172A" text-anchor="end">全系列基准折现门槛 (WACC)</text>
+<rect x="860" y="212" width="179.8" height="20" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="1045.8" y="226" font-size="10.5" font-weight="700" fill="#B45309">9.50%</text>
+<text x="852" y="262" font-size="10.2" fill="#0F172A" text-anchor="end">理性全分配 10Y IRR (50股息/50回购)</text>
+<rect x="860" y="250" width="182.7" height="20" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="1048.7" y="264" font-size="10.5" font-weight="700" fill="#0F766E">9.65%</text>
+<text x="852" y="300" font-size="10.2" fill="#0F172A" text-anchor="end">现价隐含 WACC (纯 FCFF 模型反推)</text>
+<rect x="860" y="288" width="226.8" height="20" rx="3" fill="#15803D" opacity="0.88"/>
+<text x="1092.8" y="302" font-size="10.5" font-weight="700" fill="#15803D">11.98%</text>
+<line x1="653" y1="334" x2="1182" y2="334" stroke="#E2E8F0"/>
+<text x="655" y="356" font-size="12" font-weight="700" fill="#0F172A">10Y 持有 IRR（13× 退出 / 20% 港股通税）与目标买价阶梯</text>
+<rect x="651" y="370" width="533" height="24" rx="4" fill="#E2E8F0"/>
+<text x="657" y="386" font-size="10" font-weight="700" fill="#0F172A">价格档位</text>
+<text x="849" y="386" font-size="10" font-weight="700" fill="#0F172A" text-anchor="middle">参考价 (HK$)</text>
+<text x="927" y="386" font-size="10" font-weight="700" fill="#0F172A" text-anchor="middle">基准 MoS</text>
+<text x="1001" y="386" font-size="10" font-weight="700" fill="#0F172A" text-anchor="middle">10Y IRR</text>
+<text x="1045" y="386" font-size="10" font-weight="700" fill="#0F172A">纪律定位</text>
+<text x="657" y="405" font-size="9.8" font-weight="600" fill="#0F172A">法证基准（70% 现金）</text>
+<text x="849" y="405" font-size="9.8" font-weight="700" fill="#1D4ED8" text-anchor="middle">HK$210.33</text>
+<text x="927" y="405" font-size="9.8" font-weight="700" fill="#1D4ED8" text-anchor="middle">0.0%</text>
+<text x="1001" y="405" font-size="9.3" fill="#334155" text-anchor="middle">—</text>
+<text x="1045" y="405" font-size="9.2" fill="#334155">合理内在价值锚（100% 现金 HK$228.31）</text>
+<rect x="651" y="415" width="533" height="26" fill="#F1F5F9"/>
+<text x="657" y="432" font-size="9.8" font-weight="600" fill="#0F172A">当前市场价（12/15 14:46）</text>
+<text x="849" y="432" font-size="9.8" font-weight="700" fill="#B45309" text-anchor="middle">HK$171.90</text>
+<text x="927" y="432" font-size="9.8" font-weight="700" fill="#B45309" text-anchor="middle">+18.3%</text>
+<text x="1001" y="432" font-size="9.3" fill="#334155" text-anchor="middle">7.91% / 9.65%</text>
+<text x="1045" y="432" font-size="9.2" fill="#334155">深度价值区，但受低派息滞留拖累</text>
+<rect x="651" y="442" width="533" height="26" rx="3" fill="#DCFCE7"/>
+<text x="657" y="459" font-size="9.8" font-weight="600" fill="#0F172A">长期价值 20%–25% 核心折价区间</text>
+<text x="849" y="459" font-size="9.8" font-weight="700" fill="#15803D" text-anchor="middle">HK$157.75–168.27</text>
+<text x="927" y="459" font-size="9.8" font-weight="700" fill="#15803D" text-anchor="middle">+20% ~ +25%</text>
+<text x="1001" y="459" font-size="9.3" fill="#334155" text-anchor="middle">8.1%–9.0% (现实)</text>
+<text x="1045" y="459" font-size="9.2" fill="#334155">DCF 安全边际达标带（理性 IRR &gt;10%）</text>
+<rect x="651" y="469" width="533" height="26" fill="#F1F5F9"/>
+<text x="657" y="486" font-size="9.8" font-weight="600" fill="#0F172A">现实 10% 目标 IRR 买价</text>
+<text x="849" y="486" font-size="9.8" font-weight="700" fill="#0F766E" text-anchor="middle">HK$144.67</text>
+<text x="927" y="486" font-size="9.8" font-weight="700" fill="#0F766E" text-anchor="middle">+31.2%</text>
+<text x="1001" y="486" font-size="9.3" fill="#334155" text-anchor="middle">10.00% (现实)</text>
+<text x="1045" y="486" font-size="9.2" fill="#334155">硬抗 45% 低派息 + 20% 港股通税</text>
+<text x="657" y="513" font-size="9.8" font-weight="600" fill="#0F172A">现实 12% 目标 IRR 买价</text>
+<text x="849" y="513" font-size="9.8" font-weight="700" fill="#0F766E" text-anchor="middle">HK$123.26</text>
+<text x="927" y="513" font-size="9.8" font-weight="700" fill="#0F766E" text-anchor="middle">+41.4%</text>
+<text x="1001" y="513" font-size="9.3" fill="#334155" text-anchor="middle">12.00% (现实)</text>
+<text x="1045" y="513" font-size="9.2" fill="#334155">极端悲观重仓线（低于悲观情景）</text>
+<rect x="651" y="523" width="533" height="26" fill="#F1F5F9"/>
+<text x="657" y="540" font-size="9.8" font-weight="600" fill="#0F172A">现实 15% 目标 IRR 买价</text>
+<text x="849" y="540" font-size="9.8" font-weight="700" fill="#166534" text-anchor="middle">HK$97.83</text>
+<text x="927" y="540" font-size="9.8" font-weight="700" fill="#166534" text-anchor="middle">+53.5%</text>
+<text x="1001" y="540" font-size="9.3" fill="#334155" text-anchor="middle">15.00% (现实)</text>
+<text x="1045" y="540" font-size="9.2" fill="#334155">系统性危机扫货带</text>
+<rect x="651" y="548" width="533" height="28" rx="5" fill="#FEF3C7"/>
+<text x="659" y="566" font-size="10.2" font-weight="700" fill="#B45309">核心揭示：港股通 20% 红利税 + 低派息造成 -174bp IRR 摩擦；重估催化在《无限大》与回购/派息率提升</text>
+  <text x="40" y="614" font-size="10.2" fill="#64748B">来源：NetEase FY2025 20-F、Q3 2026 6-K与全周期 DCF 估值模型测算 | 报告锚定日 2026-12-15（09999.HK HK$171.90，B = 十亿）</text>
+</svg>

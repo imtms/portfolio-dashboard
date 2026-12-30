@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 620" width="1220" height="620" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1220" height="620" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1188" height="588" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="52" font-size="19.5" font-weight="700" fill="#0F172A">图 1｜罗格朗 2027–2036E 显式营收、利润率与自由现金流轨迹</text>
+  <text x="40" y="74" font-size="12" fill="#64748B">实体轻资产 (PP&amp;E 不足营收 10%) 驱动 14%+ 高现金转化，但模型严格排除未公告外延并购以防重复计值</text>
+  <line x1="40" y1="86" x2="1180" y2="86" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="40" y="102" width="560" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="128" font-size="13.5" font-weight="700" fill="#0F172A">左：2027–2036E 既有资产有机营收 (€B) 与现金租金 EBIT 率</text>
+<text x="56" y="146" font-size="11" fill="#64748B">首年含已公告并购年化 (+10.5%)，此后有机收敛至 +3.0%；现金租金 EBIT 率稳守 20.5%→21.0%</text>
+<line x1="88" y1="489.0" x2="554" y2="489.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="81" y="493.0" font-size="10" fill="#64748B" text-anchor="end">€0B</text>
+<line x1="88" y1="426.0" x2="554" y2="426.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="81" y="430.0" font-size="10" fill="#64748B" text-anchor="end">€5B</text>
+<line x1="88" y1="363.0" x2="554" y2="363.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="81" y="367.0" font-size="10" fill="#64748B" text-anchor="end">€10B</text>
+<line x1="88" y1="300.0" x2="554" y2="300.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="81" y="304.0" font-size="10" fill="#64748B" text-anchor="end">€15B</text>
+<line x1="88" y1="237.0" x2="554" y2="237.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="81" y="241.0" font-size="10" fill="#64748B" text-anchor="end">€20B</text>
+<line x1="88" y1="174.0" x2="554" y2="174.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="81" y="178.0" font-size="10" fill="#64748B" text-anchor="end">€25B</text>
+<text x="560" y="493.0" font-size="10" fill="#B45309">0%</text>
+<text x="560" y="430.0" font-size="10" fill="#B45309">5%</text>
+<text x="560" y="367.0" font-size="10" fill="#B45309">10%</text>
+<text x="560" y="304.0" font-size="10" fill="#B45309">15%</text>
+<text x="560" y="241.0" font-size="10" fill="#B45309">20%</text>
+<text x="560" y="178.0" font-size="10" fill="#B45309">25%</text>
+<rect x="98.3" y="330.9" width="26" height="158.1" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="111.3" y="344.9" font-size="9.0" font-weight="700" fill="#FFFFFF" text-anchor="middle">12.6</text>
+<text x="111.3" y="506" font-size="10" fill="#334155" text-anchor="middle">27E</text>
+<rect x="144.9" y="320.6" width="26" height="168.4" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="157.9" y="506" font-size="10" fill="#334155" text-anchor="middle">28E</text>
+<rect x="191.5" y="310.5" width="26" height="178.5" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="204.5" y="506" font-size="10" fill="#334155" text-anchor="middle">29E</text>
+<rect x="238.1" y="300.7" width="26" height="188.3" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="251.1" y="314.7" font-size="9.0" font-weight="700" fill="#FFFFFF" text-anchor="middle">14.9</text>
+<text x="251.1" y="506" font-size="10" fill="#334155" text-anchor="middle">30E</text>
+<rect x="284.7" y="291.3" width="26" height="197.7" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="297.7" y="506" font-size="10" fill="#334155" text-anchor="middle">31E</text>
+<rect x="331.3" y="282.4" width="26" height="206.6" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="344.3" y="506" font-size="10" fill="#334155" text-anchor="middle">32E</text>
+<rect x="377.9" y="273.7" width="26" height="215.3" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="390.9" y="287.7" font-size="9.0" font-weight="700" fill="#FFFFFF" text-anchor="middle">17.1</text>
+<text x="390.9" y="506" font-size="10" fill="#334155" text-anchor="middle">33E</text>
+<rect x="424.5" y="265.5" width="26" height="223.5" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="437.5" y="506" font-size="10" fill="#334155" text-anchor="middle">34E</text>
+<rect x="471.1" y="257.7" width="26" height="231.3" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="484.1" y="506" font-size="10" fill="#334155" text-anchor="middle">35E</text>
+<rect x="517.7" y="250.7" width="26" height="238.3" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="530.7" y="264.7" font-size="9.0" font-weight="700" fill="#FFFFFF" text-anchor="middle">18.9</text>
+<text x="530.7" y="506" font-size="10" fill="#334155" text-anchor="middle">36E</text>
+<polyline points="111.3,230.7 157.9,228.2 204.5,225.7 251.1,224.4 297.7,224.4 344.3,224.4 390.9,224.4 437.5,224.4 484.1,224.4 530.7,224.4" fill="none" stroke="#B45309" stroke-width="2.5"/>
+<circle cx="111.3" cy="230.7" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<text x="111.3" y="222.7" font-size="9.5" font-weight="700" fill="#B45309" text-anchor="middle">20.5%</text>
+<circle cx="157.9" cy="228.2" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="204.5" cy="225.7" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="251.1" cy="224.4" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="297.7" cy="224.4" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<text x="297.7" y="216.4" font-size="9.5" font-weight="700" fill="#B45309" text-anchor="middle">21.0%</text>
+<circle cx="344.3" cy="224.4" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="390.9" cy="224.4" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="437.5" cy="224.4" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="484.1" cy="224.4" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="530.7" cy="224.4" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<text x="530.7" y="216.4" font-size="9.5" font-weight="700" fill="#B45309" text-anchor="middle">21.0%</text>
+<rect x="88" y="526" width="11" height="11" rx="2" fill="#1D4ED8"/>
+<text x="104" y="535" font-size="10.2" fill="#334155">营收轨迹 (€12.55B → €18.91B，不计未来未公告外延并购)</text>
+<line x1="88" y1="552" x2="106" y2="552" stroke="#B45309" stroke-width="2.5"/>
+<text x="112" y="556" font-size="10.2" fill="#B45309">右轴折线：现金租金后 EBIT 率 (20.5%→21.0%，已与剔租赁净债 €4.90B 成对)</text>
+<rect x="618" y="102" width="562" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="634" y="128" font-size="13.5" font-weight="700" fill="#0F172A">右：轻物理资产下的 10 年 FCFF 转化轨迹 (€B)</text>
+<text x="634" y="146" font-size="11" fill="#64748B">物理 CapEx 仅占营收 2.7%（10Y €4.30B），10Y 累计 FCFF €22.92B（FCFF 率 13.6%→14.6%）</text>
+<line x1="666" y1="489.0" x2="1136" y2="489.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="659" y="493.0" font-size="10" fill="#64748B" text-anchor="end">€0.0B</text>
+<line x1="666" y1="410.2" x2="1136" y2="410.2" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="659" y="414.2" font-size="10" fill="#64748B" text-anchor="end">€0.8B</text>
+<line x1="666" y1="331.5" x2="1136" y2="331.5" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="659" y="335.5" font-size="10" fill="#64748B" text-anchor="end">€1.6B</text>
+<line x1="666" y1="252.8" x2="1136" y2="252.8" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="659" y="256.8" font-size="10" fill="#64748B" text-anchor="end">€2.4B</text>
+<line x1="666" y1="174.0" x2="1136" y2="174.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="659" y="178.0" font-size="10" fill="#64748B" text-anchor="end">€3.2B</text>
+<text x="1142" y="493.0" font-size="10" fill="#6D28D9">0%</text>
+<text x="1142" y="414.2" font-size="10" fill="#6D28D9">5%</text>
+<text x="1142" y="335.5" font-size="10" fill="#6D28D9">10%</text>
+<text x="1142" y="256.8" font-size="10" fill="#6D28D9">15%</text>
+<text x="1142" y="178.0" font-size="10" fill="#6D28D9">20%</text>
+<rect x="675.5" y="320.8" width="16" height="168.2" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="692.5" y="455.6" width="11" height="33.4" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="683.5" y="315.8" font-size="9.2" font-weight="700" fill="#0F766E" text-anchor="middle">1.71</text>
+<text x="689.5" y="506" font-size="10" fill="#334155" text-anchor="middle">27E</text>
+<rect x="722.5" y="303.5" width="16" height="185.5" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="739.5" y="453.5" width="11" height="35.5" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="736.5" y="506" font-size="10" fill="#334155" text-anchor="middle">28E</text>
+<rect x="769.5" y="289.8" width="16" height="199.2" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="786.5" y="451.3" width="11" height="37.7" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="783.5" y="506" font-size="10" fill="#334155" text-anchor="middle">29E</text>
+<rect x="816.5" y="277.1" width="16" height="211.9" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="833.5" y="449.3" width="11" height="39.7" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="824.5" y="272.1" font-size="9.2" font-weight="700" fill="#0F766E" text-anchor="middle">2.15</text>
+<text x="830.5" y="506" font-size="10" fill="#334155" text-anchor="middle">30E</text>
+<rect x="863.5" y="265.8" width="16" height="223.2" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="880.5" y="447.3" width="11" height="41.7" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="877.5" y="506" font-size="10" fill="#334155" text-anchor="middle">31E</text>
+<rect x="910.5" y="255.0" width="16" height="234.0" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="927.5" y="445.4" width="11" height="43.6" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="924.5" y="506" font-size="10" fill="#334155" text-anchor="middle">32E</text>
+<rect x="957.5" y="244.7" width="16" height="244.3" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="974.5" y="443.6" width="11" height="45.4" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="965.5" y="239.7" font-size="9.2" font-weight="700" fill="#0F766E" text-anchor="middle">2.48</text>
+<text x="971.5" y="506" font-size="10" fill="#334155" text-anchor="middle">33E</text>
+<rect x="1004.5" y="234.8" width="16" height="254.2" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="1021.5" y="441.9" width="11" height="47.1" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="1018.5" y="506" font-size="10" fill="#334155" text-anchor="middle">34E</text>
+<rect x="1051.5" y="225.4" width="16" height="263.6" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="1068.5" y="440.2" width="11" height="48.8" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="1065.5" y="506" font-size="10" fill="#334155" text-anchor="middle">35E</text>
+<rect x="1098.5" y="216.6" width="16" height="272.4" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="1115.5" y="438.7" width="11" height="50.3" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="1106.5" y="211.6" font-size="9.2" font-weight="700" fill="#0F766E" text-anchor="middle">2.77</text>
+<text x="1112.5" y="506" font-size="10" fill="#334155" text-anchor="middle">36E</text>
+<polyline points="689.5,274.6 736.5,267.0 783.5,264.0 830.5,262.1 877.5,261.4 924.5,260.7 971.5,260.3 1018.5,259.7 1065.5,259.3 1112.5,258.5" fill="none" stroke="#6D28D9" stroke-width="2.3"/>
+<circle cx="689.5" cy="274.6" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<text x="689.5" y="266.6" font-size="9.2" font-weight="700" fill="#6D28D9" text-anchor="middle">13.6%</text>
+<circle cx="736.5" cy="267.0" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="783.5" cy="264.0" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="830.5" cy="262.1" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="877.5" cy="261.4" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="924.5" cy="260.7" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="971.5" cy="260.3" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="1018.5" cy="259.7" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="1065.5" cy="259.3" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="1112.5" cy="258.5" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<text x="1112.5" y="250.5" font-size="9.2" font-weight="700" fill="#6D28D9" text-anchor="middle">14.6%</text>
+<rect x="666" y="526" width="11" height="11" rx="2" fill="#0F766E"/>
+<text x="681" y="535" font-size="10.2" fill="#334155">无杠杆 FCFF (€1.71B → €2.77B)</text>
+<rect x="906" y="526" width="11" height="11" rx="2" fill="#B91C1C" opacity="0.75"/>
+<text x="921" y="535" font-size="10.2" fill="#334155">物理 CapEx (2.7%)</text>
+<line x1="666" y1="552" x2="684" y2="552" stroke="#6D28D9" stroke-width="2.3"/>
+<text x="690" y="556" font-size="10.2" fill="#6D28D9">紫线：FCFF/营收转化率（不含每年用于串行并购的 ~€0.7–1.2B 外延支出）</text>
+  <text x="40" y="594" font-size="10.5" fill="#64748B">来源：Legrand 2025 URD / 9M2026 业绩与合并报表、2026 CMD与全周期 DCF 估值模型测算 | 基准日 2026-12-11（锚定 12/10 收盘 €133.05）| B = 十亿欧元</text>
+</svg>

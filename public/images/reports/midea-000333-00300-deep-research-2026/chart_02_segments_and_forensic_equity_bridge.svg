@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 620" width="1220" height="620" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1220" height="620" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1188" height="588" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="52" font-size="19.5" font-weight="700" fill="#0F172A">图 2｜美的集团六分部 SOTP 拆解与浮存金法证股权桥</text>
+  <text x="40" y="74" font-size="12" fill="#64748B">补计 ¥196.3B 大额存单同时拒绝把 ¥158.2B 应付/返利浮存金当自由现金：清晰对照 Zero-Float ¥84.64 vs 基准 ¥88.89</text>
+  <line x1="40" y1="86" x2="1180" y2="86" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="40" y="102" width="550" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="128" font-size="13.5" font-weight="700" fill="#0F172A">左：六分部自下而上 SOTP 经营 EV 拆分 (YE26 ¥606.1B)</text>
+<text x="56" y="146" font-size="11" fill="#64748B">ToC 占 73.4%（海外 OBM 反超国内）；ToB 中楼宇占 59.8%，库卡 EV 仍低于 ¥23.4B 商誉</text>
+<text x="210" y="190" font-size="10.8" fill="#0F172A" text-anchor="end">ToC 智能家居（海外）</text>
+<rect x="218" y="177" width="251.0" height="20" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="475.0" y="191" font-size="10.4" font-weight="700" fill="#1D4ED8">¥255.6B (42.2%)</text>
+<text x="210" y="238" font-size="10.8" fill="#0F172A" text-anchor="end">ToC 智能家居（国内）</text>
+<rect x="218" y="225" width="185.7" height="20" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="409.7" y="239" font-size="10.4" font-weight="700" fill="#0F766E">¥189.1B (31.2%)</text>
+<text x="210" y="286" font-size="10.8" fill="#0F172A" text-anchor="end">楼宇科技（ToB 皇冠）</text>
+<rect x="218" y="273" width="94.8" height="20" rx="3" fill="#15803D" opacity="0.88"/>
+<text x="318.8" y="287" font-size="10.4" font-weight="700" fill="#15803D">¥96.5B (15.9%)</text>
+<text x="210" y="334" font-size="10.8" fill="#0F172A" text-anchor="end">机器人与自动化（库卡）</text>
+<rect x="218" y="321" width="21.0" height="20" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="245.0" y="335" font-size="10.4" font-weight="700" fill="#B91C1C">¥21.4B (3.5%)</text>
+<text x="210" y="382" font-size="10.8" fill="#0F172A" text-anchor="end">工业技术（GMCC/威灵）</text>
+<rect x="218" y="369" width="18.3" height="20" rx="3" fill="#6D28D9" opacity="0.88"/>
+<text x="242.3" y="383" font-size="10.4" font-weight="700" fill="#6D28D9">¥18.7B (3.1%)</text>
+<text x="210" y="430" font-size="10.8" fill="#0F172A" text-anchor="end">ToB 其他（安得+绿能+医疗）</text>
+<rect x="218" y="417" width="24.3" height="20" rx="3" fill="#94A3B8" opacity="0.88"/>
+<text x="248.3" y="431" font-size="10.4" font-weight="700" fill="#94A3B8">¥24.8B (4.1%)</text>
+<rect x="56" y="470" width="518" height="90" rx="6" fill="#FEF3C7" stroke="#B45309" stroke-opacity="0.35"/>
+<text x="66" y="490" font-size="11.5" font-weight="700" fill="#B45309">核心法证：Zero-Float (¥84.64) vs 资本化浮存金基准 (¥88.89)</text>
+<text x="66" y="509" font-size="10.4" fill="#0F172A">• 广义现金存单 ¥343.6B - 受限 ¥42.0B - 全债 ¥86.4B - 期后 ¥4.8B - 最低现金 ¥23.1B = ¥187.2B</text>
+<text x="66" y="528" font-size="10.4" fill="#0F172A">• 扣 ¥158.2B 负营运资金后，真自由现金仅 ¥29.0B；浮存金税后息现值 ¥31.8B (+¥4.25/股)</text>
+<text x="66" y="547" font-size="10.3" font-weight="700" fill="#B91C1C">• 2026Q3 单季 CFO 骤降 -86.7% 警示浮存回吐风险：剥离浮存后 Zero-Float 仅 ¥84.64</text>
+<rect x="608" y="102" width="572" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="624" y="128" font-size="13.5" font-weight="700" fill="#0F172A">右：法证 EV → 归母股权价值桥 (12/23 滚存，¥B)</text>
+<text x="624" y="146" font-size="11" fill="#64748B">全口径补扣 ¥8.25B 零息 H-CB 与 ¥3.72B 中期分红，确认注销后股本 7.4821B 股</text>
+<line x1="840" y1="170" x2="840" y2="508" stroke="#334155" stroke-width="1.2"/>
+<text x="622" y="195" font-size="11" font-weight="700" fill="#0F172A">12/23 回折经营 EV (-8天)</text>
+<rect x="840" y="181" width="229.9" height="22" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="1075.9" y="196" font-size="10.6" font-weight="700" fill="#1D4ED8">¥604.9B</text>
+<text x="622" y="243" font-size="11" font-weight="400" fill="#0F172A">+ Q4 应计自由现金流 (84天)</text>
+<rect x="840" y="229" width="4.0" height="22" rx="3" fill="#0D9488" opacity="0.88"/>
+<text x="850.0" y="244" font-size="10.6" font-weight="700" fill="#0D9488">+¥6.3B</text>
+<text x="622" y="291" font-size="11" font-weight="400" fill="#0F172A">+ 真自由超额现金 (100%)</text>
+<rect x="840" y="277" width="11.0" height="22" rx="3" fill="#15803D" opacity="0.88"/>
+<text x="857.0" y="292" font-size="10.6" font-weight="700" fill="#15803D">+¥29.0B</text>
+<text x="622" y="339" font-size="11" font-weight="400" fill="#0F172A">+ 负营运资金浮存息现值 (20%)</text>
+<rect x="840" y="325" width="12.1" height="22" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="858.1" y="340" font-size="10.6" font-weight="700" fill="#0F766E">+¥31.8B</text>
+<text x="622" y="387" font-size="11" font-weight="400" fill="#0F172A">+ 非经营长投 (80% 折价)</text>
+<rect x="840" y="373" width="4.0" height="22" rx="3" fill="#6D28D9" opacity="0.88"/>
+<text x="850.0" y="388" font-size="10.6" font-weight="700" fill="#6D28D9">+¥5.9B</text>
+<text x="622" y="435" font-size="11" font-weight="400" fill="#0F172A">- 少数股东权益 (账面底线)</text>
+<rect x="835.1" y="421" width="4.9" height="22" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="829.1" y="436" font-size="10.6" font-weight="700" fill="#B91C1C" text-anchor="end">-¥12.9B</text>
+<text x="622" y="483" font-size="11" font-weight="700" fill="#0F172A">= 12/23 归母股权价值</text>
+<rect x="840" y="469" width="252.7" height="22" rx="3" fill="#0F172A" opacity="0.88"/>
+<text x="1098.7" y="484" font-size="10.6" font-weight="700" fill="#0F172A">¥665.1B</text>
+<rect x="622" y="526" width="544" height="32" rx="4" fill="#DBEAFE"/>
+<text x="630" y="546" font-size="10.5" font-weight="700" fill="#1D4ED8">双轨验证：归母 OE (¥37.61B, Ke=9.5%) = ¥86.12（与主 DCF ¥88.89 偏差 -3.1%）</text>
+  <text x="40" y="594" font-size="10.5" fill="#64748B">来源：美的集团 2025 年报 / 2026Q3 财报 / 12-12 注销公告与全周期 DCF 估值模型测算 | 12/23 滚存基准（A 股 ¥94.93）| B = 十亿人民币</text>
+</svg>

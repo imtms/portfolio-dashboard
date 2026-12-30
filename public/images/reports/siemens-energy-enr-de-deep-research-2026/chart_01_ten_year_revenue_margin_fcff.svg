@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 620" width="1220" height="620" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1220" height="620" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1188" height="588" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="52" font-size="19.5" font-weight="700" fill="#0F172A">图 1｜西门子能源 FY27–36E 显式营收、利润率与自由现金流轨迹</text>
+  <text x="40" y="74" font-size="12" fill="#64748B">剥离周期高峰预收款幻觉：首年仅计 €1.19B 预收净增并扣 €1.70B 重组/Gamesa 流出，中后期回归正常营运资金占用</text>
+  <line x1="40" y1="86" x2="1180" y2="86" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="40" y="102" width="560" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="128" font-size="13.5" font-weight="700" fill="#0F172A">左：FY27–36E 显式营收 (€B) 与正常化 IFRS EBIT 率轨</text>
+<text x="56" y="146" font-size="11" fill="#64748B">依托 €164B 订单积压，营收 €50.9B→€82.4B；EBIT 率 FY30 达峰 18.0% 后回归 16.5%</text>
+<line x1="88" y1="489.0" x2="554" y2="489.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="81" y="493.0" font-size="10" fill="#64748B" text-anchor="end">€0B</text>
+<line x1="88" y1="422.7" x2="554" y2="422.7" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="81" y="426.7" font-size="10" fill="#64748B" text-anchor="end">€20B</text>
+<line x1="88" y1="356.4" x2="554" y2="356.4" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="81" y="360.4" font-size="10" fill="#64748B" text-anchor="end">€40B</text>
+<line x1="88" y1="290.1" x2="554" y2="290.1" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="81" y="294.1" font-size="10" fill="#64748B" text-anchor="end">€60B</text>
+<line x1="88" y1="223.7" x2="554" y2="223.7" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="81" y="227.7" font-size="10" fill="#64748B" text-anchor="end">€80B</text>
+<text x="560" y="493.0" font-size="10" fill="#B45309">0%</text>
+<text x="560" y="421.4" font-size="10" fill="#B45309">5%</text>
+<text x="560" y="349.8" font-size="10" fill="#B45309">10%</text>
+<text x="560" y="278.2" font-size="10" fill="#B45309">15%</text>
+<text x="560" y="206.6" font-size="10" fill="#B45309">20%</text>
+<rect x="98.3" y="320.3" width="26" height="168.7" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="111.3" y="315.3" font-size="9.5" font-weight="700" fill="#0F172A" text-anchor="middle">50.9</text>
+<text x="111.3" y="506" font-size="9.5" fill="#334155" text-anchor="middle">27E</text>
+<rect x="144.9" y="299.2" width="26" height="189.8" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="157.9" y="506" font-size="9.5" fill="#334155" text-anchor="middle">28E</text>
+<rect x="191.5" y="280.2" width="26" height="208.8" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="204.5" y="506" font-size="9.5" fill="#334155" text-anchor="middle">29E</text>
+<rect x="238.1" y="263.5" width="26" height="225.5" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="251.1" y="258.5" font-size="9.5" font-weight="700" fill="#0F172A" text-anchor="middle">68.0</text>
+<text x="251.1" y="506" font-size="9.5" fill="#334155" text-anchor="middle">30E</text>
+<rect x="284.7" y="252.3" width="26" height="236.7" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="297.7" y="506" font-size="9.5" fill="#334155" text-anchor="middle">31E</text>
+<rect x="331.3" y="243.3" width="26" height="245.7" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="344.3" y="506" font-size="9.5" fill="#334155" text-anchor="middle">32E</text>
+<rect x="377.9" y="235.4" width="26" height="253.6" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="390.9" y="230.4" font-size="9.5" font-weight="700" fill="#0F172A" text-anchor="middle">76.5</text>
+<text x="390.9" y="506" font-size="9.5" fill="#334155" text-anchor="middle">33E</text>
+<rect x="424.5" y="228.3" width="26" height="260.7" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="437.5" y="506" font-size="9.5" fill="#334155" text-anchor="middle">34E</text>
+<rect x="471.1" y="221.8" width="26" height="267.2" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="484.1" y="506" font-size="9.5" fill="#334155" text-anchor="middle">35E</text>
+<rect x="517.7" y="215.9" width="26" height="273.1" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="530.7" y="210.9" font-size="9.5" font-weight="700" fill="#0F172A" text-anchor="middle">82.4</text>
+<text x="530.7" y="506" font-size="9.5" fill="#334155" text-anchor="middle">36E</text>
+<polyline points="111.3,295.7 157.9,262.8 204.5,242.7 251.1,231.3 297.7,237.0 344.3,242.7 390.9,245.6 437.5,248.5 484.1,252.8 530.7,252.8" fill="none" stroke="#B45309" stroke-width="2.5"/>
+<circle cx="111.3" cy="295.7" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<text x="111.3" y="287.7" font-size="9.5" font-weight="700" fill="#B45309" text-anchor="middle">13.5%</text>
+<circle cx="157.9" cy="262.8" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="204.5" cy="242.7" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="251.1" cy="231.3" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<text x="251.1" y="223.3" font-size="9.5" font-weight="700" fill="#B45309" text-anchor="middle">18.0%</text>
+<circle cx="297.7" cy="237.0" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="344.3" cy="242.7" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="390.9" cy="245.6" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="437.5" cy="248.5" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="484.1" cy="252.8" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="530.7" cy="252.8" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<text x="530.7" y="244.8" font-size="9.5" font-weight="700" fill="#B45309" text-anchor="middle">16.5%</text>
+<rect x="88" y="526" width="11" height="11" rx="2" fill="#1D4ED8"/>
+<text x="104" y="535" font-size="10.2" fill="#334155">显式期营业收入 (FY26 基数 €44.24B → FY36E €82.36B)</text>
+<line x1="88" y1="552" x2="106" y2="552" stroke="#B45309" stroke-width="2.5"/>
+<text x="112" y="556" font-size="10.2" fill="#B45309">右轴折线：IFRS EBIT 率（已吸收 Omterra 省 €0.3B 品牌费，防重复计值）</text>
+<rect x="618" y="102" width="562" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="634" y="128" font-size="13.5" font-weight="700" fill="#0F172A">右：10 年 FCFF、NOPAT 与前期 Gamesa/重组现金流出 (€B)</text>
+<text x="634" y="146" font-size="11" fill="#64748B">前两年显式扣 €1.70B 重组/Gamesa 现金流出，后期 ΔNWC 转正消耗现金（10Y 累计 FCFF €77.4B）</text>
+<line x1="666" y1="489.0" x2="1158" y2="489.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="659" y="493.0" font-size="10" fill="#64748B" text-anchor="end">€0B</text>
+<line x1="666" y1="410.2" x2="1158" y2="410.2" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="659" y="414.2" font-size="10" fill="#64748B" text-anchor="end">€3B</text>
+<line x1="666" y1="331.5" x2="1158" y2="331.5" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="659" y="335.5" font-size="10" fill="#64748B" text-anchor="end">€6B</text>
+<line x1="666" y1="252.8" x2="1158" y2="252.8" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="659" y="256.8" font-size="10" fill="#64748B" text-anchor="end">€9B</text>
+<line x1="666" y1="174.0" x2="1158" y2="174.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="659" y="178.0" font-size="10" fill="#64748B" text-anchor="end">€12B</text>
+<rect x="676.6" y="390.1" width="16" height="98.9" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="693.6" y="415.5" width="11" height="73.5" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="684.6" y="385.1" font-size="9.2" font-weight="700" fill="#0F766E" text-anchor="middle">3.77</text>
+<text x="690.6" y="506" font-size="9.5" fill="#334155" text-anchor="middle">27E</text>
+<rect x="725.8" y="353.0" width="16" height="136.0" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="742.8" y="410.9" width="11" height="78.1" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="739.8" y="506" font-size="9.5" fill="#334155" text-anchor="middle">28E</text>
+<rect x="775.0" y="312.6" width="16" height="176.4" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="792.0" y="413.0" width="11" height="76.0" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="789.0" y="506" font-size="9.5" fill="#334155" text-anchor="middle">29E</text>
+<rect x="824.2" y="280.0" width="16" height="209.0" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="841.2" y="412.2" width="11" height="76.8" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="832.2" y="275.0" font-size="9.2" font-weight="700" fill="#0F766E" text-anchor="middle">7.96</text>
+<text x="838.2" y="506" font-size="9.5" fill="#334155" text-anchor="middle">30E</text>
+<rect x="873.4" y="267.5" width="16" height="221.5" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="890.4" y="412.2" width="11" height="76.8" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="887.4" y="506" font-size="9.5" fill="#334155" text-anchor="middle">31E</text>
+<rect x="922.6" y="261.3" width="16" height="227.7" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="939.6" y="411.2" width="11" height="77.8" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="936.6" y="506" font-size="9.5" fill="#334155" text-anchor="middle">32E</text>
+<rect x="971.8" y="254.1" width="16" height="234.9" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="988.8" y="410.7" width="11" height="78.3" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="979.8" y="249.1" font-size="9.2" font-weight="700" fill="#0F766E" text-anchor="middle">8.95</text>
+<text x="985.8" y="506" font-size="9.5" fill="#334155" text-anchor="middle">33E</text>
+<rect x="1021.0" y="250.0" width="16" height="239.0" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="1038.0" y="408.5" width="11" height="80.5" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="1035.0" y="506" font-size="9.5" fill="#334155" text-anchor="middle">34E</text>
+<rect x="1070.2" y="248.3" width="16" height="240.7" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="1087.2" y="406.5" width="11" height="82.5" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="1084.2" y="506" font-size="9.5" fill="#334155" text-anchor="middle">35E</text>
+<rect x="1119.4" y="242.5" width="16" height="246.5" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="1136.4" y="404.7" width="11" height="84.3" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="1127.4" y="237.5" font-size="9.2" font-weight="700" fill="#0F766E" text-anchor="middle">9.39</text>
+<text x="1133.4" y="506" font-size="9.5" fill="#334155" text-anchor="middle">36E</text>
+<polyline points="690.6,353.8 739.8,311.0 789.0,275.8 838.2,248.0 887.4,241.6 936.6,238.0 985.8,233.0 1035.0,229.0 1084.2,227.2 1133.4,221.5" fill="none" stroke="#6D28D9" stroke-width="2.3"/>
+<circle cx="690.6" cy="353.8" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="739.8" cy="311.0" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="789.0" cy="275.8" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="838.2" cy="248.0" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="887.4" cy="241.6" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="936.6" cy="238.0" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="985.8" cy="233.0" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="1035.0" cy="229.0" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="1084.2" cy="227.2" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="1133.4" cy="221.5" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<rect x="666" y="526" width="11" height="11" rx="2" fill="#0F766E"/>
+<text x="681" y="535" font-size="10.2" fill="#334155">无杠杆 FCFF (FY27E €3.77B → FY36E €9.39B)</text>
+<rect x="934" y="526" width="11" height="11" rx="2" fill="#B91C1C" opacity="0.75"/>
+<text x="949" y="535" font-size="10.2" fill="#334155">CapEx (5.5%→3.9%)</text>
+<line x1="666" y1="552" x2="684" y2="552" stroke="#6D28D9" stroke-width="2.3"/>
+<text x="690" y="556" font-size="10.2" fill="#6D28D9">紫线：税后经营利润 NOPAT（FY30E 后 FCFF 低于 NOPAT，不再假设预收款永续净流入）</text>
+  <text x="40" y="594" font-size="10.5" fill="#64748B">来源：Siemens Energy FY2026 审计年报与业绩原件与全周期 DCF 估值模型测算 | 报告基准日 2026-12-11（锚定 12/10 收盘 €127.28）| B = 十亿欧元</text>
+</svg>

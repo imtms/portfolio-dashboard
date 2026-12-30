@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 540" width="1120" height="540" style="background:#FFFFFF;font-family:'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;">
+  <title>估值归因桥与红队压力测试</title>
+  <rect width="1120" height="540" fill="#FFFFFF"/>
+  <text x="36" y="40" font-size="21" font-weight="700" fill="#0F172A">初估→精算估值差异归因桥 &amp; 四大红队证伪压力测试底线</text>
+  <text x="36" y="64" font-size="12.5" fill="#64748B">左：解释为何自动初估（¥18.22）与三引擎精算（¥18.89）表面接近却内核迥异；右：四大单项极端证伪均守住 ¥13.8–¥15.5 底线。</text>
+  <rect x="36" y="92" width="515" height="392" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="54" y="120" font-size="14.5" font-weight="700" fill="#0F172A">一、静态初筛估值 → 三引擎精算归因瀑布</text>
+  <line x1="78" y1="408.0" x2="531" y2="408.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="72" y="412.0" text-anchor="end" font-size="10" fill="#64748B">¥12</text>
+  <line x1="78" y1="343.0" x2="531" y2="343.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="72" y="347.0" text-anchor="end" font-size="10" fill="#64748B">¥15</text>
+  <line x1="78" y1="278.0" x2="531" y2="278.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="72" y="282.0" text-anchor="end" font-size="10" fill="#64748B">¥18</text>
+  <line x1="78" y1="213.0" x2="531" y2="213.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="72" y="217.0" text-anchor="end" font-size="10" fill="#64748B">¥21</text>
+  <line x1="78" y1="148.0" x2="531" y2="148.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="72" y="152.0" text-anchor="end" font-size="10" fill="#64748B">¥24</text>
+  <rect x="92.8" y="269.0" width="46" height="139.0" rx="4" fill="#334155"/>
+  <text x="115.8" y="263.0" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">¥18.41</text>
+  <text x="115.8" y="424" text-anchor="middle" font-size="9.5" fill="#334155">初估复现</text>
+  <text x="115.8" y="437" text-anchor="middle" font-size="9.5" fill="#334155">(9.15%粗口径)</text>
+  <rect x="168.2" y="192.3" width="46" height="76.7" rx="3" fill="#059669"/>
+  <text x="191.2" y="186.3" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">+3.54</text>
+  <text x="191.2" y="424" text-anchor="middle" font-size="9.5" fill="#334155">三引擎结构</text>
+  <text x="191.2" y="437" text-anchor="middle" font-size="9.5" fill="#334155">(+OPM/校准)</text>
+  <rect x="243.8" y="192.3" width="46" height="21.9" rx="3" fill="#DC2626"/>
+  <text x="266.8" y="186.3" text-anchor="middle" font-size="10.5" font-weight="700" fill="#DC2626">-1.01</text>
+  <text x="266.8" y="424" text-anchor="middle" font-size="9.5" fill="#334155">对齐严尺</text>
+  <text x="266.8" y="437" text-anchor="middle" font-size="9.5" fill="#334155">(WACC 9.5%)</text>
+  <rect x="319.2" y="214.1" width="46" height="29.6" rx="3" fill="#DC2626"/>
+  <text x="342.2" y="208.1" text-anchor="middle" font-size="10.5" font-weight="700" fill="#DC2626">-1.37</text>
+  <text x="342.2" y="424" text-anchor="middle" font-size="9.5" fill="#334155">并购/信用</text>
+  <text x="342.2" y="437" text-anchor="middle" font-size="9.5" fill="#334155">摩擦税0.6%</text>
+  <rect x="394.8" y="243.7" width="46" height="15.1" rx="3" fill="#DC2626"/>
+  <text x="417.8" y="237.7" text-anchor="middle" font-size="10.5" font-weight="700" fill="#DC2626">-0.70</text>
+  <text x="417.8" y="424" text-anchor="middle" font-size="9.5" fill="#334155">少数股权+</text>
+  <text x="417.8" y="437" text-anchor="middle" font-size="9.5" fill="#334155">严格现金桥</text>
+  <rect x="470.2" y="258.8" width="46" height="149.2" rx="4" fill="#0F172A"/>
+  <text x="493.2" y="252.8" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">¥18.89</text>
+  <text x="493.2" y="424" text-anchor="middle" font-size="9.5" fill="#334155">精算基准</text>
+  <text x="493.2" y="437" text-anchor="middle" font-size="9.5" fill="#334155">(9.5%/2.5%)</text>
+  <rect x="570" y="92" width="514" height="392" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="588" y="120" font-size="14.5" font-weight="700" fill="#0F172A">二、四大红队证伪压力测试 vs 现价（¥15.87）</text>
+  <rect x="957.0" y="140" width="11.5" height="300" fill="#DCFCE7" opacity="0.7"/>
+  <text x="962.7" y="455" text-anchor="middle" font-size="9.5" font-weight="700" fill="#059669">安全边际带</text>
+  <line x1="977.7" y1="140" x2="977.7" y2="444" stroke="#DC2626" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <text x="977.7" y="136" text-anchor="middle" font-size="10.5" font-weight="700" fill="#DC2626">现价 ¥15.87</text>
+  <text x="777" y="170" text-anchor="end" font-size="11" font-weight="600" fill="#334155">基准内在价值 (WACC 9.5%)</text>
+  <rect x="785" y="154" width="229.3" height="24" rx="4" fill="#0F172A" opacity="0.9"/>
+  <text x="1020.3" y="170" font-size="11" font-weight="700" fill="#0F172A">¥18.89</text>
+  <text x="777" y="211" text-anchor="end" font-size="11" font-weight="600" fill="#334155">零增长终值测试 (Y10后 g=0%)</text>
+  <rect x="785" y="195" width="206.7" height="24" rx="4" fill="#0D9488" opacity="0.9"/>
+  <text x="997.7" y="211" font-size="11" font-weight="700" fill="#0D9488">¥17.03</text>
+  <text x="777" y="252" text-anchor="end" font-size="11" font-weight="600" fill="#334155">红队4: 央企低效扩张 (CapEx+200bp)</text>
+  <rect x="785" y="236" width="188.2" height="24" rx="4" fill="#2563EB" opacity="0.9"/>
+  <text x="979.2" y="252" font-size="11" font-weight="700" fill="#2563EB">¥15.50</text>
+  <text x="777" y="293" text-anchor="end" font-size="11" font-weight="600" fill="#334155">红队3: 石膏板价格战 (OPM-400bp)</text>
+  <rect x="785" y="277" width="186.0" height="24" rx="4" fill="#2563EB" opacity="0.9"/>
+  <text x="977.0" y="293" font-size="11" font-weight="700" fill="#2563EB">¥15.32</text>
+  <text x="777" y="334" text-anchor="end" font-size="11" font-weight="600" fill="#334155">红队2: 并购毒药 (两翼腰斩+6.1亿坏账)</text>
+  <rect x="785" y="318" width="183.7" height="24" rx="4" fill="#D97706" opacity="0.9"/>
+  <text x="974.7" y="334" font-size="11" font-weight="700" fill="#D97706">¥15.13</text>
+  <text x="777" y="375" text-anchor="end" font-size="11" font-weight="600" fill="#334155">红队1: 地产极端萎缩 (-25%量价-300bp)</text>
+  <rect x="785" y="359" width="167.4" height="24" rx="4" fill="#DC2626" opacity="0.9"/>
+  <text x="958.4" y="375" font-size="11" font-weight="700" fill="#DC2626">¥13.79</text>
+  <text x="777" y="416" text-anchor="end" font-size="11" font-weight="600" fill="#334155">极端联合悲观情景 (WACC 10.5%)</text>
+  <rect x="785" y="400" width="122.1" height="24" rx="4" fill="#991B1B" opacity="0.9"/>
+  <text x="913.1" y="416" font-size="11" font-weight="700" fill="#991B1B">¥10.06</text>
+  <rect x="36" y="496" width="1048" height="32" rx="8" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+  <text x="52" y="516" font-size="12" font-weight="600" fill="#991B1B">逆向思维结论：现价 ¥15.87 已隐含“单项红队风险发生（¥15.1–¥15.5）”；只有“石膏板再跌 25%+价格战+两翼崩溃”的多重共振悲观情景（¥10.06）才会造成深度永久损失。</text>
+</svg>

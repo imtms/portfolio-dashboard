@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 640" width="1240" height="640" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1240" height="640" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1208" height="608" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="50" font-size="19.5" font-weight="700" fill="#0F172A">图 1｜思源电气（002028.SZ）十年显式周期营收、利润率与 FCFF 轨迹</text>
+  <text x="40" y="72" font-size="12" fill="#64748B">与华明装备完全同尺（WACC 9.5% / g=2.5% / RONIC 24%）：研发 100% 费用化，显式嵌入 29E/33E 两轮电网消化年</text>
+  <line x1="40" y1="84" x2="1200" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="40" y="98" width="570" height="492" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="124" font-size="13.8" font-weight="700" fill="#0F172A">左：2027–2036E 显式双低谷营收（¥B）与毛利/OPM 轨迹</text>
+<text x="56" y="142" font-size="11" fill="#64748B">10Y 营收 CAGR +7.61%（¥27.14B→¥56.48B）；29E 欧美扩产释压年 OPM 压至 13.3%</text>
+<line x1="88" y1="487.0" x2="566" y2="487.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="81" y="491.0" font-size="10" fill="#64748B" text-anchor="end">¥0B</text>
+<line x1="88" y1="414.3" x2="566" y2="414.3" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="81" y="418.3" font-size="10" fill="#64748B" text-anchor="end">¥15B</text>
+<line x1="88" y1="341.6" x2="566" y2="341.6" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="81" y="345.6" font-size="10" fill="#64748B" text-anchor="end">¥30B</text>
+<line x1="88" y1="268.9" x2="566" y2="268.9" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="81" y="272.9" font-size="10" fill="#64748B" text-anchor="end">¥45B</text>
+<line x1="88" y1="196.2" x2="566" y2="196.2" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="81" y="200.2" font-size="10" fill="#64748B" text-anchor="end">¥60B</text>
+<text x="572" y="491.0" font-size="10" fill="#0F766E">10%</text>
+<text x="572" y="428.0" font-size="10" fill="#0F766E">15%</text>
+<text x="572" y="365.0" font-size="10" fill="#0F766E">20%</text>
+<text x="572" y="302.0" font-size="10" fill="#0F766E">25%</text>
+<text x="572" y="239.0" font-size="10" fill="#0F766E">30%</text>
+<text x="572" y="176.0" font-size="10" fill="#0F766E">35%</text>
+<rect x="96.9" y="391.0" width="30" height="96.0" fill="#1D4ED8" opacity="0.78"/>
+<rect x="96.9" y="366.8" width="30" height="24.2" fill="#0F766E" opacity="0.82"/>
+<rect x="96.9" y="330.7" width="30" height="36.1" fill="#94A3B8" opacity="0.85"/>
+<text x="111.9" y="325.7" font-size="9.2" font-weight="700" fill="#0F172A" text-anchor="middle">32.2</text>
+<text x="111.9" y="503" font-size="10" fill="#334155" text-anchor="middle">27E</text>
+<rect x="144.7" y="376.2" width="30" height="110.8" fill="#1D4ED8" opacity="0.78"/>
+<rect x="144.7" y="349.4" width="30" height="26.8" fill="#0F766E" opacity="0.82"/>
+<rect x="144.7" y="307.4" width="30" height="42.0" fill="#94A3B8" opacity="0.85"/>
+<text x="159.7" y="503" font-size="10" fill="#334155" text-anchor="middle">28E</text>
+<rect x="185.5" y="172" width="44.0" height="315" fill="#FEE2E2" opacity="0.55"/>
+<text x="207.5" y="185" font-size="8.8" font-weight="700" fill="#B91C1C" text-anchor="middle">29E周期谷</text>
+<rect x="192.5" y="381.4" width="30" height="105.6" fill="#1D4ED8" opacity="0.78"/>
+<rect x="192.5" y="355.2" width="30" height="26.3" fill="#0F766E" opacity="0.82"/>
+<rect x="192.5" y="313.5" width="30" height="41.7" fill="#94A3B8" opacity="0.85"/>
+<text x="207.5" y="308.5" font-size="9.2" font-weight="700" fill="#0F172A" text-anchor="middle">35.8</text>
+<text x="207.5" y="503" font-size="10" fill="#334155" text-anchor="middle">29E</text>
+<rect x="240.3" y="369.5" width="30" height="117.5" fill="#1D4ED8" opacity="0.78"/>
+<rect x="240.3" y="340.7" width="30" height="28.8" fill="#0F766E" opacity="0.82"/>
+<rect x="240.3" y="294.3" width="30" height="46.4" fill="#94A3B8" opacity="0.85"/>
+<text x="255.3" y="503" font-size="10" fill="#334155" text-anchor="middle">30E</text>
+<rect x="288.1" y="358.3" width="30" height="128.7" fill="#1D4ED8" opacity="0.78"/>
+<rect x="288.1" y="327.1" width="30" height="31.2" fill="#0F766E" opacity="0.82"/>
+<rect x="288.1" y="276.4" width="30" height="50.6" fill="#94A3B8" opacity="0.85"/>
+<text x="303.1" y="503" font-size="10" fill="#334155" text-anchor="middle">31E</text>
+<rect x="335.9" y="348.2" width="30" height="138.8" fill="#1D4ED8" opacity="0.78"/>
+<rect x="335.9" y="314.7" width="30" height="33.6" fill="#0F766E" opacity="0.82"/>
+<rect x="335.9" y="260.2" width="30" height="54.5" fill="#94A3B8" opacity="0.85"/>
+<text x="350.9" y="255.2" font-size="9.2" font-weight="700" fill="#0F172A" text-anchor="middle">46.8</text>
+<text x="350.9" y="503" font-size="10" fill="#334155" text-anchor="middle">32E</text>
+<rect x="376.7" y="172" width="44.0" height="315" fill="#FEE2E2" opacity="0.55"/>
+<text x="398.7" y="185" font-size="8.8" font-weight="700" fill="#B91C1C" text-anchor="middle">33E换挡</text>
+<rect x="383.7" y="349.2" width="30" height="137.8" fill="#1D4ED8" opacity="0.78"/>
+<rect x="383.7" y="315.3" width="30" height="33.9" fill="#0F766E" opacity="0.82"/>
+<rect x="383.7" y="259.6" width="30" height="55.7" fill="#94A3B8" opacity="0.85"/>
+<text x="398.7" y="503" font-size="10" fill="#334155" text-anchor="middle">33E</text>
+<rect x="431.5" y="338.8" width="30" height="148.2" fill="#1D4ED8" opacity="0.78"/>
+<rect x="431.5" y="302.6" width="30" height="36.3" fill="#0F766E" opacity="0.82"/>
+<rect x="431.5" y="243.0" width="30" height="59.6" fill="#94A3B8" opacity="0.85"/>
+<text x="446.5" y="503" font-size="10" fill="#334155" text-anchor="middle">34E</text>
+<rect x="479.3" y="329.2" width="30" height="157.8" fill="#1D4ED8" opacity="0.78"/>
+<rect x="479.3" y="290.8" width="30" height="38.4" fill="#0F766E" opacity="0.82"/>
+<rect x="479.3" y="227.5" width="30" height="63.3" fill="#94A3B8" opacity="0.85"/>
+<text x="494.3" y="503" font-size="10" fill="#334155" text-anchor="middle">35E</text>
+<rect x="527.1" y="320.5" width="30" height="166.5" fill="#1D4ED8" opacity="0.78"/>
+<rect x="527.1" y="280.0" width="30" height="40.6" fill="#0F766E" opacity="0.82"/>
+<rect x="527.1" y="213.3" width="30" height="66.7" fill="#94A3B8" opacity="0.85"/>
+<text x="542.1" y="208.3" font-size="9.2" font-weight="700" fill="#0F172A" text-anchor="middle">56.5</text>
+<text x="542.1" y="503" font-size="10" fill="#334155" text-anchor="middle">36E</text>
+<polyline points="111.9,231.8 159.7,235.5 207.5,258.3 255.3,246.6 303.1,248.0 350.9,249.0 398.7,259.5 446.5,253.4 494.3,253.6 542.1,254.3" fill="none" stroke="#B45309" stroke-width="2.3"/>
+<polyline points="111.9,405.7 159.7,408.1 207.5,446.0 255.3,421.7 303.1,421.9 350.9,422.9 398.7,440.9 446.5,428.5 494.3,428.7 542.1,429.4" fill="none" stroke="#B91C1C" stroke-width="2.3"/>
+<circle cx="111.9" cy="231.8" r="3.0" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<text x="111.9" y="223.8" font-size="9.2" font-weight="700" fill="#B45309" text-anchor="middle">30.3%</text>
+<circle cx="159.7" cy="235.5" r="3.0" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="207.5" cy="258.3" r="3.0" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="255.3" cy="246.6" r="3.0" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="303.1" cy="248.0" r="3.0" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="350.9" cy="249.0" r="3.0" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="398.7" cy="259.5" r="3.0" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="446.5" cy="253.4" r="3.0" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="494.3" cy="253.6" r="3.0" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="542.1" cy="254.3" r="3.0" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<text x="542.1" y="246.3" font-size="9.2" font-weight="700" fill="#B45309" text-anchor="middle">28.5%</text>
+<circle cx="111.9" cy="405.7" r="3.0" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2"/>
+<text x="111.9" y="397.7" font-size="9.2" font-weight="700" fill="#B91C1C" text-anchor="middle">16.5%</text>
+<circle cx="159.7" cy="408.1" r="3.0" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2"/>
+<circle cx="207.5" cy="446.0" r="3.0" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2"/>
+<text x="207.5" y="461.0" font-size="9.2" font-weight="700" fill="#B91C1C" text-anchor="middle">13.3%</text>
+<circle cx="255.3" cy="421.7" r="3.0" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2"/>
+<circle cx="303.1" cy="421.9" r="3.0" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2"/>
+<circle cx="350.9" cy="422.9" r="3.0" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2"/>
+<circle cx="398.7" cy="440.9" r="3.0" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2"/>
+<circle cx="446.5" cy="428.5" r="3.0" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2"/>
+<circle cx="494.3" cy="428.7" r="3.0" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2"/>
+<circle cx="542.1" cy="429.4" r="3.0" fill="#FFFFFF" stroke="#B91C1C" stroke-width="2"/>
+<text x="542.1" y="421.4" font-size="9.2" font-weight="700" fill="#B91C1C" text-anchor="middle">14.6%</text>
+<rect x="56" y="522" width="11" height="11" rx="2" fill="#1D4ED8" opacity="0.82"/>
+<text x="71" y="532" font-size="9.8" fill="#334155">开关+变压器 (主力)</text>
+<rect x="182" y="522" width="11" height="11" rx="2" fill="#0F766E"/>
+<text x="197" y="532" font-size="9.8" fill="#0F766E">保护+电电</text>
+<rect x="262" y="522" width="11" height="11" rx="2" fill="#94A3B8"/>
+<text x="277" y="532" font-size="9.8" fill="#334155">储能+EPC</text>
+<line x1="348" y1="527" x2="366" y2="527" stroke="#B45309" stroke-width="2.3"/>
+<text x="371" y="532" font-size="9.8" fill="#B45309">毛利率</text>
+<line x1="420" y1="527" x2="438" y2="527" stroke="#B91C1C" stroke-width="2.3"/>
+<text x="443" y="532" font-size="9.8" fill="#B91C1C">核心 OPM(全扣SBC)</text>
+<rect x="56" y="550" width="538" height="28" rx="5" fill="#DBEAFE"/>
+<text x="66" y="568" font-size="10.2" font-weight="600" fill="#1D4ED8">法证还原：9M26 核心经营利润 +28.1%（OPM 稳于 17.6%），表观净利放缓源于汇兑 -¥0.179B 与东芝 NCI 翻倍</text>
+<rect x="630" y="98" width="570" height="492" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="646" y="124" font-size="13.8" font-weight="700" fill="#0F172A">右：合并 NOPAT、严苛 FCFF、CapEx 与 ΔNWC（¥B）</text>
+<text x="646" y="142" font-size="11" fill="#64748B">27–36E FCFF CAGR +8.64%（¥2.78B→¥5.86B）；税率由 14.2% 渐升至 16.5%</text>
+<line x1="680" y1="467.3" x2="1178" y2="467.3" stroke="#334155" stroke-width="1.2"/>
+<text x="673" y="471.3" font-size="10" fill="#64748B" text-anchor="end">¥0.0B</text>
+<line x1="680" y1="408.2" x2="1178" y2="408.2" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="673" y="412.2" font-size="10" fill="#64748B" text-anchor="end">¥1.5B</text>
+<line x1="680" y1="349.2" x2="1178" y2="349.2" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="673" y="353.2" font-size="10" fill="#64748B" text-anchor="end">¥3.0B</text>
+<line x1="680" y1="290.1" x2="1178" y2="290.1" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="673" y="294.1" font-size="10" fill="#64748B" text-anchor="end">¥4.5B</text>
+<line x1="680" y1="231.1" x2="1178" y2="231.1" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="673" y="235.1" font-size="10" fill="#64748B" text-anchor="end">¥6.0B</text>
+<line x1="680" y1="172.0" x2="1178" y2="172.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="673" y="176.0" font-size="10" fill="#64748B" text-anchor="end">¥7.5B</text>
+<rect x="689.9" y="288.0" width="14" height="179.3" rx="2" fill="#6366F1" opacity="0.72"/>
+<rect x="705.9" y="357.8" width="14" height="109.5" rx="2" fill="#0F766E" opacity="0.90"/>
+<text x="712.9" y="352.8" font-size="9.2" font-weight="700" fill="#0F766E" text-anchor="middle">2.78</text>
+<text x="704.9" y="503" font-size="10" fill="#334155" text-anchor="middle">27E</text>
+<rect x="739.7" y="264.7" width="14" height="202.7" rx="2" fill="#6366F1" opacity="0.72"/>
+<rect x="755.7" y="331.9" width="14" height="135.4" rx="2" fill="#0F766E" opacity="0.90"/>
+<text x="754.7" y="503" font-size="10" fill="#334155" text-anchor="middle">28E</text>
+<rect x="789.5" y="308.5" width="14" height="158.8" rx="2" fill="#6366F1" opacity="0.72"/>
+<rect x="805.5" y="325.7" width="14" height="141.6" rx="2" fill="#0F766E" opacity="0.90"/>
+<text x="812.5" y="320.7" font-size="9.2" font-weight="700" fill="#0F766E" text-anchor="middle">3.60</text>
+<text x="804.5" y="503" font-size="10" fill="#334155" text-anchor="middle">29E</text>
+<rect x="839.3" y="266.0" width="14" height="201.3" rx="2" fill="#6366F1" opacity="0.72"/>
+<rect x="855.3" y="314.4" width="14" height="152.9" rx="2" fill="#0F766E" opacity="0.90"/>
+<text x="854.3" y="503" font-size="10" fill="#334155" text-anchor="middle">30E</text>
+<rect x="889.1" y="248.3" width="14" height="219.0" rx="2" fill="#6366F1" opacity="0.72"/>
+<rect x="905.1" y="293.5" width="14" height="173.8" rx="2" fill="#0F766E" opacity="0.90"/>
+<text x="904.1" y="503" font-size="10" fill="#334155" text-anchor="middle">31E</text>
+<rect x="938.9" y="233.5" width="14" height="233.9" rx="2" fill="#6366F1" opacity="0.72"/>
+<rect x="954.9" y="276.2" width="14" height="191.1" rx="2" fill="#0F766E" opacity="0.90"/>
+<text x="953.9" y="503" font-size="10" fill="#334155" text-anchor="middle">32E</text>
+<rect x="988.7" y="255.8" width="14" height="211.5" rx="2" fill="#6366F1" opacity="0.72"/>
+<rect x="1004.7" y="271.5" width="14" height="195.9" rx="2" fill="#0F766E" opacity="0.90"/>
+<text x="1011.7" y="266.5" font-size="9.2" font-weight="700" fill="#0F766E" text-anchor="middle">4.97</text>
+<text x="1003.7" y="503" font-size="10" fill="#334155" text-anchor="middle">33E</text>
+<rect x="1038.5" y="224.6" width="14" height="242.7" rx="2" fill="#6366F1" opacity="0.72"/>
+<rect x="1054.5" y="265.4" width="14" height="201.9" rx="2" fill="#0F766E" opacity="0.90"/>
+<text x="1053.5" y="503" font-size="10" fill="#334155" text-anchor="middle">34E</text>
+<rect x="1088.3" y="209.8" width="14" height="257.5" rx="2" fill="#6366F1" opacity="0.72"/>
+<rect x="1104.3" y="250.2" width="14" height="217.1" rx="2" fill="#0F766E" opacity="0.90"/>
+<text x="1103.3" y="503" font-size="10" fill="#334155" text-anchor="middle">35E</text>
+<rect x="1138.1" y="196.8" width="14" height="270.5" rx="2" fill="#6366F1" opacity="0.72"/>
+<rect x="1154.1" y="236.4" width="14" height="230.9" rx="2" fill="#0F766E" opacity="0.90"/>
+<text x="1161.1" y="231.4" font-size="9.2" font-weight="700" fill="#0F766E" text-anchor="middle">5.86</text>
+<text x="1153.1" y="503" font-size="10" fill="#334155" text-anchor="middle">36E</text>
+<polyline points="704.9,408.9 754.7,403.1 804.5,413.7 854.3,407.8 904.1,404.0 953.9,399.1 1003.7,402.6 1053.5,395.9 1103.3,391.4 1153.1,387.3" fill="none" stroke="#B45309" stroke-width="2.2"/>
+<polyline points="704.9,433.1 754.7,435.1 804.5,471.3 854.3,440.8 904.1,442.6 953.9,444.9 1003.7,466.5 1053.5,444.4 1103.3,445.9 1153.1,447.7" fill="none" stroke="#B91C1C" stroke-width="2.0" stroke-dasharray="4,2"/>
+<circle cx="704.9" cy="408.9" r="2.8" fill="#FFFFFF" stroke="#B45309" stroke-width="1.8"/>
+<text x="704.9" y="401.9" font-size="9.0" font-weight="700" fill="#B45309" text-anchor="middle">CapEx 1.48</text>
+<circle cx="754.7" cy="403.1" r="2.8" fill="#FFFFFF" stroke="#B45309" stroke-width="1.8"/>
+<circle cx="804.5" cy="413.7" r="2.8" fill="#FFFFFF" stroke="#B45309" stroke-width="1.8"/>
+<circle cx="854.3" cy="407.8" r="2.8" fill="#FFFFFF" stroke="#B45309" stroke-width="1.8"/>
+<circle cx="904.1" cy="404.0" r="2.8" fill="#FFFFFF" stroke="#B45309" stroke-width="1.8"/>
+<circle cx="953.9" cy="399.1" r="2.8" fill="#FFFFFF" stroke="#B45309" stroke-width="1.8"/>
+<circle cx="1003.7" cy="402.6" r="2.8" fill="#FFFFFF" stroke="#B45309" stroke-width="1.8"/>
+<circle cx="1053.5" cy="395.9" r="2.8" fill="#FFFFFF" stroke="#B45309" stroke-width="1.8"/>
+<circle cx="1103.3" cy="391.4" r="2.8" fill="#FFFFFF" stroke="#B45309" stroke-width="1.8"/>
+<circle cx="1153.1" cy="387.3" r="2.8" fill="#FFFFFF" stroke="#B45309" stroke-width="1.8"/>
+<text x="1153.1" y="380.3" font-size="9.0" font-weight="700" fill="#B45309" text-anchor="middle">CapEx 2.03</text>
+<circle cx="704.9" cy="433.1" r="2.6" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.8"/>
+<circle cx="754.7" cy="435.1" r="2.6" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.8"/>
+<circle cx="804.5" cy="471.3" r="2.6" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.8"/>
+<text x="804.5" y="484.3" font-size="9.0" font-weight="700" fill="#B91C1C" text-anchor="middle">ΔNWC -0.10</text>
+<circle cx="854.3" cy="440.8" r="2.6" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.8"/>
+<circle cx="904.1" cy="442.6" r="2.6" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.8"/>
+<circle cx="953.9" cy="444.9" r="2.6" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.8"/>
+<circle cx="1003.7" cy="466.5" r="2.6" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.8"/>
+<circle cx="1053.5" cy="444.4" r="2.6" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.8"/>
+<circle cx="1103.3" cy="445.9" r="2.6" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.8"/>
+<circle cx="1153.1" cy="447.7" r="2.6" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.8"/>
+<rect x="650" y="522" width="11" height="11" rx="2" fill="#6366F1" opacity="0.75"/>
+<text x="665" y="532" font-size="10.2" fill="#334155">合并 NOPAT</text>
+<rect x="755" y="522" width="11" height="11" rx="2" fill="#0F766E"/>
+<text x="770" y="532" font-size="10.2" fill="#0F766E">自由现金流 FCFF</text>
+<line x1="882" y1="527" x2="902" y2="527" stroke="#B45309" stroke-width="2.2"/>
+<text x="908" y="532" font-size="10.2" fill="#B45309">CapEx (4.6%→3.6%)</text>
+<line x1="1035" y1="527" x2="1055" y2="527" stroke="#B91C1C" stroke-width="2.0" stroke-dasharray="4,2"/>
+<text x="1061" y="532" font-size="10.2" fill="#B91C1C">ΔNWC (17%/8%)</text>
+<rect x="646" y="550" width="538" height="28" rx="5" fill="#CCFBF1"/>
+<text x="656" y="568" font-size="10.2" font-weight="600" fill="#0F766E">运营质量：7.1× 固定资产周转 + 应付/预收对冲七成应收存货，真实经营 ROIC 达 44.4%（非重资产制造厂）</text>
+  <text x="40" y="614" font-size="10.2" fill="#64748B">来源：思源电气 2025 年报、2026 半年报/三季报原件与全周期 DCF 估值模型测算 | 报告锚定日 2026-12-25（现价 ¥103.10，统一稀释股本 7.9174 亿，B = 十亿）</text>
+</svg>

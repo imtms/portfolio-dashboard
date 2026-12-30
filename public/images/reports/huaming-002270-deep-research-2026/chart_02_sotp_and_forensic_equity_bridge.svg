@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 640" width="1240" height="640" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1240" height="640" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1208" height="608" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="50" font-size="19.5" font-weight="700" fill="#0F172A">图 2｜华明装备五引擎 SOTP 拆解、法证股权桥与 ESOP / 少数股东边界</text>
+  <text x="40" y="72" font-size="12" fill="#64748B">剔除受限资金与 26H1 应付股利后真实净现金为 -¥0.071B（微幅净负债），严守不注销回购分母纪律与 98.8% 归母边界</text>
+  <line x1="40" y1="84" x2="1200" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="40" y="98" width="575" height="492" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="124" font-size="13.8" font-weight="700" fill="#0F172A">左：五引擎经济毛利现值 SOTP 拆解（经营 EV ¥14.25B）</text>
+<text x="56" y="142" font-size="11" fill="#64748B">海外电力设备占 48.9% 扛起半壁江山，国内常规占 32.5%；数控机床独立剥离真实增量仅 ¥0.26/股</text>
+<text x="228" y="185" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">海外电力设备（直出+间出）</text>
+<text x="228" y="200" font-size="9.4" fill="#64748B" text-anchor="end">毛利现值占比 48.9%</text>
+<rect x="238" y="174" width="229.3" height="22" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="475.3" y="189" font-size="10.6" font-weight="700" fill="#0F766E">¥6.97B (¥7.78/股)</text>
+<text x="228" y="239" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">国内常规与网外电力设备</text>
+<text x="228" y="254" font-size="9.4" fill="#64748B" text-anchor="end">毛利现值占比 32.5%</text>
+<rect x="238" y="228" width="152.3" height="22" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="398.3" y="243" font-size="10.6" font-weight="700" fill="#1D4ED8">¥4.63B (¥5.17/股)</text>
+<text x="228" y="293" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">检修服务（全生命周期）</text>
+<text x="228" y="308" font-size="9.4" fill="#64748B" text-anchor="end">毛利现值占比 7.8%</text>
+<rect x="238" y="282" width="36.6" height="22" rx="3" fill="#6D28D9" opacity="0.88"/>
+<text x="282.6" y="297" font-size="10.6" font-weight="700" fill="#6D28D9">¥1.11B (¥1.24/股)</text>
+<text x="228" y="347" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">国内特高压（换流变等）</text>
+<text x="228" y="362" font-size="9.4" fill="#64748B" text-anchor="end">毛利现值占比 6.1%</text>
+<rect x="238" y="336" width="28.6" height="22" rx="3" fill="#2563EB" opacity="0.88"/>
+<text x="274.6" y="351" font-size="10.6" font-weight="700" fill="#2563EB">¥0.87B (¥0.97/股)</text>
+<text x="228" y="401" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">数控机床（山东法因）</text>
+<text x="228" y="416" font-size="9.4" fill="#64748B" text-anchor="end">毛利现值占比 3.7%</text>
+<rect x="238" y="390" width="17.5" height="22" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="263.5" y="405" font-size="10.6" font-weight="700" fill="#B45309">¥0.53B (¥0.59/股)</text>
+<text x="228" y="455" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">自持光伏电站及其他</text>
+<text x="228" y="470" font-size="9.4" fill="#64748B" text-anchor="end">毛利现值占比 0.9%</text>
+<rect x="238" y="444" width="5.0" height="22" rx="3" fill="#94A3B8" opacity="0.88"/>
+<text x="251.0" y="459" font-size="10.6" font-weight="700" fill="#94A3B8">¥0.13B (¥0.15/股)</text>
+<rect x="56" y="504" width="543" height="72" rx="6" fill="#DBEAFE"/>
+<text x="66" y="524" font-size="11" font-weight="700" fill="#1D4ED8">法因数控独立剥离核验（cnc_excluded=True）：</text>
+<text x="66" y="544" font-size="10.3" fill="#0F172A">• 剔除数控机床后每股价值 <tspan font-weight="700">¥15.68</tspan>（仅少 ¥0.26/股），真实增量 EV 仅 ¥0.231B</text>
+<text x="66" y="564" font-size="10.3" fill="#334155">• 核心利润全由上海华明制造驱动（2025 贡献全公司 97.4% 归母净利、ROE 42.5%）</text>
+<rect x="635" y="98" width="565" height="492" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="651" y="124" font-size="13.8" font-weight="700" fill="#0F172A">右：法证股权桥、不注销 ESOP 分母纪律与 owner=98.8% 边界</text>
+<text x="651" y="142" font-size="11" fill="#64748B">三年分干 94.7% 利润（¥1.768B）后，剔除受限资金与应付股利已呈微幅净负债（-¥0.071B）</text>
+<rect x="649" y="160" width="537" height="23" rx="4" fill="#E2E8F0"/>
+<text x="657" y="175" font-size="10.2" font-weight="700" fill="#0F172A">法证桥接分项</text>
+<text x="963" y="175" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="end">金额 (¥B)</text>
+<text x="1027" y="175" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="end">每股 (¥)</text>
+<text x="1039" y="175" font-size="10.2" font-weight="700" fill="#0F172A">审计边界</text>
+<rect x="649" y="175" width="537" height="27" rx="4" fill="#DBEAFE"/>
+<text x="655" y="193" font-size="10.0" font-weight="700" fill="#0F172A">合并经营 EV（显式 46.9% + 终值 53.1%）</text>
+<text x="963" y="193" font-size="10.1" font-weight="700" fill="#1D4ED8" text-anchor="end">¥14.248</text>
+<text x="1027" y="193" font-size="10.1" font-weight="700" fill="#1D4ED8" text-anchor="end">¥15.90</text>
+<text x="1039" y="193" font-size="9.1" fill="#334155">WACC 9.5% / g=2.5%</text>
+<rect x="649" y="208" width="537" height="27" fill="#F1F5F9"/>
+<text x="655" y="226" font-size="10.0" font-weight="600" fill="#0F172A">− 少数股东权益（owner = 98.8%）</text>
+<text x="963" y="226" font-size="10.1" font-weight="700" fill="#B91C1C" text-anchor="end">-0.171</text>
+<text x="1027" y="226" font-size="10.1" font-weight="700" fill="#B91C1C" text-anchor="end">-0.19</text>
+<text x="1039" y="226" font-size="9.1" fill="#334155">对齐 9M26 少数损益 1.17%</text>
+<text x="655" y="259" font-size="10.0" font-weight="600" fill="#0F172A">+ 非受限现金 − 3%周转 − 26H1应付股利</text>
+<text x="963" y="259" font-size="10.1" font-weight="700" fill="#0F766E" text-anchor="end">+0.677</text>
+<text x="1027" y="259" font-size="10.1" font-weight="700" fill="#0F766E" text-anchor="end">+0.76</text>
+<text x="1039" y="259" font-size="9.1" fill="#334155">扣受限 1.12亿 &amp; 股利 2.42亿</text>
+<rect x="649" y="274" width="537" height="27" fill="#F1F5F9"/>
+<text x="655" y="292" font-size="10.0" font-weight="600" fill="#0F172A">− 全部有息借款与租赁 + 非经营投资五折</text>
+<text x="963" y="292" font-size="10.1" font-weight="700" fill="#B91C1C" text-anchor="end">-0.748</text>
+<text x="1027" y="292" font-size="10.1" font-weight="700" fill="#B91C1C" text-anchor="end">-0.83</text>
+<text x="1039" y="292" font-size="9.1" fill="#334155">债务 -7.89亿 + 投资 +0.41亿</text>
+<text x="655" y="325" font-size="10.0" font-weight="600" fill="#0F172A">+ 86 天滚存 (9/30→12/25)</text>
+<text x="963" y="325" font-size="10.1" font-weight="700" fill="#2563EB" text-anchor="end">+0.303</text>
+<text x="1027" y="325" font-size="10.1" font-weight="700" fill="#2563EB" text-anchor="end">+0.34</text>
+<text x="1039" y="325" font-size="9.1" fill="#334155">× 1.095^(86/365)</text>
+<rect x="649" y="340" width="537" height="27" fill="#F1F5F9"/>
+<text x="655" y="358" font-size="10.0" font-weight="600" fill="#0F172A">− 10/16 不注销 ESOP 回购现金 (-0.250亿)</text>
+<text x="963" y="358" font-size="10.1" font-weight="700" fill="#B45309" text-anchor="end">-0.025</text>
+<text x="1027" y="358" font-size="10.1" font-weight="700" fill="#B45309" text-anchor="end">-0.03</text>
+<text x="1039" y="358" font-size="9.1" fill="#334155">不减法定分母 0.8962B 股</text>
+<rect x="649" y="373" width="537" height="27" rx="4" fill="#CCFBF1"/>
+<text x="655" y="391" font-size="10.0" font-weight="700" fill="#0F172A">= 归母普通股内在价值（法定 8.9623亿股）</text>
+<text x="963" y="391" font-size="10.1" font-weight="700" fill="#0F172A" text-anchor="end">¥14.283</text>
+<text x="1027" y="391" font-size="10.1" font-weight="700" fill="#0F172A" text-anchor="end">¥15.94</text>
+<text x="1039" y="391" font-size="9.1" fill="#334155">精确值 ¥15.94/股</text>
+<rect x="649" y="422" width="537" height="154" rx="7" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="661" y="444" font-size="11.8" font-weight="700" fill="#0F172A">三大法证纪律边界（防分母错误与重复/遗漏扣减）</text>
+<text x="661" y="468" font-size="10.3" fill="#334155">① <tspan font-weight="700" fill="#0F172A">不注销 ESOP 分母纪律</tspan>：坚持法定总股本 896,225,431 股（非反向购买账面 2.27亿），</text>
+<text x="661" y="488" font-size="10.3" fill="#334155">   对 10/16 回购 132.83 万股（用于员工持股计划）<tspan font-weight="700" fill="#B91C1C">严禁缩减分母</tspan>。</text>
+<text x="661" y="512" font-size="10.3" fill="#334155">② <tspan font-weight="700" fill="#B45309">-0.250 亿回购 vs 常态 SBC 边界</tspan>：期后已付 -¥0.025B 与未来 1.6% 常态 SBC 并列扣减，</text>
+<text x="661" y="532" font-size="10.3" fill="#334155">   若剔除 -0.250 亿防首期微幅重叠，估值仅上移 +¥0.028 至 <tspan font-weight="700" fill="#1D4ED8">¥15.96</tspan>（边界极干净）。</text>
+<text x="661" y="558" font-size="10.3" font-weight="700" fill="#0F766E">③ owner=98.8% 敏感性：100%→¥16.13 (+0.19) ｜ 98.8%→¥15.94 ｜ 97.5%→¥15.73 (-0.21)</text>
+  <text x="40" y="614" font-size="10.2" fill="#64748B">来源：华明装备 2025 年报、2026 半年报/三季报原件与全周期 DCF 估值模型测算 | 报告锚定日 2026-12-25（现价 ¥20.17，法定总股本 0.8962B，B = 十亿）</text>
+</svg>

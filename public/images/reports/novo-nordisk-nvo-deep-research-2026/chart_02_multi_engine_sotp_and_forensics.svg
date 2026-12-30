@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 560" width="1180" height="560" font-family="'PingFang SC', 'Helvetica Neue', 'Arial', sans-serif">
+  <rect width="1180" height="560" fill="#FAFBFD"/>
+  <rect x="0" y="0" width="1180" height="64" fill="#0F2942"/>
+  <text x="26" y="29" fill="#FFFFFF" font-size="18" font-weight="700">诺和诺德 (NOVO_B / NVO)：六引擎 SOTP 估值拆解与 SEC 原件四大法证盲区穿透</text>
+  <text x="26" y="50" fill="#B8CCE0" font-size="11.5">左侧：按盈利权重分摊的六大核心引擎 EV 与零重复经济净桥 | 右侧：340B 冲回、Q4 税负陷阱、管线减值/获批与返利浮存金透视</text>
+  <text x="1156" y="29" fill="#93C5FD" font-size="11" text-anchor="end" font-weight="600">NOVO_B: DKK 281.40 | NVO: $40.55</text>
+  <text x="1156" y="48" fill="#B8CCE0" font-size="10" text-anchor="end">基准日 2026-12-29 · 长期价值一手原件法证模型</text>
+  <rect x="20" y="80" width="560" height="456" rx="8" fill="#FFFFFF" stroke="#DCE4EE"/>
+<text x="36" y="106" fill="#0F2942" font-size="14" font-weight="700">一、六引擎经营 EV 分部估值 (SOTP) 与零重复净桥 (DKK 9.0%)</text>
+<text x="36" y="124" fill="#6E7F91" font-size="10.5">经营 EV = DKK 1168.2B (显性期 49.0% / 终值 51.0%) − 真实经济净桥 118.4B = 股权价值 1,049.9B</text>
+<text x="258" y="166" fill="#0F2942" font-size="10.5" font-weight="700" text-anchor="end">③ 新一代肥胖/代谢 (Glemway 2037+Amycretin)</text>
+<rect x="268" y="152" width="214.0" height="22" rx="3" fill="#138A72" opacity="0.9"/>
+<text x="490.0" y="167" fill="#138A72" font-size="10.5" font-weight="700">+446.7B · DKK +101.2/股 (38.2%)</text>
+<text x="258" y="210" fill="#0F2942" font-size="10.5" font-weight="700" text-anchor="end">① 注射司美格鲁肽 (含 2027 IRA &amp; 2032 悬崖)</text>
+<rect x="268" y="196" width="139.3" height="22" rx="3" fill="#1E6BB8" opacity="0.9"/>
+<text x="415.3" y="211" fill="#1E6BB8" font-size="10.5" font-weight="700">+290.6B · DKK +65.8/股 (24.9%)</text>
+<text x="258" y="254" fill="#0F2942" font-size="10.5" font-weight="500" text-anchor="end">② 口服司美格鲁肽 (Wegovy片 + Ozempic片)</text>
+<rect x="268" y="240" width="89.0" height="22" rx="3" fill="#0284C7" opacity="0.9"/>
+<text x="365.0" y="255" fill="#0284C7" font-size="10.5" font-weight="700">+185.7B · DKK +42.1/股 (15.9%)</text>
+<text x="258" y="298" fill="#0F2942" font-size="10.5" font-weight="500" text-anchor="end">⑤ 罕见血液与内分泌 (Frehemgo/Mim8+Alhemo)</text>
+<rect x="268" y="284" width="55.4" height="22" rx="3" fill="#6D28D9" opacity="0.9"/>
+<text x="331.4" y="299" fill="#6D28D9" font-size="10.5" font-weight="700">+115.5B · DKK +26.2/股 (9.9%)</text>
+<text x="258" y="342" fill="#0F2942" font-size="10.5" font-weight="500" text-anchor="end">④ 胰岛素百年底座 (含 Awiqli 周制剂 2037)</text>
+<rect x="268" y="328" width="38.1" height="22" rx="3" fill="#64748B" opacity="0.9"/>
+<text x="314.1" y="343" fill="#64748B" font-size="10.5" font-weight="700">+79.5B · DKK +18.0/股 (6.8%)</text>
+<text x="258" y="386" fill="#0F2942" font-size="10.5" font-weight="500" text-anchor="end">⑥ 其他及 2030+ 红皇后外部 BD 补链产出</text>
+<rect x="268" y="372" width="24.0" height="22" rx="3" fill="#D97706" opacity="0.9"/>
+<text x="300.0" y="387" fill="#D97706" font-size="10.5" font-weight="700">+50.1B · DKK +11.4/股 (4.3%)</text>
+<text x="258" y="430" fill="#C83737" font-size="10.5" font-weight="700" text-anchor="end">减：零重复计算 EV→Equity 真实经济净桥</text>
+<rect x="268" y="416" width="56.7" height="22" rx="3" fill="#C83737" opacity="0.9"/>
+<text x="332.7" y="431" fill="#C83737" font-size="10.5" font-weight="700">-118.4B · DKK -26.8/股 (净债+税+桥)</text>
+<rect x="36" y="464" width="528" height="56" rx="6" fill="#F1F5F9" stroke="#DCE4EE"/>
+<text x="50" y="486" fill="#0F2942" font-size="12" font-weight="700">审慎基准股权价值 = DKK 1049.8B → DKK 237.77/股 ($ 34.26 / €31.87)</text>
+<text x="50" y="506" fill="#4A5A6A" font-size="10.5">同源 10Y 杠杆 OE 验算 (Ke=9.30%) = DKK 232.08/股 (偏差 -2.40% &lt; 3%，完全勾稽)</text>
+<rect x="598" y="80" width="562" height="456" rx="8" fill="#FFFFFF" stroke="#DCE4EE"/>
+<text x="614" y="106" fill="#0F2942" font-size="14" font-weight="700">二、一手 SEC 原件法证审计揪出的四大财报盲区</text>
+<text x="614" y="124" fill="#6E7F91" font-size="10.5">全部核验自 FY25 Form 20-F/AR (10.6MB) + 2026 Q3 6-K + 12月全部11份 6-K 公告</text>
+<rect x="614" y="140" width="530" height="86" rx="6" fill="#FEF2F2" stroke="#C83737" stroke-width="1"/>
+<rect x="614" y="140" width="5" height="86" rx="2" fill="#C83737"/>
+<text x="628" y="160" fill="#0F2942" font-size="11.5" font-weight="700">① 9M26 营收暴增幻觉：DKK 26.76B ($4.2B) 340B 拨备一次性冲回</text>
+<text x="628" y="179" fill="#4A5A6A" font-size="10">• 报表 9M26 净销售 254.5B (+11% DKK/+13% CER)，剔除 Q1 340B 返利冲回后</text>
+<text x="628" y="196" fill="#4A5A6A" font-size="10">  真实调整营收 227.75B (0% DKK / +2% CER)，调整 EPS 18.60 (-3% YoY)。</text>
+<text x="628" y="213" fill="#4A5A6A" font-size="10">• 杜绝双重扣减：Adjusted EBIT 仍扣 2.1% 无形摊销 (6.5B)，D&amp;A 须全额加回。</text>
+<rect x="614" y="236" width="530" height="86" rx="6" fill="#FFFBEB" stroke="#D97706" stroke-width="1"/>
+<rect x="614" y="236" width="5" height="86" rx="2" fill="#D97706"/>
+<text x="628" y="256" fill="#0F2942" font-size="11.5" font-weight="700">② Q4 季节性丹麦企业税清缴陷阱 (-18.8B) 与 Q1 2026 FCF 重定义</text>
+<text x="628" y="275" fill="#4A5A6A" font-size="10">• 9M26 FCF 高达 83.8B，但全年指引仅 60-70B (中值 65B) → Q4 净流出 -18.8B！</text>
+<text x="628" y="292" fill="#4A5A6A" font-size="10">  真因：9M26 仅缴税 7.7B vs 税费 24.2B，账面应交税费飙升至 DKK 27.59B。</text>
+<text x="628" y="309" fill="#4A5A6A" font-size="10">• Q1 2026 起官方把无形收购 (FY25 30B) 与租赁本金 (1.5B) 移出 FCF 定义。</text>
+<rect x="614" y="332" width="530" height="86" rx="6" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1"/>
+<rect x="614" y="332" width="5" height="86" rx="2" fill="#6D28D9"/>
+<text x="628" y="352" fill="#0F2942" font-size="11.5" font-weight="700">③ 9M26 计提 15.5B 减值 vs 12 月连获两项重磅 FDA 批准</text>
+<text x="628" y="371" fill="#4A5A6A" font-size="10">• 9M26 计提 ziltivekimab (4.6B)、monlunabant (4.0B) 及制造收缩 (4.1B) 减值。</text>
+<text x="628" y="388" fill="#4A5A6A" font-size="10">• 12/03 获批 Ozempic 口服片 25mg；12/17 获批 Glemway (CagriSema, 2037 专利,</text>
+<text x="628" y="405" fill="#4A5A6A" font-size="10">  22.7% 减重+SELECT 心血管标签)，2027 年 1 月同步登陆美国市场接棒。</text>
+<rect x="614" y="428" width="530" height="86" rx="6" fill="#ECFDF5" stroke="#138A72" stroke-width="1"/>
+<rect x="614" y="428" width="5" height="86" rx="2" fill="#138A72"/>
+<text x="628" y="448" fill="#0F2942" font-size="11.5" font-weight="700">④ 140.3B 美国返利浮存金、基金会 77.3% 控股权与 0% 丹麦税负优势</text>
+<text x="628" y="467" fill="#4A5A6A" font-size="10">• FY25 毛销 729.4B 中 57.6% (420.4B) 为返利；2027 IRA $274 引发 -9B 返利回吐。</text>
+<text x="628" y="484" fill="#4A5A6A" font-size="10">• 备考净债 102.3B (0.71× EBITDA) 为四大药企最洁净；2026 已回购 49.67M 股待注销。</text>
+<text x="628" y="501" fill="#4A5A6A" font-size="10">• 丹麦买入 0% 交易税、回购 0% 注销税 (完胜法国 0.4%+8%)，中丹股息税仅 10%。</text>
+</svg>

@@ -387,3 +387,35 @@ flowchart LR
 ---
 
 返回专题摘要 · 查看四引擎 DCF 模型代码 · 研究总索引 · [博通 AVGO 对标](/reports/broadcom-avgo-deep-research-2026) · [英伟达 NVDA 对标](/reports/nvidia-nvda-deep-research-2026)
+
+---
+
+## 量化模型与财务可视化图表
+
+### 图 1：泛林集团 (LRCX)：十年双周期四引擎营收、毛利与全扣 SBC FCFF 轨迹
+
+![泛林集团 (LRCX)：十年双周期四引擎营收、毛利与全扣 SBC FCFF 轨迹](/images/reports/lam-research-lrcx-deep-research-2026/chart_01_ten_year_revenue_margin_fcff.svg)
+
+### 图 2：泛林集团 (LRCX)：四引擎 SOTP 经营价值拆分与 Q1 FY27 净现金法证桥
+
+![泛林集团 (LRCX)：四引擎 SOTP 经营价值拆分与 Q1 FY27 净现金法证桥](/images/reports/lam-research-lrcx-deep-research-2026/chart_02_sotp_and_forensic_bridge.svg)
+
+### 图 3：泛林集团 (LRCX)：多情景估值、LRCX/KLAC 标尺互证与地缘红队测试
+
+![泛林集团 (LRCX)：多情景估值、LRCX/KLAC 标尺互证与地缘红队测试](/images/reports/lam-research-lrcx-deep-research-2026/chart_03_scenarios_rulers_and_redteam.svg)
+
+### 图 4：泛林集团 (LRCX)：终值经济学检验与 10Y 股东持有 IRR / 买价阶梯
+
+![泛林集团 (LRCX)：终值经济学检验与 10Y 股东持有 IRR / 买价阶梯](/images/reports/lam-research-lrcx-deep-research-2026/chart_04_tv_check_and_irr_ladder.svg)
+
+### 图 5：泛林集团十年跨周期财务结构、CSBG 业务占比与所有者收益（OE）
+
+![泛林集团十年跨周期财务结构、CSBG 业务占比与所有者收益（OE）](/images/reports/lam-research-lrcx-deep-research-2026/lrcx-10y-cycle-and-csbg.png)
+
+### 图 6：泛林集团四引擎估值情景、中国业务压力测试与十年周期现金流预测
+
+![泛林集团四引擎估值情景、中国业务压力测试与十年周期现金流预测](/images/reports/lam-research-lrcx-deep-research-2026/lrcx-valuation-scenarios-stress.png)
+
+### 图 7：全球 WFE 五大设备厂商核心财务质量与估值指标对比
+
+![全球 WFE 五大设备厂商核心财务质量与估值指标对比](/images/reports/lam-research-lrcx-deep-research-2026/wfe-big5-quality-valuation.png)

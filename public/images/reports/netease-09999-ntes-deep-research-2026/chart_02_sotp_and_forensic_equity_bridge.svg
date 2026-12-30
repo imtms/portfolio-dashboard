@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 640" width="1240" height="640" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1240" height="640" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1208" height="608" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="50" font-size="19.5" font-weight="700" fill="#0F172A">图 2｜网易七分部 SOTP 估值拆解与法证股权桥（现金质量穿透）</text>
+  <text x="40" y="72" font-size="12" fill="#64748B">剔除 70% 现金与长投后，现价 HK$171.90 隐含主业 P/OE 仅 11.0×（100% 现金口径 9.5×），核心归母 OE 验算 HK$207.84（偏差 -1.2%）</text>
+  <line x1="40" y1="84" x2="1200" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="40" y="98" width="575" height="492" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="124" font-size="13.8" font-weight="700" fill="#0F172A">左：七分部实时 SOTP 隐含经营 EV 拆解（不含残季）</text>
+<text x="56" y="142" font-size="11" fill="#64748B">游戏四大引擎贡献 93.5% 经营价值（长青端游+手游即占 64.4%）；非游戏合计仅 6.5%</text>
+<text x="220" y="179" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">1. 自研长青核心手游</text>
+<text x="220" y="194" font-size="9.3" fill="#64748B" text-anchor="end">营收 ¥43.5B → ¥50.6B</text>
+<rect x="230" y="170" width="236.2" height="21" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="474.2" y="185" font-size="10.6" font-weight="700" fill="#1D4ED8">¥173.8B (38.9%)</text>
+<text x="220" y="229" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">2. 自研长青经典端游</text>
+<text x="220" y="244" font-size="9.3" fill="#64748B" text-anchor="end">营收 ¥24.0B → ¥26.5B</text>
+<rect x="230" y="220" width="154.2" height="21" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="392.2" y="235" font-size="10.6" font-weight="700" fill="#0F766E">¥113.5B (25.4%)</text>
+<text x="220" y="279" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">3. 全球化多端新生代</text>
+<text x="220" y="294" font-size="9.3" fill="#64748B" text-anchor="end">营收 ¥15.5B → ¥33.3B</text>
+<rect x="230" y="270" width="140.4" height="21" rx="3" fill="#6D28D9" opacity="0.88"/>
+<text x="378.4" y="285" font-size="10.6" font-weight="700" fill="#6D28D9">¥103.3B (23.1%)</text>
+<text x="220" y="329" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">4. 代理游戏与 VAS</text>
+<text x="220" y="344" font-size="9.3" fill="#64748B" text-anchor="end">营收 ¥13.2B → ¥14.0B</text>
+<rect x="230" y="320" width="36.1" height="21" rx="3" fill="#2563EB" opacity="0.88"/>
+<text x="274.1" y="335" font-size="10.6" font-weight="700" fill="#2563EB">¥26.5B (5.9%)</text>
+<text x="220" y="379" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">5. 网易云音乐 (09899.HK)</text>
+<text x="220" y="394" font-size="9.3" fill="#64748B" text-anchor="end">营收 ¥7.8B → ¥12.1B</text>
+<rect x="230" y="370" width="24.4" height="21" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="262.4" y="385" font-size="10.6" font-weight="700" fill="#B45309">¥18.0B (4.0%)</text>
+<text x="220" y="429" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">6. 创新及其他 (严选/邮箱)</text>
+<text x="220" y="444" font-size="9.3" fill="#64748B" text-anchor="end">营收 ¥6.4B → ¥7.9B</text>
+<rect x="230" y="420" width="9.5" height="21" rx="3" fill="#64748B" opacity="0.88"/>
+<text x="247.5" y="435" font-size="10.6" font-weight="700" fill="#64748B">¥7.0B (1.6%)</text>
+<text x="220" y="479" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">7. 网易有道 (NYSE:DAO)</text>
+<text x="220" y="494" font-size="9.3" fill="#64748B" text-anchor="end">营收 ¥5.6B → ¥7.2B</text>
+<rect x="230" y="470" width="5.8" height="21" rx="3" fill="#94A3B8" opacity="0.88"/>
+<text x="243.8" y="485" font-size="10.6" font-weight="700" fill="#94A3B8">¥4.2B (1.0%)</text>
+<rect x="56" y="522" width="543" height="54" rx="6" fill="#DBEAFE"/>
+<text x="66" y="542" font-size="10.6" font-weight="700" fill="#1D4ED8">实时精确勾稽：七分部 EV 之和 ¥446.31B = 合并剔残季 EV ¥446.31B（误差 0.00%）</text>
+<text x="66" y="562" font-size="10.2" fill="#0F172A">注：全球多端引擎仅按保守 CAGR +7.9% 建模，未押注《无限大》成为超级现象级爆款</text>
+<rect x="635" y="98" width="565" height="492" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="651" y="124" font-size="13.8" font-weight="700" fill="#0F172A">右：法证股权价值桥与 1,645 亿净现金质量穿透</text>
+<text x="651" y="142" font-size="11" fill="#64748B">自由净现金 ¥164.55B 仅按 70%（¥115.19B）认列以计提资本滞留与 10% 跨境预提税折价</text>
+<rect x="649" y="164" width="537" height="24" rx="4" fill="#E2E8F0"/>
+<text x="657" y="180" font-size="10.2" font-weight="700" fill="#0F172A">法证桥接分项</text>
+<text x="951" y="180" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="end">金额 (¥B)</text>
+<text x="1027" y="180" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="end">每股 (HK$)</text>
+<text x="1039" y="180" font-size="10.2" font-weight="700" fill="#0F172A">穿透口径</text>
+<rect x="649" y="181" width="537" height="30" rx="4" fill="#DBEAFE"/>
+<text x="655" y="200" font-size="10.1" font-weight="700" fill="#0F172A">合并经营 EV（含 Q4 残季 ¥7.00B）</text>
+<text x="951" y="200" font-size="10.2" font-weight="700" fill="#1D4ED8" text-anchor="end">¥453.32</text>
+<text x="1027" y="200" font-size="10.2" font-weight="700" fill="#1D4ED8" text-anchor="end">HK$164.33</text>
+<text x="1039" y="200" font-size="9.2" fill="#334155">显式 ¥247.7B + 终值 ¥205.6B</text>
+<rect x="649" y="219" width="537" height="30" fill="#F1F5F9"/>
+<text x="655" y="238" font-size="10.1" font-weight="600" fill="#0F172A">+ 自由净现金 × 70% 认列（基准）</text>
+<text x="951" y="238" font-size="10.2" font-weight="700" fill="#0F766E" text-anchor="end">+115.18</text>
+<text x="1027" y="238" font-size="10.2" font-weight="700" fill="#0F766E" text-anchor="end">+41.75</text>
+<text x="1039" y="238" font-size="9.2" fill="#334155">全额 ¥164.55B，扣 ¥49.4B 滞留折价</text>
+<text x="655" y="276" font-size="10.1" font-weight="600" fill="#0F172A">+ 非经营长期股权投资（70% 折价）</text>
+<text x="951" y="276" font-size="10.2" font-weight="700" fill="#15803D" text-anchor="end">+16.10</text>
+<text x="1027" y="276" font-size="10.2" font-weight="700" fill="#15803D" text-anchor="end">+5.84</text>
+<text x="1039" y="276" font-size="9.2" fill="#334155">账面 ¥23.0B，反映近三年 ¥6.4B 减值</text>
+<rect x="649" y="295" width="537" height="30" fill="#F1F5F9"/>
+<text x="655" y="314" font-size="10.1" font-weight="600" fill="#0F172A">− 少数股东权益（12/15 实时市值）</text>
+<text x="951" y="314" font-size="10.2" font-weight="700" fill="#B91C1C" text-anchor="end">-13.59</text>
+<text x="1027" y="314" font-size="10.2" font-weight="700" fill="#B91C1C" text-anchor="end">-4.93</text>
+<text x="1039" y="314" font-size="9.2" fill="#334155">云音乐 38.5% + 有道 45.5% + 其他 ¥0.5B</text>
+<text x="655" y="352" font-size="10.1" font-weight="600" fill="#0F172A">+ 76 天分拆滚存（经营 9.5% / 现金 2.2%）</text>
+<text x="951" y="352" font-size="10.2" font-weight="700" fill="#2563EB" text-anchor="end">+9.22</text>
+<text x="1027" y="352" font-size="10.2" font-weight="700" fill="#2563EB" text-anchor="end">+3.34</text>
+<text x="1039" y="352" font-size="9.2" fill="#334155">现金不按 WACC 虚增滚存</text>
+<rect x="649" y="371" width="537" height="30" rx="4" fill="#CCFBF1"/>
+<text x="655" y="390" font-size="10.1" font-weight="700" fill="#0F172A">= 2026-12-15 归母权益（基准 70% 现金）</text>
+<text x="951" y="390" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="end">¥580.23</text>
+<text x="1027" y="390" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="end">HK$210.33</text>
+<text x="1039" y="390" font-size="9.2" fill="#334155">÷ 3.2242B 股 / 0.85559 = HK$210.33</text>
+<rect x="649" y="420" width="537" height="154" rx="7" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="661" y="442" font-size="12" font-weight="700" fill="#0F172A">资产负债表法证：¥164.55B 自由净现金并非“浮存金幻觉”</text>
+<text x="661" y="466" font-size="10.5" fill="#334155">• 季末全口径净现金 ¥175.2B → 严抠受限 ¥4.2B、最低营运现金 ¥3.5B、已派 Q3 股息 ¥2.51B</text>
+<text x="661" y="488" font-size="10.5" fill="#334155">  与短贷/租约后，<tspan font-weight="700" fill="#0F766E">可动用自由净现金 = ¥164.55B</tspan>（占现价总市值 34.7%）</text>
+<text x="661" y="510" font-size="10.5" fill="#334155">• 即使全额扣除经营性负营运资金 -¥31.82B（含合同负债 ¥20.21B），仍有 <tspan font-weight="700" fill="#1D4ED8">¥132.73B</tspan></text>
+<text x="661" y="532" font-size="10.5" fill="#334155">  属于历年税后留存利润沉淀（80.7% 为真实无负担留存现金）</text>
+<text x="661" y="556" font-size="10.5" font-weight="700" fill="#B45309">• 核心瑕疵：2025 回购骤降 -92% 至 ¥0.67B，大量现金滞留境内仅赚 ~2.2% 税后存款息</text>
+  <text x="40" y="614" font-size="10.2" fill="#64748B">来源：NetEase FY2025 20-F、Q3 2026 6-K与全周期 DCF 估值模型测算 | 报告锚定日 2026-12-15（09999.HK HK$171.90，B = 十亿）</text>
+</svg>

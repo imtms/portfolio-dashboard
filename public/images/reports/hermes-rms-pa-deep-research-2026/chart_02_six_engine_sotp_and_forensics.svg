@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 490" width="960" height="490">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif; }
+      .title { font-size: 17.5px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 11.5px; fill: #475569; }
+      .sec { font-size: 13px; font-weight: 700; fill: #1e293b; }
+      .lbl { font-size: 10.5px; fill: #334155; }
+      .lbl-b { font-size: 10.5px; font-weight: 700; fill: #0f172a; }
+      .val { font-size: 10px; font-weight: 700; fill: #0f172a; }
+      .muted { font-size: 9.5px; fill: #64748b; }
+      .grid { stroke: #e2e8f0; stroke-width: 1; }
+      .axis { stroke: #94a3b8; stroke-width: 1.2; }
+    </style>
+  </defs>
+  <rect width="960" height="490" fill="#ffffff" rx="10" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="26" y="33" class="title">图 2：爱马仕六大部门 SOTP 价值拆解（基准 EUR 9.0%）与四大原件法证体检</text>
+  <text x="26" y="52" class="subtitle">皮具鞍具（Birkin/Kelly + 25 座法国工坊）独占 60.4% 经营 EV（€580.2/股），叠加 €12.93B 零债纯现金城堡</text>
+
+<text x="28" y="84" class="sec">A. 六引擎 SOTP 有限合伙人归属价值 + 现金桥（€/股）</text>
+<line x1="212" y1="98" x2="212" y2="448" class="axis"/>
+<text x="204" y="120" text-anchor="end" class="lbl">皮具与鞍具 (LGS, ~46%营收)</text>
+<rect x="212" y="108" width="121.8" height="20" fill="#c2410c" rx="3" opacity="0.9"/>
+<text x="339.8" y="122" class="val">€580.2 <tspan class="muted" font-weight="400">(60.4% EV)</tspan></text>
+<text x="204" y="164" text-anchor="end" class="lbl">成衣与配饰 (RTWA, ~27%)</text>
+<rect x="212" y="152" width="40.6" height="20" fill="#1e3a8a" rx="3" opacity="0.9"/>
+<text x="258.6" y="166" class="val">€193.5 <tspan class="muted" font-weight="400">(20.2% EV)</tspan></text>
+<text x="204" y="208" text-anchor="end" class="lbl">珠宝与家居 (OHS, ~13%)</text>
+<rect x="212" y="196" width="23.0" height="20" fill="#2563eb" rx="3" opacity="0.9"/>
+<text x="241.0" y="210" class="val">€109.5 <tspan class="muted" font-weight="400">(11.4% EV)</tspan></text>
+<text x="204" y="252" text-anchor="end" class="lbl">丝绸与纺织 (SILK, ~6%)</text>
+<rect x="212" y="240" width="9.2" height="20" fill="#0d9488" rx="3" opacity="0.9"/>
+<text x="227.2" y="254" class="val">€43.7 <tspan class="muted" font-weight="400">(4.5% EV)</tspan></text>
+<text x="204" y="296" text-anchor="end" class="lbl">香水美妆及其他 (PBO, ~5%)</text>
+<rect x="212" y="284" width="4.3" height="20" fill="#0284c7" rx="3" opacity="0.9"/>
+<text x="222.3" y="298" class="val">€20.5 <tspan class="muted" font-weight="400">(2.1% EV)</tspan></text>
+<text x="204" y="340" text-anchor="end" class="lbl">腕表 (WATCH, ~3%)</text>
+<rect x="212" y="328" width="2.7" height="20" fill="#64748b" rx="3" opacity="0.9"/>
+<text x="220.7" y="342" class="val">€12.7 <tspan class="muted" font-weight="400">(1.3% EV)</tspan></text>
+<text x="204" y="384" text-anchor="end" class="lbl">严苛净现金桥 (含15%滞留折价)</text>
+<rect x="212" y="372" width="25.0" height="20" fill="#10b981" rx="3" opacity="0.9"/>
+<text x="243.0" y="386" class="val">€118.9 <tspan class="muted" font-weight="400">(零债+H2现金)</tspan></text>
+<text x="204" y="428" text-anchor="end" class="lbl-b">基准内在价值合计 (EUR 9.0%)</text>
+<rect x="212" y="416" width="226.6" height="20" fill="#047857" rx="3" opacity="0.9"/>
+<text x="444.6" y="430" class="val">€1079.1 <tspan class="muted" font-weight="400">(现价 €1209)</tspan></text>
+<text x="520" y="84" class="sec">B. 四大原件法证“纯度与隐性损耗”核验</text>
+<rect x="520" y="98" width="414" height="86" fill="#fff7ed" stroke="#c2410c" stroke-width="1" rx="6"/>
+<text x="532" y="117" font-size="10.8" font-weight="700" fill="#c2410c">1. 法国制造重仓遭遇“临时附加税重击”（表观 PE 被人为抬高）</text>
+<text x="532" y="135" font-size="9.5" fill="#1e293b">• Note 7.2：FY25 法国附加税单扣 -€331M，令有效税率由 28.7% 飙至 33.4%</text>
+<text x="532" y="151" font-size="9.5" fill="#1e293b">• 26H1 税率更冲至 35.4%（单半年扣 ~€269M），剔税后净利率实为 30.7%！</text>
+<text x="532" y="167" font-size="9.5" fill="#1e293b">• 剔除临时法税与净现金，现价 €1,209 实际经营 P/E 仅 ~22.5×（非表面 28×）</text>
+<rect x="520" y="194" width="414" height="86" fill="#ecfdf5" stroke="#047857" stroke-width="1" rx="6"/>
+<text x="532" y="213" font-size="10.8" font-weight="700" fill="#047857">2. 全欧最纯净 €12.93B 现金城堡 vs 15% 滞留低息折价</text>
+<text x="532" y="231" font-size="9.5" fill="#1e293b">• Note 8.3：€12.31B 货基/现金 + €0.62B 存单，零债券零银行贷、零炒股浮盈</text>
+<text x="532" y="247" font-size="9.5" fill="#1e293b">• H1 2026 已付清全年 €18 股息（€1.89B），H2 零派息再增 ~€2.0B 自由现金</text>
+<text x="532" y="263" font-size="9.5" fill="#1e293b">• 但现金仅赚 ~1.7% 税后息（远低于 9% WACC），严扣 4% 周转 + 15% 滞留折价</text>
+<rect x="520" y="290" width="414" height="86" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1" rx="6"/>
+<text x="532" y="309" font-size="10.8" font-weight="700" fill="#7c3aed">3. 捕获法国 SCA 隐形“0.67% 执行合伙人抽成”与完整 SBC</text>
+<text x="532" y="327" font-size="9.5" fill="#1e293b">• Note 14.2：章程第 26 条每年向 Émile Hermès SAS 派发 0.67% 利润（26H1 €28M）</text>
+<text x="532" y="343" font-size="9.5" fill="#1e293b">• 叠加子公司 NCI，公开有限合伙人真实归属比例严格锁定 98.70%</text>
+<text x="532" y="359" font-size="9.5" fill="#1e293b">• 免费股 SBC（€199M/年）已全扣且库存股不注销，分母严守 105.569M 法定股</text>
+<rect x="520" y="386" width="414" height="86" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1" rx="6"/>
+<text x="532" y="405" font-size="10.8" font-weight="700" fill="#1d4ed8">4. IFRS 16 现金租金严丝合缝 + 36.2% 极度保守存货准备</text>
+<text x="532" y="423" font-size="9.5" fill="#1e293b">• FY25 固定租约现金本息 €387M ≈ ROU 折旧+租息 €408M（差仅 0.13% 营收）</text>
+<text x="532" y="439" font-size="9.5" fill="#1e293b">• 总租金仅占营收 6.3%（低于 LVMH 8.0%），且营销费用率仅 3.7%–3.9%</text>
+<text x="532" y="455" font-size="9.5" fill="#1e293b">• 26H1 存货 €4.24B 计提 €1.54B（36.2%）跌价准备，财务洁净度冠绝全球</text>
+</svg>

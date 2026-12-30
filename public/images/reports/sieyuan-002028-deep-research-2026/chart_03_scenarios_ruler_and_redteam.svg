@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 640" width="1240" height="640" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1240" height="640" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1208" height="608" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="50" font-size="19.5" font-weight="700" fill="#0F172A">图 3｜思源电气情景、统一标尺、东芝 NCI 敏感性与五大红队压测</text>
+  <text x="40" y="72" font-size="12" fill="#64748B">WACC 10.0% 严尺 ¥78.53；储能/EPC 恶性稀释 (-¥10.58) 与海外脱钩 -50% (-¥13.28) 为核心下行风险</text>
+  <line x1="40" y1="84" x2="1200" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="40" y="98" width="575" height="492" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="124" font-size="13.8" font-weight="700" fill="#0F172A">左：三情景、全系列统一标尺与东芝 NCI 敏感性</text>
+<text x="56" y="142" font-size="11" fill="#64748B">股价自 ¥238.22 回调 -56.7% 至 ¥103.10 后，全线 9.0%–10.5% 标尺仍低于现价，尚缺安全边际</text>
+<line x1="431.4" y1="164" x2="431.4" y2="528" stroke="#0F172A" stroke-width="1.6" stroke-dasharray="5,3"/>
+<rect x="387.4" y="150" width="88" height="16" rx="3" fill="#0F172A"/>
+<text x="431.4" y="162" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">现价 ¥103.10</text>
+<text x="262" y="190" font-size="9.9" fill="#0F172A" text-anchor="end">乐观情景 (WACC 8.5%, 欧美大单+1000kV)</text>
+<rect x="270" y="178" width="210.2" height="20" rx="3" fill="#15803D" opacity="0.88"/>
+<text x="486.2" y="192" font-size="9.9" font-weight="700" fill="#15803D">¥134.26 (+23%)</text>
+<text x="262" y="230" font-size="9.9" fill="#0F172A" text-anchor="end">宽松对照 (WACC 9.0% / g=2.5%)</text>
+<rect x="270" y="218" width="140.9" height="20" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="416.9" y="232" font-size="9.9" font-weight="700" fill="#0F766E">¥89.99 (-15%)</text>
+<text x="262" y="270" font-size="9.9" fill="#0F172A" text-anchor="end">误按 2025 老口径 (owner=96.6% 漏扣东芝)</text>
+<rect x="270" y="258" width="136.1" height="20" rx="3" fill="#0D9488" opacity="0.88"/>
+<text x="412.1" y="272" font-size="9.9" font-weight="700" fill="#0D9488">¥86.95 (-19%)</text>
+<text x="262" y="310" font-size="9.9" fill="#0F172A" text-anchor="end">法证基准 (WACC 9.5% · owner 92.8%)</text>
+<rect x="270" y="298" width="131.3" height="20" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="407.3" y="312" font-size="9.9" font-weight="700" fill="#1D4ED8">¥83.84 (-23%)</text>
+<text x="262" y="350" font-size="9.9" fill="#0F172A" text-anchor="end">杠杆 OE 交叉验算 (Ke = 9.6%)</text>
+<rect x="270" y="338" width="129.5" height="20" rx="3" fill="#2563EB" opacity="0.88"/>
+<text x="405.5" y="352" font-size="9.9" font-weight="700" fill="#2563EB">¥82.72 (-25%)</text>
+<text x="262" y="390" font-size="9.9" fill="#0F172A" text-anchor="end">东芝压力 (若 NCI 恶化至 10%, owner 90%)</text>
+<rect x="270" y="378" width="127.7" height="20" rx="3" fill="#6D28D9" opacity="0.88"/>
+<text x="403.7" y="392" font-size="9.9" font-weight="700" fill="#6D28D9">¥81.55 (-26%)</text>
+<text x="262" y="430" font-size="9.9" fill="#0F172A" text-anchor="end">全系列周期严尺 (WACC 10.0% 对齐 KLAC)</text>
+<rect x="270" y="418" width="122.9" height="20" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="398.9" y="432" font-size="9.9" font-weight="700" fill="#B45309">¥78.53 (-31%)</text>
+<text x="262" y="470" font-size="9.9" fill="#0F172A" text-anchor="end">高折现严尺 (WACC 10.5%)</text>
+<rect x="270" y="458" width="115.7" height="20" rx="3" fill="#D97706" opacity="0.88"/>
+<text x="391.7" y="472" font-size="9.9" font-weight="700" fill="#D97706">¥73.90 (-40%)</text>
+<text x="262" y="510" font-size="9.9" fill="#0F172A" text-anchor="end">悲观情景 (WACC 10.5%, 招标压价+ΔNWC 24%)</text>
+<rect x="270" y="498" width="71.7" height="20" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="347.7" y="512" font-size="9.9" font-weight="700" fill="#B91C1C">¥45.79 (-125%)</text>
+<rect x="56" y="550" width="543" height="28" rx="5" fill="#DBEAFE"/>
+<text x="64" y="568" font-size="10.2" font-weight="700" fill="#1D4ED8">东芝归属跨度：老口径 96.6% (¥86.95) → 基准 92.8% (¥83.84) → 压力 90.0% (¥81.55)</text>
+<rect x="635" y="98" width="565" height="492" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="651" y="124" font-size="13.8" font-weight="700" fill="#0F172A">右：五大独立红队风险压测（全部远低于现价 ¥103.10）</text>
+<text x="651" y="142" font-size="11" fill="#64748B">最大两大下行冲击：海外地缘 -50%（¥70.57）与储能/EPC 恶性稀释（¥73.26，ΔNWC 跳升至 24%）</text>
+<line x1="1059.5" y1="166" x2="1059.5" y2="422" stroke="#0F172A" stroke-width="1.6" stroke-dasharray="5,3"/>
+<rect x="1015.5" y="152" width="88" height="16" rx="3" fill="#0F172A"/>
+<text x="1059.5" y="164" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">现价 ¥103.10</text>
+<rect x="983.7" y="170" width="7.9" height="252" fill="#15803D" opacity="0.16"/>
+<text x="857" y="192" font-size="10.0" fill="#0F172A" text-anchor="end">超容 4 亿打水漂 + 5.04 亿商誉沉没</text>
+<rect x="865" y="180" width="156.0" height="21" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="1027.0" y="195" font-size="9.9" font-weight="700" fill="#1D4ED8">¥82.68 (-1.17)</text>
+<text x="857" y="234" font-size="10.0" fill="#0F172A" text-anchor="end">东芝 NCI 恶化至 10% (owner=90.0%)</text>
+<rect x="865" y="222" width="153.9" height="21" rx="3" fill="#6D28D9" opacity="0.88"/>
+<text x="1024.9" y="237" font-size="9.9" font-weight="700" fill="#6D28D9">¥81.55 (-2.29)</text>
+<text x="857" y="276" font-size="10.0" fill="#0F172A" text-anchor="end">全系列严尺 WACC 10.0%</text>
+<rect x="865" y="264" width="148.2" height="21" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="1019.2" y="279" font-size="9.9" font-weight="700" fill="#B45309">¥78.53 (-5.31)</text>
+<text x="857" y="318" font-size="10.0" fill="#0F172A" text-anchor="end">海外地缘/关税冲击 -25% (叠加毛利受压)</text>
+<rect x="865" y="306" width="145.4" height="21" rx="3" fill="#D97706" opacity="0.88"/>
+<text x="1016.4" y="321" font-size="9.9" font-weight="700" fill="#D97706">¥77.05 (-6.79)</text>
+<text x="857" y="360" font-size="10.0" fill="#0F172A" text-anchor="end">储能/EPC 恶性稀释 (毛利 9.5%+ΔNWC 24%)</text>
+<rect x="865" y="348" width="138.2" height="21" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="1009.2" y="363" font-size="9.9" font-weight="700" fill="#B91C1C">¥73.26 (-10.58)</text>
+<text x="857" y="402" font-size="10.0" fill="#0F172A" text-anchor="end">海外地缘/关税冲击 -50% (极端脱钩)</text>
+<rect x="865" y="390" width="133.2" height="21" rx="3" fill="#991B1B" opacity="0.88"/>
+<text x="1004.2" y="405" font-size="9.9" font-weight="700" fill="#991B1B">¥70.57 (-13.28)</text>
+<rect x="651" y="444" width="533" height="132" rx="7" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="661" y="466" font-size="11.6" font-weight="700" fill="#0F172A">资本配置双面性与 A 股电网双雄同尺横比（2026-12-25）</text>
+<text x="661" y="488" font-size="10.2" fill="#334155">• 二级市场克制：2025 回购上限 ¥109.45 在高位 ¥238 坚守不追（实买 0 股）；创始团队 32.2% 零质押。</text>
+<text x="661" y="509" font-size="10.2" fill="#334155">• 跨界与低派息扣分：烯晶碳能剩 ¥0.504B 商誉又向亏损超容增资 ¥0.4B；手握 ¥7.99B 现金派息仅 ~20%。</text>
+<text x="661" y="530" font-size="10.2" fill="#334155">• 同日同尺对标华明：思源 MoS -23.0% / 隐含 WACC 8.15% vs 华明 MoS -26.6% / 隐含 WACC 8.05%，</text>
+<text x="661" y="549" font-size="10.2" fill="#334155">  思源天花板远宽于华明，但缺乏华明单品寡头无招标定价权；绿色阴影为 20%–25% 安全边际带 ¥62.88–¥67.07。</text>
+<text x="661" y="568" font-size="10.0" font-weight="700" fill="#0F766E">• 下行防御：即使极端海外脱钩 -50%，估值仍有 ¥70.57 支撑（+¥7.90 净现金安全垫）。</text>
+  <text x="40" y="614" font-size="10.2" fill="#64748B">来源：思源电气 2025 年报、2026 半年报/三季报原件与全周期 DCF 估值模型测算 | 报告锚定日 2026-12-25（现价 ¥103.10，统一稀释股本 7.9174 亿，B = 十亿）</text>
+</svg>

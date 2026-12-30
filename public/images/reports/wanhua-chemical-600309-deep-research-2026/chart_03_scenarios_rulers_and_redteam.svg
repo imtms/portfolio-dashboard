@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 620" width="1220" height="620" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1220" height="620" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1188" height="588" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="52" font-size="19.5" font-weight="700" fill="#0F172A">图 3｜万华化学历史锚点、12/30 法证纠偏阶梯与五大红队压测</text>
+  <text x="40" y="74" font-size="12" fill="#64748B">12/30 法证纠偏揭示真实估值中枢在 ¥41.78–¥46.56；现价 ¥69.81 未给 ¥134.2B 高债务杠杆留出安全边际</text>
+  <line x1="40" y1="86" x2="1180" y2="86" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="40" y="102" width="560" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="128" font-size="13.5" font-weight="700" fill="#0F172A">左：历史审计线索 (12/11) → 12/30 法证纠偏估值演进</text>
+<text x="56" y="146" font-size="11" fill="#64748B">保留 12/11 ¥62.94 历史锚点，同时展示纠偏 NCI、两轮低谷与 9.5%/10.0% 严尺的逐层下修</text>
+<line x1="403.0" y1="168" x2="403.0" y2="494" stroke="#0F172A" stroke-width="1.8" stroke-dasharray="5,3"/>
+<text x="403.0" y="164" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="middle">12/11 现价 ¥69.81</text>
+<text x="242" y="196" font-size="10.4" fill="#0F172A" text-anchor="end">乐观情景 (12/11 历史 · 8.5%)</text>
+<rect x="250" y="182" width="229.9" height="22" rx="3" fill="#15803D" opacity="0.88"/>
+<text x="485.9" y="197" font-size="10.2" font-weight="700" fill="#15803D">¥104.94 (+33.5%)</text>
+<text x="242" y="250" font-size="10.4" fill="#0F172A" text-anchor="end">12/11 原报告基准 (9.0% · 历史线索)</text>
+<rect x="250" y="236" width="137.9" height="22" rx="3" fill="#64748B" opacity="0.88"/>
+<text x="393.9" y="251" font-size="10.2" font-weight="700" fill="#64748B">¥62.94 (-10.9%)</text>
+<text x="242" y="304" font-size="10.4" fill="#0F172A" text-anchor="end">仅纠偏 NCI 扣债 (9.0% · -¥3.70)</text>
+<rect x="250" y="290" width="129.8" height="22" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="385.8" y="305" font-size="10.2" font-weight="700" fill="#1D4ED8">¥59.24 (-17.8%)</text>
+<text x="242" y="358" font-size="10.4" fill="#0F172A" text-anchor="end">12/30 法证基准 (9.5%+低谷+债约束)</text>
+<rect x="250" y="344" width="102.0" height="22" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="358.0" y="359" font-size="10.2" font-weight="700" fill="#B91C1C">¥46.56 (-49.9%)</text>
+<text x="242" y="412" font-size="10.4" fill="#0F172A" text-anchor="end">12/30 化工严尺 (10.0%+低谷+债约束)</text>
+<rect x="250" y="398" width="91.6" height="22" rx="3" fill="#991B1B" opacity="0.88"/>
+<text x="347.6" y="413" font-size="10.2" font-weight="700" fill="#991B1B">¥41.78 (-67.1%)</text>
+<text x="242" y="466" font-size="10.4" fill="#0F172A" text-anchor="end">悲观情景 (12/11 历史 · 9.5%)</text>
+<rect x="250" y="452" width="70.2" height="22" rx="3" fill="#7F1D1D" opacity="0.88"/>
+<text x="326.2" y="467" font-size="10.2" font-weight="700" fill="#7F1D1D">¥32.05 (-117.8%)</text>
+<rect x="56" y="518" width="528" height="40" rx="6" fill="#FEE2E2"/>
+<text x="66" y="536" font-size="10.5" font-weight="700" fill="#B91C1C">法证纠偏核心落差：¥62.94 (12/11) → ¥59.24 (NCI 修正) → ¥46.56 (9.5%) → ¥41.78 (10.0%)</text>
+<text x="66" y="551" font-size="10" fill="#334155">对比 ¥69.81 现价，12/30 法证基准 9.5%/10.0% 的负安全边际深至 -49.9% / -67.1%</text>
+<rect x="618" y="102" width="562" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="634" y="128" font-size="13.5" font-weight="700" fill="#0F172A">右：五大专属红队压测 (RT1–RT5，全含 NCI 纠偏) vs 现价</text>
+<text x="634" y="146" font-size="11" fill="#64748B">高债务杠杆放大周期下行：5/5 红队情景全部落于 ¥37.30–¥48.54（较现价 -30% 至 -47%）</text>
+<rect x="947.0" y="176" width="39.1" height="310" fill="#15803D" opacity="0.14"/>
+<line x1="1058.0" y1="174" x2="1058.0" y2="488" stroke="#0F172A" stroke-width="1.8" stroke-dasharray="5,3"/>
+<text x="1058.0" y="170" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="middle">现价 ¥69.81</text>
+<text x="828" y="202" font-size="10.4" fill="#0F172A" text-anchor="end">RT5: 零增长 Y10 终值 (含 NCI 纠偏)</text>
+<rect x="836" y="188" width="154.3" height="22" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="996.3" y="203" font-size="10.2" font-weight="700" fill="#B45309">¥48.54 (-43.8%)</text>
+<text x="828" y="264" font-size="10.4" fill="#0F172A" text-anchor="end">RT1: NCI 纠偏+两轮低谷+统一 9.5%</text>
+<rect x="836" y="250" width="148.0" height="22" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="990.0" y="265" font-size="10.2" font-weight="700" fill="#1D4ED8">¥46.56 (-49.9%)</text>
+<text x="828" y="326" font-size="10.4" fill="#0F172A" text-anchor="end">RT4: 新材/石化降速 (-2.5%) + NCI 纠偏</text>
+<rect x="836" y="312" width="144.2" height="22" rx="3" fill="#6D28D9" opacity="0.88"/>
+<text x="986.2" y="327" font-size="10.2" font-weight="700" fill="#6D28D9">¥45.34 (-54.0%)</text>
+<text x="828" y="388" font-size="10.4" fill="#0F172A" text-anchor="end">RT2: 化工严尺 10.0% + 债务偿还约束</text>
+<rect x="836" y="374" width="132.8" height="22" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="974.8" y="389" font-size="10.2" font-weight="700" fill="#B91C1C">¥41.78 (-67.1%)</text>
+<text x="828" y="450" font-size="10.4" fill="#0F172A" text-anchor="end">RT3: MDI 价差低迷 (OPM -250bp)</text>
+<rect x="836" y="436" width="118.6" height="22" rx="3" fill="#991B1B" opacity="0.88"/>
+<text x="960.6" y="451" font-size="10.2" font-weight="700" fill="#991B1B">¥37.30 (-87.2%)</text>
+<rect x="634" y="518" width="530" height="40" rx="6" fill="#CCFBF1"/>
+<text x="644" y="536" font-size="10.6" font-weight="700" fill="#0F766E">绿色阴影 = 25% 强周期安全边际带：法证严尺 ¥34.92 ～ 历史原尺 ¥47.20</text>
+<text x="644" y="551" font-size="10" fill="#334155">注：括号内按 MoS = 1 - P/V 列示；仅当 CapEx 压至 1.03×D&amp;A 且实质还债才具备重估条件</text>
+  <text x="40" y="594" font-size="10.5" fill="#64748B">来源：万华化学 2025 年报 / 2026Q3 财报与全周期 DCF 估值模型（含 12/30 核查纠偏） | 原报告日 2026-12-11 (¥69.81) | B = 十亿人民币</text>
+</svg>

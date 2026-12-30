@@ -483,3 +483,23 @@ flowchart TD
   - U.S. District Court for the District of Columbia Preliminary Injunction Order (`2026-08-07`, enjoining DoD Section 1260H designation of WuXi AppTec) & Federal Register Notice (`2026-11-10`, DoD removal of WuXi AppTec from Section 1260H list)
 - **全球同行财报与实时行情**：
   - Yahoo Finance `2026-12-20` 周末行情快照（`603259.SS`、`2359.HK`、`2268.HK`、`2269.HK`、`LONN.SW`、`BANB.SW`、`SFZN.SW`、`207940.KS`、`TMO`、`300759.SZ`、`002821.SZ`、`HKDCNY=X`、`CNY=X`）
+
+---
+
+## 量化模型与财务可视化图表
+
+### 图 1：药明康德十年显性五引擎营收、利润率回归与 FCFF 轨迹
+
+![图 1｜药明康德十年显性五引擎营收、利润率回归与 FCFF 轨迹](/images/reports/wuxi-apptec-603259-02359-deep-research-2026/chart_01_explicit_trajectory.svg)
+
+### 图 2：药明康德法证股权价值桥与四大专项审计核查
+
+![图 2｜药明康德法证股权价值桥与四大专项审计核查](/images/reports/wuxi-apptec-603259-02359-deep-research-2026/chart_02_sotp_and_bridge.svg)
+
+### 图 3：药明康德多情景估值、全系列统一标尺与刚性海外 CapEx 红队压测
+
+![图 3｜药明康德多情景估值、全系列统一标尺与刚性海外 CapEx 红队压测](/images/reports/wuxi-apptec-603259-02359-deep-research-2026/chart_03_scenarios_and_redteam.svg)
+
+### 图 4：药明康德终值经济学检验、十年持有 IRR 与目标买价阶梯
+
+![图 4｜药明康德终值经济学检验、十年持有 IRR 与目标买价阶梯](/images/reports/wuxi-apptec-603259-02359-deep-research-2026/chart_04_tv_check_and_irr.svg)

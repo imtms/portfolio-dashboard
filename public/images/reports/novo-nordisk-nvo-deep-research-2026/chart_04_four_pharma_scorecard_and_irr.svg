@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 580" width="1180" height="580" font-family="'PingFang SC', 'Helvetica Neue', 'Arial', sans-serif">
+  <rect width="1180" height="580" fill="#FAFBFD"/>
+  <rect x="0" y="0" width="1180" height="64" fill="#0F2942"/>
+  <text x="26" y="29" fill="#FFFFFF" font-size="18" font-weight="700">诺和诺德 (NOVO_B / NVO)：四大精算跨国药企终极记分卡与丹麦税后 10Y 股东 IRR 阶梯</text>
+  <text x="26" y="50" fill="#B8CCE0" font-size="11.5">左侧：同口径对决 GSK / Sanofi / AstraZeneca 与礼来 | 右侧：丹麦 0% 交易/回购税下 14×/16× 退出回报与买价纪律</text>
+  <text x="1156" y="29" fill="#93C5FD" font-size="11" text-anchor="end" font-weight="600">NOVO_B: DKK 281.40 | NVO: $40.55</text>
+  <text x="1156" y="48" fill="#B8CCE0" font-size="10" text-anchor="end">基准日 2026-12-29 · 长期价值一手原件法证模型</text>
+  <rect x="20" y="80" width="565" height="476" rx="8" fill="#FFFFFF" stroke="#DCE4EE"/>
+<text x="36" y="106" fill="#0F2942" font-size="14" font-weight="700">一、四大已精算跨国药企终极对决 (全口径原件长期价值标尺)</text>
+<text x="36" y="124" fill="#6E7F91" font-size="10.5">均按 2026-12-29 实盘价更新 MoS；诺和诺德估值与杠杆均居第一，但仍未触及 20% 安全边际带</text>
+<rect x="34" y="148" width="536" height="28" rx="4" fill="#EEF3F8"/>
+<text x="44" y="166" fill="#0F2942" font-size="10" font-weight="700">药企标的</text>
+<text x="152" y="166" fill="#0F2942" font-size="10" font-weight="700">同行 8.5% MoS</text>
+<text x="252" y="166" fill="#0F2942" font-size="10" font-weight="700">全球 9.5% MoS</text>
+<text x="348" y="166" fill="#0F2942" font-size="10" font-weight="700">USD 隐含WACC</text>
+<text x="436" y="166" fill="#0F2942" font-size="10" font-weight="700">备考净债</text>
+<text x="500" y="166" fill="#0F2942" font-size="10" font-weight="700">头牌悬崖</text>
+<rect x="34" y="184" width="536" height="54" rx="5" fill="#F0F7FF" stroke="#1E6BB8" stroke-width="1.5"/>
+<text x="44" y="206" fill="#1E6BB8" font-size="11" font-weight="700">Novo Nordisk</text>
+<text x="44" y="223" fill="#6E7F91" font-size="9.2">(12/29 精算)</text>
+<rect x="152" y="198" width="10.5" height="12" rx="2" fill="#1E6BB8" opacity="0.85"/>
+<text x="152" y="226" fill="#0F2942" font-size="10.5" font-weight="700">-9.1%</text>
+<rect x="252" y="198" width="25.5" height="12" rx="2" fill="#C83737" opacity="0.72"/>
+<text x="252" y="226" fill="#C83737" font-size="10.5" font-weight="700">-27.7%</text>
+<text x="378" y="215" fill="#138A72" font-size="11.5" font-weight="700" text-anchor="middle">9.99%</text>
+<text x="456" y="215" fill="#138A72" font-size="11" font-weight="700" text-anchor="middle">0.71×</text>
+<text x="530" y="215" fill="#C83737" font-size="10" font-weight="700" text-anchor="middle">75.9% (2032)</text>
+<rect x="34" y="246" width="536" height="54" rx="5" fill="#FFFFFF" stroke="#DCE4EE" stroke-width="1"/>
+<text x="44" y="268" fill="#138A72" font-size="11" font-weight="700">GSK</text>
+<text x="44" y="285" fill="#6E7F91" font-size="9.2">(12/21→12/29)</text>
+<rect x="152" y="260" width="22.5" height="12" rx="2" fill="#138A72" opacity="0.85"/>
+<text x="152" y="288" fill="#0F2942" font-size="10.5" font-weight="700">-19.6%</text>
+<rect x="252" y="260" width="44.9" height="12" rx="2" fill="#C83737" opacity="0.72"/>
+<text x="252" y="288" fill="#C83737" font-size="10.5" font-weight="700">-48.8%</text>
+<text x="378" y="277" fill="#0F2942" font-size="11.5" font-weight="700" text-anchor="middle">7.91%</text>
+<text x="456" y="277" fill="#4A5A6A" font-size="11" font-weight="700" text-anchor="middle">2.0×</text>
+<text x="530" y="277" fill="#4A5A6A" font-size="10" font-weight="500" text-anchor="middle">24.6% (2028)</text>
+<rect x="34" y="308" width="536" height="54" rx="5" fill="#FFFFFF" stroke="#DCE4EE" stroke-width="1"/>
+<text x="44" y="330" fill="#6D28D9" font-size="11" font-weight="700">Sanofi</text>
+<text x="44" y="347" fill="#6E7F91" font-size="9.2">(12/29 精算)</text>
+<rect x="152" y="322" width="31.5" height="12" rx="2" fill="#6D28D9" opacity="0.85"/>
+<text x="152" y="350" fill="#0F2942" font-size="10.5" font-weight="700">-27.4%</text>
+<rect x="252" y="322" width="53.2" height="12" rx="2" fill="#C83737" opacity="0.72"/>
+<text x="252" y="350" fill="#C83737" font-size="10.5" font-weight="700">-57.8%</text>
+<text x="378" y="339" fill="#0F2942" font-size="11.5" font-weight="700" text-anchor="middle">9.21%</text>
+<text x="456" y="339" fill="#C83737" font-size="11" font-weight="700" text-anchor="middle">3.1×</text>
+<text x="530" y="339" fill="#4A5A6A" font-size="10" font-weight="500" text-anchor="middle">42.6% (2031)</text>
+<rect x="34" y="370" width="536" height="54" rx="5" fill="#FFFFFF" stroke="#DCE4EE" stroke-width="1"/>
+<text x="44" y="392" fill="#D97706" font-size="11" font-weight="700">AstraZeneca</text>
+<text x="44" y="409" fill="#6E7F91" font-size="9.2">(12/23→12/29)</text>
+<rect x="152" y="384" width="68.8" height="12" rx="2" fill="#D97706" opacity="0.85"/>
+<text x="152" y="412" fill="#0F2942" font-size="10.5" font-weight="700">-59.8%</text>
+<rect x="252" y="384" width="74.5" height="12" rx="2" fill="#C83737" opacity="0.72"/>
+<text x="252" y="412" fill="#C83737" font-size="10.5" font-weight="700">-81.0%</text>
+<text x="378" y="401" fill="#0F2942" font-size="11.5" font-weight="700" text-anchor="middle">6.71%</text>
+<text x="456" y="401" fill="#4A5A6A" font-size="11" font-weight="700" text-anchor="middle">1.7×</text>
+<text x="530" y="401" fill="#4A5A6A" font-size="10" font-weight="500" text-anchor="middle">12.5% (2032)</text>
+<rect x="34" y="444" width="536" height="96" rx="6" fill="#F8FAFC" stroke="#DCE4EE"/>
+<text x="48" y="466" fill="#0F2942" font-size="11.5" font-weight="700">核心横向结论：四大药企估值排位 #1 Novo &gt; #2 GSK &gt; #3 Sanofi &gt; #4 AZN</text>
+<text x="48" y="486" fill="#4A5A6A" font-size="10">• 相对估值：NVO 市值 $179B (11.0× PE) 仅为礼来 LLY ($1,267B, 44.2× PE) 的 1/7，</text>
+<text x="48" y="503" fill="#4A5A6A" font-size="10">  且拥有全行业最低净债 (0.71×) 与最强内生研发 (Glemway+口服 Wegovy 100% 自研)。</text>
+<text x="48" y="522" fill="#C83737" font-size="10" font-weight="700">• 唯一短板：司美格鲁肽占营收 75.9% (2032悬崖)，因此绝不追高，只等 DKK 178-190 击球！</text>
+<rect x="603" y="80" width="557" height="476" rx="8" fill="#FFFFFF" stroke="#DCE4EE"/>
+<text x="619" y="106" fill="#0F2942" font-size="14" font-weight="700">二、丹麦 0% 交易税/回购税 + 股息预提税 10Y 股东持有 IRR</text>
+<text x="619" y="124" fill="#6E7F91" font-size="10.5">买入价 DKK 281.40 (0% 印花税)；展示法定 27% vs 中丹协定 10% 及 14×/16× 退出</text>
+<line x1="988.9" y1="146" x2="988.9" y2="366" stroke="#C83737" stroke-width="1.5" stroke-dasharray="4,4"/>
+<text x="988.9" y="380" fill="#C83737" font-size="9.5" font-weight="700" text-anchor="middle">10% 本币门槛</text>
+<text x="805" y="168" fill="#4A5A6A" font-size="9.8" text-anchor="end">14×退出 · 法定 27% 税 (零回购)</text>
+<rect x="815" y="155" width="88.2" height="19" rx="3" fill="#94A3B8"/>
+<text x="911.2" y="168" fill="#94A3B8" font-size="9.5" font-weight="700">5.07% DKK (CIP套保 6.90%)</text>
+<text x="805" y="203" fill="#4A5A6A" font-size="9.8" text-anchor="end">14×退出 · 法定 27% 税 (85% 注销回购)</text>
+<rect x="815" y="190" width="91.8" height="19" rx="3" fill="#64748B"/>
+<text x="914.8" y="203" fill="#64748B" font-size="9.5" font-weight="700">5.28% DKK (CIP套保 7.11%)</text>
+<text x="805" y="238" fill="#4A5A6A" font-size="9.8" text-anchor="end">14×退出 · 中丹 10% 税 (零回购)</text>
+<rect x="815" y="225" width="100.4" height="19" rx="3" fill="#3B82F6"/>
+<text x="923.4" y="238" fill="#3B82F6" font-size="9.5" font-weight="700">5.77% DKK (CIP套保 7.61%)</text>
+<text x="805" y="273" fill="#4A5A6A" font-size="9.8" text-anchor="end">14×退出 · 中丹 10% 税 (85% 注销回购)</text>
+<rect x="815" y="260" width="103.9" height="19" rx="3" fill="#1E6BB8"/>
+<text x="926.9" y="273" fill="#1E6BB8" font-size="9.5" font-weight="700">5.98% DKK (CIP套保 7.82%)</text>
+<text x="805" y="308" fill="#4A5A6A" font-size="9.8" text-anchor="end">16×退出 · 法定 27% 税 (85% 注销回购)</text>
+<rect x="815" y="295" width="112.9" height="19" rx="3" fill="#0D9488"/>
+<text x="935.9" y="308" fill="#0D9488" font-size="9.5" font-weight="700">6.49% DKK (CIP套保 8.35%)</text>
+<text x="805" y="343" fill="#4A5A6A" font-size="9.8" text-anchor="end">16×退出 · 中丹 10% 税 (85% 注销回购)</text>
+<rect x="815" y="330" width="124.4" height="19" rx="3" fill="#138A72"/>
+<text x="947.4" y="343" fill="#138A72" font-size="9.5" font-weight="700">7.15% DKK (CIP套保 9.02%)</text>
+<rect x="619" y="396" width="525" height="144" rx="6" fill="#ECFDF5" stroke="#138A72"/>
+<text x="635" y="418" fill="#0F2942" font-size="12" font-weight="700">长期价值严苛纪律：不同目标 IRR 对应的买价锚点 (中丹 10% 税 + 85% 回购)</text>
+<text x="635" y="440" fill="#4A5A6A" font-size="9.8" font-weight="700">目标 10Y 本币 DKK IRR (FX不变)</text>
+<text x="840" y="440" fill="#4A5A6A" font-size="9.8" font-weight="700">14× 退出买价 (NOVO_B / NVO)</text>
+<text x="1012" y="440" fill="#4A5A6A" font-size="9.8" font-weight="700">16× 退出买价 (NOVO_B / NVO)</text>
+<text x="635" y="464" fill="#0F2942" font-size="10" font-weight="500">10.0% 本币 DKK IRR · Gate 1 观察</text>
+<text x="840" y="464" fill="#138A72" font-size="10.2" font-weight="700">DKK 213.3 ($30.7)</text>
+<text x="1012" y="464" fill="#1E6BB8" font-size="10.2" font-weight="700">DKK 230.9 ($33.3)</text>
+<text x="635" y="488" fill="#0F2942" font-size="10" font-weight="700">12.0% 本币 DKK IRR · Gate 2 重仓</text>
+<text x="840" y="488" fill="#138A72" font-size="10.2" font-weight="700">DKK 187.8 ($27.1)</text>
+<text x="1012" y="488" fill="#1E6BB8" font-size="10.2" font-weight="700">DKK 202.7 ($29.2)</text>
+<text x="635" y="512" fill="#0F2942" font-size="10" font-weight="500">15.0% 本币 DKK IRR · 危机极限捡漏</text>
+<text x="840" y="512" fill="#138A72" font-size="10.2" font-weight="700">DKK 157.4 ($22.7)</text>
+<text x="1012" y="512" fill="#1E6BB8" font-size="10.2" font-weight="700">DKK 168.9 ($24.3)</text>
+<text x="635" y="532" fill="#6E7F91" font-size="9.5">注：2026 年 52 周低点曾触及 DKK 224.25 ($35.12)，耐心等待 2027 IRA 首季业绩承压窗口！</text>
+</svg>

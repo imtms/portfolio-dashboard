@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 650" width="1240" height="650" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1240" height="650" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1208" height="618" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="50" font-size="19" font-weight="700" fill="#0F172A">图 2｜阿斯利康零重复计算股权桥与四大专项法证审计穿透</text>
+  <text x="40" y="72" font-size="12" fill="#64748B">备考净债攀升至 $35.23B（经济净债 $39.66B），Rhythm 交割时点/概率 ($112.04–$112.49) 与去重上界 (+$1.64) 均严格量化闭环</text>
+  <line x1="40" y1="84" x2="1200" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="36" y="98" width="606" height="502" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="52" y="124" font-size="13.8" font-weight="700" fill="#0F172A">左：零重复计算 EV → 归母股权价值法证桥 ($B，WACC 8.75%)</text>
+<text x="52" y="142" font-size="11" fill="#64748B">经营 EV $214.16B + 经济净债桥 $-39.66B = 股权 $174.49B ($111.86/股)</text>
+<line x1="354" y1="158" x2="354" y2="548" stroke="#334155" stroke-width="1.2"/>
+<text x="52" y="179" font-size="10.8" font-weight="500" fill="#0F172A">显性期 10Y FCFF 现值 (45.7%)</text>
+<rect x="354" y="166" width="112.5" height="18" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="472.5" y="179" font-size="10.4" font-weight="700" fill="#0F766E">+$97.82B</text>
+<text x="52" y="218" font-size="10.8" font-weight="500" fill="#0F172A">永续终值现值 PV(TV) (54.3%)</text>
+<rect x="354" y="205" width="133.8" height="18" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="493.8" y="218" font-size="10.4" font-weight="700" fill="#1D4ED8">+$116.34B</text>
+<text x="52" y="257" font-size="10.8" font-weight="500" fill="#0F172A">Q3 非受限现金 + Q4 FCF − 3%最低现金</text>
+<rect x="354" y="244" width="10.1" height="18" rx="3" fill="#15803D" opacity="0.88"/>
+<text x="370.1" y="257" font-size="10.4" font-weight="700" fill="#15803D">+$8.77B</text>
+<text x="52" y="296" font-size="10.8" font-weight="500" fill="#0F172A">计息贷款 + IFRS 16 租赁 − 净衍生品</text>
+<rect x="314.9" y="283" width="39.1" height="18" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="308.9" y="296" font-size="10.4" font-weight="700" fill="#B91C1C" text-anchor="end">-$34.00B</text>
+<text x="52" y="335" font-size="10.8" font-weight="500" fill="#0F172A">期后签约 Rhythm 现金 + CVR 折现</text>
+<rect x="341.8" y="322" width="12.2" height="18" rx="3" fill="#991B1B" opacity="0.88"/>
+<text x="335.8" y="335" font-size="10.4" font-weight="700" fill="#991B1B" text-anchor="end">-$10.65B</text>
+<text x="52" y="374" font-size="10.8" font-weight="500" fill="#0F172A">期后交割 Summit 现金出资 (10/05)</text>
+<rect x="351.7" y="361" width="2.3" height="18" rx="3" fill="#DC2626" opacity="0.88"/>
+<text x="345.7" y="374" font-size="10.4" font-weight="700" fill="#DC2626" text-anchor="end">-$2.00B</text>
+<text x="52" y="413" font-size="10.8" font-weight="500" fill="#0F172A">附注20 合作销售应付 + 并购或有对价</text>
+<rect x="351.1" y="400" width="2.9" height="18" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="345.1" y="413" font-size="10.4" font-weight="700" fill="#B45309" text-anchor="end">-$2.56B</text>
+<text x="52" y="452" font-size="10.8" font-weight="500" fill="#0F172A">养老金 + 合规拨备 + 税务 + NCI</text>
+<rect x="350.9" y="439" width="3.1" height="18" rx="3" fill="#D97706" opacity="0.88"/>
+<text x="344.9" y="452" font-size="10.4" font-weight="700" fill="#D97706" text-anchor="end">-$2.68B</text>
+<text x="52" y="491" font-size="10.8" font-weight="500" fill="#0F172A">非经营股权投资折后值 (含 Summit@65%)</text>
+<rect x="354" y="478" width="4.0" height="18" rx="3" fill="#0D9488" opacity="0.88"/>
+<text x="364.0" y="491" font-size="10.4" font-weight="700" fill="#0D9488">+$3.45B</text>
+<rect x="46" y="512" width="586" height="28" rx="4" fill="#DBEAFE" opacity="0.6"/>
+<text x="52" y="530" font-size="10.8" font-weight="700" fill="#0F172A">归母股权内在价值 (1,560M 摊薄股)</text>
+<rect x="354" y="517" width="200.7" height="18" rx="3" fill="#0F172A" opacity="0.88"/>
+<text x="560.7" y="530" font-size="10.4" font-weight="700" fill="#0F172A">+$174.49B</text>
+<rect x="50" y="562" width="578" height="26" rx="4" fill="#FEF3C7"/>
+<text x="58" y="579" font-size="10.5" font-weight="700" fill="#B45309">对比：Q3 报表净债 $25.83B → 期后备考净债 $35.23B (1.50×) → 真实经济净债 $39.66B (1.69×)</text>
+<rect x="656" y="98" width="548" height="116" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-opacity="0.35"/>
+<text x="670" y="122" font-size="12.0" font-weight="700" fill="#B91C1C">法证专项 ①｜Rhythm $10.65B 收购交割概率与 2027H1 时点敏感性 [E]</text>
+<text x="670" y="146" font-size="10.1" fill="#0F172A">• 基准假设 T0 全额交割 (100% 概率)：$111.86/股（48% 溢价致单笔 NPV 折损 -$3.76）。</text>
+<text x="670" y="168" font-size="10.1" fill="#0F172A">• 若计入 2027H1 (0.35年) 现金折现时点：$112.04；90%/75% 交割概率：$112.11 / $112.49。</text>
+<text x="670" y="190" font-size="10.1" fill="#0F172A">• 交易流产回退独立基线 (0% 概率)：$114.41/股 —— 任何交割情景下仍远低于 $174.40。</text>
+<rect x="656" y="226" width="548" height="116" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-opacity="0.35"/>
+<text x="670" y="250" font-size="12.0" font-weight="700" fill="#B45309">法证专项 ②｜红皇后外购税 vs 股权桥应付款去重边界 (+$1.64/股上限)</text>
+<text x="670" y="274" font-size="10.1" fill="#0F172A">• 股权桥扣减并购或有对价 ($606M) + 附注20 合作应付 ($1,952M) = $2,558M ($1.64/股)。</text>
+<text x="670" y="296" font-size="10.1" fill="#0F172A">• 即使假定上述应付款与 7.0% 稳态红皇后外购税 100% 重叠并全额加回，估值上限仅升至 $113.50。</text>
+<text x="670" y="318" font-size="10.1" fill="#0F172A">• 重叠上界 +$1.64/股（1.5%）不影响核心判断，杜绝“既扣表内应付又扣永续补血”的口径质疑。</text>
+<rect x="656" y="354" width="548" height="116" rx="8" fill="#DBEAFE" stroke="#1D4ED8" stroke-opacity="0.35"/>
+<text x="670" y="378" font-size="12.0" font-weight="700" fill="#1D4ED8">法证专项 ③｜表外 $31.48B 潜在里程碑池 + 12/22 Volrustomig 终止</text>
+<text x="670" y="402" font-size="10.1" fill="#0F172A">• FY25 20-F Note 30：表外潜在研发里程碑 $10.18B + 销售里程碑 $21.30B = $31.48B。</text>
+<text x="670" y="424" font-size="10.1" fill="#0F172A">• 9M26 外购无形资产 $3.86B (+35.8%/占收8.2%)，融资前净现金流 $4.30B 未覆盖股息 $4.96B。</text>
+<text x="670" y="446" font-size="10.1" fill="#0F172A">• 12/22 全面终止预期 &gt;$5B 双抗 volrustomig；第一三共 Enhertu/Datroway 税前净利 50:50 平分。</text>
+<rect x="656" y="482" width="548" height="116" rx="8" fill="#CCFBF1" stroke="#0F766E" stroke-opacity="0.35"/>
+<text x="670" y="506" font-size="12.0" font-weight="700" fill="#0F766E">法证专项 ④｜NYSE 1:1 普通股换板与 FY26E 严苛双轨 OE 核验</text>
+<text x="670" y="530" font-size="10.1" fill="#0F172A">• 2026-02-02 由 Nasdaq 2:1 ADS 换板为 NYSE 1:1 普通股（1,560M 摊薄股，市值 $272.1B）。</text>
+<text x="670" y="552" font-size="10.1" fill="#0F172A">• 轨道 B 严苛 OE (含7%补血+利息)：$9.78B ($6.27/股)，P/OE 27.8×、收益率 3.59% (&lt;美债5.02%)。</text>
+<text x="670" y="574" font-size="10.1" fill="#0F172A">• 轨道 A 温和 OE (不扣小并购)：$13.05B ($8.37/股)，P/OE 20.8×、收益率 4.80%（仍低于美债）。</text>
+  <text x="40" y="626" font-size="10.2" fill="#64748B">来源：AZN FY2025 20-F、Q3 2026 6-K、10/05 Summit / 12/15 Rhythm / 12/22 Volrustomig 6-K与全周期 DCF 估值模型测算 | 基准日 2026-12-23</text>
+</svg>

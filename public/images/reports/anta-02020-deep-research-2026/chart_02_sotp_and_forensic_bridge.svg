@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 560" width="1180" height="560" font-family="'PingFang SC', 'Helvetica Neue', 'Arial', sans-serif">
+  <rect width="1180" height="560" fill="#FAFBFD"/>
+  <rect x="0" y="0" width="1180" height="66" fill="#0F2942"/>
+  <text x="26" y="29" fill="#FFFFFF" font-size="18" font-weight="700">安踏体育 (02020.HK)：六层归母 SOTP 价值拆分与资产负债表法证净桥</text>
+  <text x="26" y="51" fill="#B8CCE0" font-size="11.5">左侧：三并表引擎 + 超额净现金 + Amer/PUMA 归母每股拆解 | 右侧：剔除少数现金、CB 面值与期后 PUMA 现金流出核查</text>
+  <text x="1156" y="29" fill="#93C5FD" font-size="11.5" text-anchor="end" font-weight="700">02020.HK: HK$79.80 | 基准 IV: HK$91.79</text>
+  <text x="1156" y="49" fill="#B8CCE0" font-size="10" text-anchor="end">研究基准日 2026-12-25 · B=十亿 · MoS=1-P/V</text>
+  <rect x="20" y="82" width="560" height="456" rx="8" fill="#FFFFFF" stroke="#DCE4EE"/>
+<text x="36" y="108" fill="#0F2942" font-size="14" font-weight="700">一、六层归母价值 SOTP 拆解 (基准 HK$91.79/股)</text>
+<text x="36" y="126" fill="#6E7F91" font-size="10.5">归母总股权 ¥218.71B (动态归母 owner=77.46%)；杠杆 OE 验算 HK$90.93</text>
+<text x="205" y="170" fill="#0F2942" font-size="10.5" font-weight="700" text-anchor="end">① ANTA 主品牌 (98%归母)</text>
+<rect x="215" y="156" width="171.0" height="21" rx="3" fill="#1E6BB8" opacity="0.9"/>
+<text x="394.0" y="171" fill="#1E6BB8" font-size="10.2" font-weight="700">HK$24.55 · ¥58.51B (26.8%)</text>
+<text x="205" y="218" fill="#0F2942" font-size="10.5" font-weight="700" text-anchor="end">② FILA 中国 (92%归母)</text>
+<rect x="215" y="204" width="159.5" height="21" rx="3" fill="#0284C7" opacity="0.9"/>
+<text x="382.5" y="219" fill="#0284C7" font-size="10.2" font-weight="700">HK$22.91 · ¥54.59B (25.0%)</text>
+<text x="205" y="266" fill="#0F2942" font-size="10.5" font-weight="700" text-anchor="end">③ 其他品牌 (54.5%归母)</text>
+<rect x="215" y="252" width="133.6" height="21" rx="3" fill="#138A72" opacity="0.9"/>
+<text x="356.6" y="267" fill="#138A72" font-size="10.2" font-weight="700">HK$19.18 · ¥45.71B (20.9%)</text>
+<text x="205" y="314" fill="#0F2942" font-size="10.5" font-weight="500" text-anchor="end">④ 交易派息后归母超额净现金</text>
+<rect x="215" y="300" width="62.9" height="21" rx="3" fill="#64748B" opacity="0.9"/>
+<text x="285.9" y="315" fill="#64748B" font-size="10.2" font-weight="700">HK$9.03 · ¥21.52B (9.8%)</text>
+<text x="205" y="362" fill="#0F2942" font-size="10.5" font-weight="500" text-anchor="end">⑤ Amer Sports 37.63% (75折)</text>
+<rect x="215" y="348" width="98.2" height="21" rx="3" fill="#6D28D9" opacity="0.9"/>
+<text x="321.2" y="363" fill="#6D28D9" font-size="10.2" font-weight="700">HK$14.09 · ¥33.58B (15.4%)</text>
+<text x="205" y="410" fill="#0F2942" font-size="10.5" font-weight="500" text-anchor="end">⑥ PUMA SE 29.06% (85折)</text>
+<rect x="215" y="396" width="14.0" height="21" rx="3" fill="#D97706" opacity="0.9"/>
+<text x="237.0" y="411" fill="#D97706" font-size="10.2" font-weight="700">HK$2.02 · ¥4.81B (2.2%)</text>
+<rect x="36" y="454" width="528" height="68" rx="6" fill="#F1F5F9" stroke="#DCE4EE"/>
+<text x="50" y="476" fill="#0F2942" font-size="11.5" font-weight="700">非并表双口径验算：市价折价法 vs 穿透盈利内生法几乎完全一致</text>
+<text x="50" y="495" fill="#4A5A6A" font-size="10">• Amer Sports: 75折 ¥33.58B vs 18×穿透内生 ¥34.54B；PUMA: 85折 ¥4.81B vs 修复内生 ¥3.89B。</text>
+<text x="50" y="512" fill="#C83737" font-size="10" font-weight="700">• PUMA 浮亏审计：10/07 成本 ¥11.31B (€35) → 12/25 市价 ¥5.66B (€18.44)，浮亏 -50.0%。</text>
+<rect x="598" y="82" width="562" height="456" rx="8" fill="#FFFFFF" stroke="#DCE4EE"/>
+<text x="614" y="108" fill="#0F2942" font-size="14" font-weight="700">二、严苛法证股权桥 (26H1 资产负债表滚存 178 天至 12/25)</text>
+<text x="614" y="126" fill="#6E7F91" font-size="10.5">剔除质押存款与少数股东现金，按现汇全扣 2029 可转债，期后扣息与 PUMA 现金</text>
+<text x="882" y="162" fill="#4A5A6A" font-size="9.8" text-anchor="end">非受限现金及定存 (剔除 ¥0.29B 质押)</text>
+<rect x="890" y="150" width="148.6" height="16" rx="2.5" fill="#138A72" opacity="0.88"/>
+<text x="1044.6" y="162" fill="#138A72" font-size="9.8" font-weight="700">+62.31B</text>
+<text x="882" y="198" fill="#4A5A6A" font-size="9.8" text-anchor="end">其他金融投资分层折价 (债100%/永续90%/股50%)</text>
+<rect x="890" y="186" width="10.1" height="16" rx="2.5" fill="#138A72" opacity="0.88"/>
+<text x="906.1" y="198" fill="#138A72" font-size="9.8" font-weight="700">+4.23B</text>
+<text x="882" y="234" fill="#4A5A6A" font-size="9.8" text-anchor="end">扣：3% 最低经营周转现金</text>
+<rect x="890" y="222" width="6.2" height="16" rx="2.5" fill="#C83737" opacity="0.88"/>
+<text x="902.2" y="234" fill="#C83737" font-size="9.8" font-weight="700">-2.61B</text>
+<text x="882" y="270" fill="#4A5A6A" font-size="9.8" text-anchor="end">扣：其他品牌账面现金少数股东 45% 归属</text>
+<rect x="890" y="258" width="10.6" height="16" rx="2.5" fill="#C83737" opacity="0.88"/>
+<text x="906.6" y="270" fill="#C83737" font-size="9.8" font-weight="700">-4.46B</text>
+<text x="882" y="306" fill="#4A5A6A" font-size="9.8" text-anchor="end">扣：境内超额现金 5% 汇出预提税摩擦</text>
+<rect x="890" y="294" width="2.5" height="16" rx="2.5" fill="#C83737" opacity="0.88"/>
+<text x="898.5" y="306" fill="#C83737" font-size="9.8" font-weight="700">-1.05B</text>
+<text x="882" y="342" fill="#4A5A6A" font-size="9.8" text-anchor="end">扣：银行借款 + 融资性票据</text>
+<rect x="890" y="330" width="30.6" height="16" rx="2.5" fill="#C83737" opacity="0.88"/>
+<text x="926.6" y="342" fill="#C83737" font-size="9.8" font-weight="700">-12.85B</text>
+<text x="882" y="378" fill="#4A5A6A" font-size="9.8" text-anchor="end">扣：2029 零息可转债 €1.5B 面值 (27年底可回售)</text>
+<rect x="890" y="366" width="25.5" height="16" rx="2.5" fill="#C83737" opacity="0.88"/>
+<text x="921.5" y="378" fill="#C83737" font-size="9.8" font-weight="700">-10.69B</text>
+<text x="882" y="414" fill="#4A5A6A" font-size="9.8" text-anchor="end">扣：期后 09/22 已付中期股息 + 10/07 PUMA 交割</text>
+<rect x="890" y="402" width="35.6" height="16" rx="2.5" fill="#991B1B" opacity="0.88"/>
+<text x="931.6" y="414" fill="#991B1B" font-size="9.8" font-weight="700">-14.94B</text>
+<rect x="614" y="446" width="530" height="76" rx="6" fill="#FFFBEB" stroke="#D97706"/>
+<text x="628" y="467" fill="#0F2942" font-size="11" font-weight="700">四大法证护栏（防估值虚高）</text>
+<text x="628" y="485" fill="#4A5A6A" font-size="9.8">1. IFRS 16 现金租金还原：门店 ROU 折旧 ¥4.73B ≈ 实付租金 ¥4.70B，不加回 ROU 且移除 ¥7.85B 租债。</text>
+<text x="628" y="501" fill="#4A5A6A" font-size="9.8">2. 少数股东永久扣减 22.54%：若误用 2025 静态归母 85.7%，估值会虚高 +HK$7.09/股至 HK$98.88。</text>
+<text x="628" y="517" fill="#4A5A6A" font-size="9.8">3. 现价剥离非核心资产 ¥59.9B 后，市场仅给并表主业 10.8× FY26E 归母 NOPAT。</text>
+</svg>

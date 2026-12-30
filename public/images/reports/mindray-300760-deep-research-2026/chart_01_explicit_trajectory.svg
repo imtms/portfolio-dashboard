@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 650" width="1240" height="650" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1240" height="650" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1208" height="618" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="50" font-size="19" font-weight="700" fill="#0F172A">图 1｜迈瑞医疗本部十年显性营收、海外占比、利润率与 FCFF 轨迹</text>
+  <text x="40" y="72" font-size="12" fill="#64748B">双实体穿透剥离惠泰与 ¥0.44B/年非现金 PPA 摊销，还原迈瑞本部 29.5%→31.0% 核心盈利轨与高现金转化底盘</text>
+  <line x1="40" y1="84" x2="1200" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="36" y="98" width="578" height="502" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="52" y="124" font-size="13.8" font-weight="700" fill="#0F172A">左：迈瑞本部 2027–2036E 四产线营收轨 (¥B 十亿，CAGR +6.82%)</text>
+<text x="52" y="142" font-size="11" fill="#64748B">剔除惠泰独立核算；本部营收由 ¥31.9B 增至 ¥61.7B，海外占比由 55.4% 升至 61.0%</text>
+<line x1="84" y1="496.0" x2="594" y2="496.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="76" y="500.0" font-size="10.2" fill="#64748B" text-anchor="end">¥0B</text>
+<line x1="84" y1="430.8" x2="594" y2="430.8" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="76" y="434.8" font-size="10.2" fill="#64748B" text-anchor="end">¥14B</text>
+<line x1="84" y1="365.6" x2="594" y2="365.6" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="76" y="369.6" font-size="10.2" fill="#64748B" text-anchor="end">¥28B</text>
+<line x1="84" y1="300.4" x2="594" y2="300.4" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="76" y="304.4" font-size="10.2" fill="#64748B" text-anchor="end">¥42B</text>
+<line x1="84" y1="235.2" x2="594" y2="235.2" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="76" y="239.2" font-size="10.2" fill="#64748B" text-anchor="end">¥56B</text>
+<line x1="84" y1="170.0" x2="594" y2="170.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="76" y="174.0" font-size="10.2" fill="#64748B" text-anchor="end">¥70B</text>
+<rect x="93.5" y="427.3" width="32" height="68.7" fill="#1D4ED8" opacity="0.88"/>
+<rect x="93.5" y="379.0" width="32" height="48.3" fill="#0F766E" opacity="0.88"/>
+<rect x="93.5" y="351.3" width="32" height="27.7" fill="#6D28D9" opacity="0.88"/>
+<rect x="93.5" y="333.3" width="32" height="17.9" fill="#B45309" opacity="0.88"/>
+<text x="109.5" y="327.3" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="middle">34.9</text>
+<text x="109.5" y="513" font-size="10.2" fill="#334155" text-anchor="middle">27E</text>
+<rect x="144.5" y="419.6" width="32" height="76.4" fill="#1D4ED8" opacity="0.88"/>
+<rect x="144.5" y="368.3" width="32" height="51.2" fill="#0F766E" opacity="0.88"/>
+<rect x="144.5" y="338.4" width="32" height="30.0" fill="#6D28D9" opacity="0.88"/>
+<rect x="144.5" y="317.9" width="32" height="20.5" fill="#B45309" opacity="0.88"/>
+<text x="160.5" y="311.9" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="middle">38.2</text>
+<text x="160.5" y="513" font-size="10.2" fill="#334155" text-anchor="middle">28E</text>
+<rect x="195.5" y="411.7" width="32" height="84.3" fill="#1D4ED8" opacity="0.88"/>
+<rect x="195.5" y="357.4" width="32" height="54.3" fill="#0F766E" opacity="0.88"/>
+<rect x="195.5" y="325.2" width="32" height="32.2" fill="#6D28D9" opacity="0.88"/>
+<rect x="195.5" y="302.1" width="32" height="23.1" fill="#B45309" opacity="0.88"/>
+<text x="211.5" y="296.1" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="middle">41.6</text>
+<text x="211.5" y="513" font-size="10.2" fill="#334155" text-anchor="middle">29E</text>
+<rect x="246.5" y="403.9" width="32" height="92.1" fill="#1D4ED8" opacity="0.88"/>
+<rect x="246.5" y="346.6" width="32" height="57.3" fill="#0F766E" opacity="0.88"/>
+<rect x="246.5" y="312.1" width="32" height="34.5" fill="#6D28D9" opacity="0.88"/>
+<rect x="246.5" y="286.5" width="32" height="25.6" fill="#B45309" opacity="0.88"/>
+<text x="262.5" y="280.5" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="middle">45.0</text>
+<text x="262.5" y="513" font-size="10.2" fill="#334155" text-anchor="middle">30E</text>
+<rect x="297.5" y="396.4" width="32" height="99.6" fill="#1D4ED8" opacity="0.88"/>
+<rect x="297.5" y="336.2" width="32" height="60.2" fill="#0F766E" opacity="0.88"/>
+<rect x="297.5" y="299.6" width="32" height="36.6" fill="#6D28D9" opacity="0.88"/>
+<rect x="297.5" y="271.5" width="32" height="28.1" fill="#B45309" opacity="0.88"/>
+<text x="313.5" y="265.5" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="middle">48.2</text>
+<text x="313.5" y="513" font-size="10.2" fill="#334155" text-anchor="middle">31E</text>
+<rect x="348.5" y="389.2" width="32" height="106.8" fill="#1D4ED8" opacity="0.88"/>
+<rect x="348.5" y="326.2" width="32" height="63.0" fill="#0F766E" opacity="0.88"/>
+<rect x="348.5" y="287.5" width="32" height="38.7" fill="#6D28D9" opacity="0.88"/>
+<rect x="348.5" y="256.9" width="32" height="30.5" fill="#B45309" opacity="0.88"/>
+<text x="364.5" y="250.9" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="middle">51.3</text>
+<text x="364.5" y="513" font-size="10.2" fill="#334155" text-anchor="middle">32E</text>
+<rect x="399.5" y="382.3" width="32" height="113.7" fill="#1D4ED8" opacity="0.88"/>
+<rect x="399.5" y="316.7" width="32" height="65.6" fill="#0F766E" opacity="0.88"/>
+<rect x="399.5" y="276.0" width="32" height="40.7" fill="#6D28D9" opacity="0.88"/>
+<rect x="399.5" y="243.3" width="32" height="32.8" fill="#B45309" opacity="0.88"/>
+<text x="415.5" y="237.3" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="middle">54.3</text>
+<text x="415.5" y="513" font-size="10.2" fill="#334155" text-anchor="middle">33E</text>
+<rect x="450.5" y="376.1" width="32" height="119.9" fill="#1D4ED8" opacity="0.88"/>
+<rect x="450.5" y="308.0" width="32" height="68.0" fill="#0F766E" opacity="0.88"/>
+<rect x="450.5" y="265.5" width="32" height="42.5" fill="#6D28D9" opacity="0.88"/>
+<rect x="450.5" y="230.7" width="32" height="34.8" fill="#B45309" opacity="0.88"/>
+<text x="466.5" y="224.7" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="middle">57.0</text>
+<text x="466.5" y="513" font-size="10.2" fill="#334155" text-anchor="middle">34E</text>
+<rect x="501.5" y="370.3" width="32" height="125.7" fill="#1D4ED8" opacity="0.88"/>
+<rect x="501.5" y="300.0" width="32" height="70.3" fill="#0F766E" opacity="0.88"/>
+<rect x="501.5" y="255.9" width="32" height="44.2" fill="#6D28D9" opacity="0.88"/>
+<rect x="501.5" y="219.1" width="32" height="36.7" fill="#B45309" opacity="0.88"/>
+<text x="517.5" y="213.1" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="middle">59.5</text>
+<text x="517.5" y="513" font-size="10.2" fill="#334155" text-anchor="middle">35E</text>
+<rect x="552.5" y="365.0" width="32" height="131.0" fill="#1D4ED8" opacity="0.88"/>
+<rect x="552.5" y="292.8" width="32" height="72.3" fill="#0F766E" opacity="0.88"/>
+<rect x="552.5" y="247.1" width="32" height="45.7" fill="#6D28D9" opacity="0.88"/>
+<rect x="552.5" y="208.6" width="32" height="38.5" fill="#B45309" opacity="0.88"/>
+<text x="568.5" y="202.6" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="middle">61.7</text>
+<text x="568.5" y="513" font-size="10.2" fill="#334155" text-anchor="middle">36E</text>
+<rect x="84" y="534" width="11" height="11" rx="2" fill="#1D4ED8"/>
+<text x="100" y="544" font-size="10.5" fill="#334155">体外诊断 IVD (境内外)</text>
+<rect x="324" y="534" width="11" height="11" rx="2" fill="#0F766E"/>
+<text x="340" y="544" font-size="10.5" fill="#334155">生命信息与支持 PMLS</text>
+<rect x="84" y="558" width="11" height="11" rx="2" fill="#6D28D9"/>
+<text x="100" y="568" font-size="10.5" fill="#334155">医学影像 MIS</text>
+<rect x="324" y="558" width="11" height="11" rx="2" fill="#B45309"/>
+<text x="340" y="568" font-size="10.5" fill="#334155">本部自有新兴 (微创/动物，不含惠泰)</text>
+<rect x="626" y="98" width="578" height="502" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="642" y="124" font-size="13.8" font-weight="700" fill="#0F172A">右：本部 FCFF、资本开支与核心 EBIT 率 / 海外占比轨</text>
+<text x="642" y="142" font-size="11" fill="#64748B">稳态核心 EBIT 率 31.0%（较 2023 峰值 34.6% 留足 -3.6pp 集采与欧美本地化缓冲）</text>
+<line x1="672" y1="496.0" x2="1158" y2="496.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="665" y="500.0" font-size="10.2" fill="#64748B" text-anchor="end">¥0B</text>
+<line x1="672" y1="414.5" x2="1158" y2="414.5" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="665" y="418.5" font-size="10.2" fill="#64748B" text-anchor="end">¥10B</text>
+<line x1="672" y1="333.0" x2="1158" y2="333.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="665" y="337.0" font-size="10.2" fill="#64748B" text-anchor="end">¥20B</text>
+<line x1="672" y1="251.5" x2="1158" y2="251.5" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="665" y="255.5" font-size="10.2" fill="#64748B" text-anchor="end">¥30B</text>
+<line x1="672" y1="170.0" x2="1158" y2="170.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="665" y="174.0" font-size="10.2" fill="#64748B" text-anchor="end">¥40B</text>
+<text x="1165" y="500.0" font-size="10.2" fill="#0F766E">0%</text>
+<text x="1165" y="424.8" font-size="10.2" fill="#0F766E">15%</text>
+<text x="1165" y="349.5" font-size="10.2" fill="#0F766E">30%</text>
+<text x="1165" y="274.3" font-size="10.2" fill="#0F766E">45%</text>
+<text x="1165" y="199.1" font-size="10.2" fill="#0F766E">60%</text>
+<rect x="679.3" y="432.2" width="16" height="63.8" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="697.3" y="478.9" width="16" height="17.1" rx="2" fill="#B45309" opacity="0.85"/>
+<text x="687.3" y="428.2" font-size="8.6" font-weight="700" fill="#0F766E" text-anchor="middle">7.8</text>
+<text x="705.3" y="474.9" font-size="8.4" font-weight="700" fill="#B45309" text-anchor="middle">2.1</text>
+<text x="696.3" y="513" font-size="10.2" fill="#334155" text-anchor="middle">27E</text>
+<rect x="727.9" y="425.1" width="16" height="70.9" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="745.9" y="477.3" width="16" height="18.7" rx="2" fill="#B45309" opacity="0.85"/>
+<text x="735.9" y="421.1" font-size="8.6" font-weight="700" fill="#0F766E" text-anchor="middle">8.7</text>
+<text x="744.9" y="513" font-size="10.2" fill="#334155" text-anchor="middle">28E</text>
+<rect x="776.5" y="417.1" width="16" height="78.9" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="794.5" y="476.0" width="16" height="20.0" rx="2" fill="#B45309" opacity="0.85"/>
+<text x="784.5" y="413.1" font-size="8.6" font-weight="700" fill="#0F766E" text-anchor="middle">9.7</text>
+<text x="793.5" y="513" font-size="10.2" fill="#334155" text-anchor="middle">29E</text>
+<rect x="825.1" y="409.7" width="16" height="86.3" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="843.1" y="474.4" width="16" height="21.6" rx="2" fill="#B45309" opacity="0.85"/>
+<text x="833.1" y="405.7" font-size="8.6" font-weight="700" fill="#0F766E" text-anchor="middle">10.6</text>
+<text x="842.1" y="513" font-size="10.2" fill="#334155" text-anchor="middle">30E</text>
+<rect x="873.7" y="402.3" width="16" height="93.7" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="891.7" y="473.2" width="16" height="22.8" rx="2" fill="#B45309" opacity="0.85"/>
+<text x="881.7" y="398.3" font-size="8.6" font-weight="700" fill="#0F766E" text-anchor="middle">11.5</text>
+<text x="899.7" y="469.2" font-size="8.4" font-weight="700" fill="#B45309" text-anchor="middle">2.8</text>
+<text x="890.7" y="513" font-size="10.2" fill="#334155" text-anchor="middle">31E</text>
+<rect x="922.3" y="394.7" width="16" height="101.3" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="940.3" y="471.7" width="16" height="24.3" rx="2" fill="#B45309" opacity="0.85"/>
+<text x="930.3" y="390.7" font-size="8.6" font-weight="700" fill="#0F766E" text-anchor="middle">12.4</text>
+<text x="939.3" y="513" font-size="10.2" fill="#334155" text-anchor="middle">32E</text>
+<rect x="970.9" y="387.5" width="16" height="108.5" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="988.9" y="470.8" width="16" height="25.2" rx="2" fill="#B45309" opacity="0.85"/>
+<text x="978.9" y="383.5" font-size="8.6" font-weight="700" fill="#0F766E" text-anchor="middle">13.3</text>
+<text x="987.9" y="513" font-size="10.2" fill="#334155" text-anchor="middle">33E</text>
+<rect x="1019.5" y="381.7" width="16" height="114.3" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="1037.5" y="469.5" width="16" height="26.5" rx="2" fill="#B45309" opacity="0.85"/>
+<text x="1027.5" y="377.7" font-size="8.6" font-weight="700" fill="#0F766E" text-anchor="middle">14.0</text>
+<text x="1036.5" y="513" font-size="10.2" fill="#334155" text-anchor="middle">34E</text>
+<rect x="1068.1" y="375.2" width="16" height="120.8" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="1086.1" y="468.9" width="16" height="27.1" rx="2" fill="#B45309" opacity="0.85"/>
+<text x="1076.1" y="371.2" font-size="8.6" font-weight="700" fill="#0F766E" text-anchor="middle">14.8</text>
+<text x="1085.1" y="513" font-size="10.2" fill="#334155" text-anchor="middle">35E</text>
+<rect x="1116.7" y="370.3" width="16" height="125.7" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="1134.7" y="467.8" width="16" height="28.2" rx="2" fill="#B45309" opacity="0.85"/>
+<text x="1124.7" y="366.3" font-size="8.6" font-weight="700" fill="#0F766E" text-anchor="middle">15.4</text>
+<text x="1142.7" y="463.8" font-size="8.4" font-weight="700" fill="#B45309" text-anchor="middle">3.5</text>
+<text x="1133.7" y="513" font-size="10.2" fill="#334155" text-anchor="middle">36E</text>
+<polyline points="696.3,218.1 744.9,213.1 793.5,208.6 842.1,204.6 890.7,201.6 939.3,198.6 987.9,195.6 1036.5,193.6 1085.1,191.6 1133.7,190.1" fill="none" stroke="#6D28D9" stroke-width="2.4"/>
+<polyline points="696.3,348.0 744.9,346.4 793.5,344.8 842.1,343.7 890.7,342.8 939.3,341.7 987.9,341.0 1036.5,340.9 1085.1,340.8 1133.7,340.7" fill="none" stroke="#1D4ED8" stroke-width="2.2" stroke-dasharray="5,3"/>
+<circle cx="696.3" cy="218.1" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<text x="696.3" y="210.1" font-size="9.4" font-weight="700" fill="#6D28D9" text-anchor="middle">55.4%</text>
+<circle cx="744.9" cy="213.1" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="793.5" cy="208.6" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="842.1" cy="204.6" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="890.7" cy="201.6" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<text x="890.7" y="193.6" font-size="9.4" font-weight="700" fill="#6D28D9" text-anchor="middle">58.7%</text>
+<circle cx="939.3" cy="198.6" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="987.9" cy="195.6" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="1036.5" cy="193.6" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="1085.1" cy="191.6" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="1133.7" cy="190.1" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<text x="1133.7" y="182.1" font-size="9.4" font-weight="700" fill="#6D28D9" text-anchor="middle">61.0%</text>
+<circle cx="696.3" cy="348.0" r="2.8" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.8"/>
+<text x="696.3" y="340.0" font-size="9.2" font-weight="700" fill="#1D4ED8" text-anchor="middle">29.5%</text>
+<circle cx="744.9" cy="346.4" r="2.8" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.8"/>
+<circle cx="793.5" cy="344.8" r="2.8" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.8"/>
+<circle cx="842.1" cy="343.7" r="2.8" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.8"/>
+<circle cx="890.7" cy="342.8" r="2.8" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.8"/>
+<circle cx="939.3" cy="341.7" r="2.8" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.8"/>
+<text x="939.3" y="333.7" font-size="9.2" font-weight="700" fill="#1D4ED8" text-anchor="middle">30.8%</text>
+<circle cx="987.9" cy="341.0" r="2.8" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.8"/>
+<circle cx="1036.5" cy="340.9" r="2.8" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.8"/>
+<circle cx="1085.1" cy="340.8" r="2.8" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.8"/>
+<circle cx="1133.7" cy="340.7" r="2.8" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.8"/>
+<text x="1119.7" y="330.7" font-size="9.2" font-weight="700" fill="#1D4ED8" text-anchor="middle">31.0%</text>
+<rect x="672" y="534" width="11" height="11" rx="2" fill="#0F766E"/>
+<text x="687" y="544" font-size="10.3" fill="#334155">本部 FCFF (¥7.8B → ¥15.4B，左轴)</text>
+<rect x="912" y="534" width="11" height="11" rx="2" fill="#B45309"/>
+<text x="927" y="544" font-size="10.3" fill="#334155">本部 CapEx (¥2.1B → ¥3.5B，左轴)</text>
+<line x1="672" y1="563" x2="690" y2="563" stroke="#6D28D9" stroke-width="2.4"/>
+<text x="695" y="567" font-size="10.3" fill="#6D28D9">本部海外占比 (55.4% → 61.0%，右轴)</text>
+<line x1="912" y1="563" x2="930" y2="563" stroke="#1D4ED8" stroke-width="2.2" stroke-dasharray="4,2"/>
+<text x="935" y="567" font-size="10.3" fill="#1D4ED8">本部核心 EBIT 率 (29.5% → 31.0%)</text>
+  <text x="40" y="626" font-size="10.2" fill="#64748B">来源：迈瑞医疗/惠泰医疗 2025 年报及 2026 三季报与全周期 DCF 估值模型测算（统一 B = 十亿人民币）| 原锚定日 2026-12-11</text>
+</svg>

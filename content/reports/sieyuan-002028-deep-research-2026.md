@@ -407,3 +407,23 @@ tags:
 | **江苏思源新能源增资公告** | `2026-08-05` | [szse 原件](https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-08-05/d93db8c4-6467-4522-9328-ae5e18329eeb.PDF) | 已核对原件 | 核验以 `4.0 亿` 自有资金增资扩建超容产能，标的 2025 经审计营收 `987.86 万`/净亏 `-2,684.98 万`，26H1 营收 `1,414.87 万`/净亏 `-780.64 万` |
 | **2026 年第一次临时股东会决议** | `2026-12-01` | [szse 原件](https://disc.static.szse.cn/disc/disk03/finalpage/2026-12-01/75eb8b2d-301f-4ff6-a6ff-be6c0ef39b7f.PDF) | 已核对原件 | 核验 2026 年中期利润分配方案高票通过（中小股东赞成率 `99.9859%`），交叉核实 `2026-12-18` 除权分红 `1.574 亿` 与 `787,337,474` 法定总股本 |
 | **2016–2024 历史序列 & 全球同业** | `2017–2026` | 公开年报及同业业绩稿 | 公开披露交叉核验 | 历史十年长周期复盘及日立能源、GE Vernova、国内同业数据取自公开财报摘要；2026Q3 未披露分产品/分地区收入明细，模型 9M26 分部结构基于 26H1 与 Q3 业绩会口径拆分，须待 2026 年报审计后复核 |
+
+---
+
+## 量化模型与财务可视化图表
+
+### 图 1：思源电气（002028.SZ）十年显式周期营收、利润率与 FCFF 轨迹
+
+![图 1｜思源电气（002028.SZ）十年显式周期营收、利润率与 FCFF 轨迹](/images/reports/sieyuan-002028-deep-research-2026/chart_01_ten_year_revenue_margin_fcff.svg)
+
+### 图 2：思源电气五引擎归母 SOTP、东芝 30% 永久 NCI 与统一稀释股本法证桥
+
+![图 2｜思源电气五引擎归母 SOTP、东芝 30% 永久 NCI 与统一稀释股本法证桥](/images/reports/sieyuan-002028-deep-research-2026/chart_02_sotp_and_forensic_equity_bridge.svg)
+
+### 图 3：思源电气情景、统一标尺、东芝 NCI 敏感性与五大红队压测
+
+![图 3｜思源电气情景、统一标尺、东芝 NCI 敏感性与五大红队压测](/images/reports/sieyuan-002028-deep-research-2026/chart_03_scenarios_ruler_and_redteam.svg)
+
+### 图 4：思源电气终值经济核查（56.1%）与纯 A 股双轨 10 年 IRR 买价阶梯
+
+![图 4｜思源电气终值经济核查（56.1%）与纯 A 股双轨 10 年 IRR 买价阶梯](/images/reports/sieyuan-002028-deep-research-2026/chart_04_tv_audit_and_irr_buyzone.svg)

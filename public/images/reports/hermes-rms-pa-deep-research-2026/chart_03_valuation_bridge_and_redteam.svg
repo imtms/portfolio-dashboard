@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif; }
+      .title { font-size: 17.5px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 11.5px; fill: #475569; }
+      .sec { font-size: 13px; font-weight: 700; fill: #1e293b; }
+      .lbl { font-size: 10.5px; fill: #334155; }
+      .lbl-b { font-size: 10.5px; font-weight: 700; fill: #0f172a; }
+      .val { font-size: 10px; font-weight: 700; fill: #0f172a; }
+      .muted { font-size: 9.5px; fill: #64748b; }
+      .grid { stroke: #e2e8f0; stroke-width: 1; }
+      .axis { stroke: #94a3b8; stroke-width: 1.2; }
+    </style>
+  </defs>
+  <rect width="960" height="480" fill="#ffffff" rx="10" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="26" y="33" class="title">图 3：爱马仕估值归因瀑布桥（线性外推 €1,425 → 法证严尺 €1,079）与五大红队压测</text>
+  <text x="26" y="52" class="subtitle">即使较历史高点腰斩至 €1,209，在 9.0% 同口径严尺下仍溢价 +12%（五大红队压测全部低于现价）</text>
+
+<text x="28" y="84" class="sec">A. 归因桥：线性外推 → 原件法证精算 (€/股)</text>
+<line x1="56" y1="397.0" x2="466" y2="397.0" class="grid"/>
+<text x="50" y="400.0" text-anchor="end" class="muted">€0</text>
+<line x1="56" y1="323.2" x2="466" y2="323.2" class="grid"/>
+<text x="50" y="326.2" text-anchor="end" class="muted">€400</text>
+<line x1="56" y1="249.5" x2="466" y2="249.5" class="grid"/>
+<text x="50" y="252.5" text-anchor="end" class="muted">€800</text>
+<line x1="56" y1="175.8" x2="466" y2="175.8" class="grid"/>
+<text x="50" y="178.8" text-anchor="end" class="muted">€1200</text>
+<line x1="56" y1="102.0" x2="466" y2="102.0" class="grid"/>
+<text x="50" y="105.0" text-anchor="end" class="muted">€1600</text>
+<line x1="56" y1="174.1" x2="466" y2="174.1" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="464" y="169.1" text-anchor="end" font-size="9.5" font-weight="700" fill="#dc2626">现价 €1209</text>
+<rect x="74.0" y="134.3" width="46" height="262.7" fill="#64748b" rx="3"/>
+<text x="97.0" y="128.3" text-anchor="middle" class="val">€1425</text>
+<text x="97.0" y="412" text-anchor="middle" class="muted">线性外推</text>
+<text x="97.0" y="425" text-anchor="middle" class="muted">8.5%高增速</text>
+<rect x="156.0" y="134.3" width="46" height="34.9" fill="#f97316" rx="3"/>
+<text x="179.0" y="128.3" text-anchor="middle" font-size="9.2" font-weight="700" fill="#f97316">-189</text>
+<text x="179.0" y="412" text-anchor="middle" class="muted">① 六引擎</text>
+<text x="179.0" y="425" text-anchor="middle" class="muted">双低谷6.9%</text>
+<rect x="238.0" y="169.2" width="46" height="6.1" fill="#f97316" rx="3"/>
+<text x="261.0" y="163.2" text-anchor="middle" font-size="9.2" font-weight="700" fill="#f97316">-33</text>
+<text x="261.0" y="412" text-anchor="middle" class="muted">② 0.67%抽成</text>
+<text x="261.0" y="425" text-anchor="middle" class="muted">+FX/并购摩擦</text>
+<rect x="320.0" y="175.3" width="46" height="5.6" fill="#f97316" rx="3"/>
+<text x="343.0" y="169.3" text-anchor="middle" font-size="9.2" font-weight="700" fill="#f97316">-30</text>
+<text x="343.0" y="412" text-anchor="middle" class="muted">③ 15%滞留</text>
+<text x="343.0" y="425" text-anchor="middle" class="muted">现金折价桥</text>
+<rect x="402.0" y="198.0" width="46" height="199.0" fill="#c2410c" rx="3"/>
+<text x="425.0" y="192.0" text-anchor="middle" class="val">€1079</text>
+<text x="425.0" y="412" text-anchor="middle" class="muted">④ WACC提严</text>
+<text x="425.0" y="425" text-anchor="middle" class="muted">基准 €1,079</text>
+<line x1="56" y1="397" x2="466" y2="397" class="axis"/>
+<text x="510" y="84" class="sec">B. 五大红队极限压测与多标尺对照 (€/股)</text>
+<rect x="775.2" y="98" width="7.7" height="321" fill="#dcfce7" opacity="0.85"/>
+<text x="779.1" y="433" text-anchor="middle" font-size="8.5" font-weight="700" fill="#15803d">深度折价带</text>
+<line x1="832.2" y1="98" x2="832.2" y2="419" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4,3"/>
+<text x="832.2" y="95" text-anchor="middle" font-size="9" font-weight="700" fill="#dc2626">现价 €1209</text>
+<text x="654" y="117.0" text-anchor="end" class="lbl">乐观 Bull (8.5%)</text>
+<rect x="660" y="106.0" width="214.4" height="15" fill="#10b981" rx="2.5" opacity="0.9"/>
+<text x="879.4" y="117.0" class="val">€1505</text>
+<text x="654" y="145.63636363636363" text-anchor="end" class="lbl">欧筛标尺 (8.5%, g 3%)</text>
+<rect x="660" y="134.63636363636363" width="166.9" height="15" fill="#0ea5e9" rx="2.5" opacity="0.9"/>
+<text x="831.9" y="145.63636363636363" class="val">€1172</text>
+<text x="654" y="174.27272727272728" text-anchor="end" class="lbl">基准精算 (EUR 9.0%, g 3%)</text>
+<rect x="660" y="163.27272727272728" width="153.7" height="15" fill="#c2410c" rx="2.5" opacity="0.9"/>
+<text x="818.7" y="174.27272727272728" class="val">€1079</text>
+<text x="654" y="202.9090909090909" text-anchor="end" class="lbl">LVMH 同尺 (9.0%, g 2.5%)</text>
+<rect x="660" y="191.9090909090909" width="148.0" height="15" fill="#1e3a8a" rx="2.5" opacity="0.9"/>
+<text x="813.0" y="202.9090909090909" class="val">€1039</text>
+<text x="654" y="231.54545454545456" text-anchor="end" class="lbl">全球严尺 (9.5%, g 2.5%)</text>
+<rect x="660" y="220.54545454545456" width="137.9" height="15" fill="#6366f1" rx="2.5" opacity="0.9"/>
+<text x="802.9" y="231.54545454545456" class="val">€968</text>
+<text x="654" y="260.1818181818182" text-anchor="end" class="lbl">RT4: 现金打6折+g 2%</text>
+<rect x="660" y="249.1818181818182" width="138.3" height="15" fill="#f59e0b" rx="2.5" opacity="0.9"/>
+<text x="803.3" y="260.1818181818182" class="val">€971</text>
+<text x="654" y="288.8181818181818" text-anchor="end" class="lbl">RT2: 34.5%法税+关税</text>
+<rect x="660" y="277.8181818181818" width="135.5" height="15" fill="#f97316" rx="2.5" opacity="0.9"/>
+<text x="800.5" y="288.8181818181818" class="val">€951</text>
+<text x="654" y="317.4545454545455" text-anchor="end" class="lbl">RT3: 皮具减速-400bp</text>
+<rect x="660" y="306.4545454545455" width="128.5" height="15" fill="#ea580c" rx="2.5" opacity="0.9"/>
+<text x="793.5" y="317.4545454545455" class="val">€902</text>
+<text x="654" y="346.0909090909091" text-anchor="end" class="lbl">RT5: 10%尺+8% CapEx</text>
+<rect x="660" y="335.0909090909091" width="124.9" height="15" fill="#ef4444" rx="2.5" opacity="0.9"/>
+<text x="789.9" y="346.0909090909091" class="val">€877</text>
+<text x="654" y="374.72727272727275" text-anchor="end" class="lbl">零增长 Y10 平坦终值</text>
+<rect x="660" y="363.72727272727275" width="121.6" height="15" fill="#64748b" rx="2.5" opacity="0.9"/>
+<text x="786.6" y="374.72727272727275" class="val">€854</text>
+<text x="654" y="403.3636363636364" text-anchor="end" class="lbl">RT1: 非皮具失速+中国收缩</text>
+<rect x="660" y="392.3636363636364" width="116.3" height="15" fill="#dc2626" rx="2.5" opacity="0.9"/>
+<text x="781.3" y="403.3636363636364" class="val">€817</text>
+<rect x="26" y="440" width="908" height="28" fill="#f8fafc" rx="6" stroke="#e2e8f0"/>
+<text x="40" y="458" class="lbl">红队结论：5/5 压测全部低于现价（€817–€971），现价隐含 8.32% EUR WACC 与 +8.58% 十年增速，耐心等 €970–€1,080 入观察带。</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 490" width="960" height="490">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif; }
+      .title { font-size: 17.5px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 11.5px; fill: #475569; }
+      .sec { font-size: 13px; font-weight: 700; fill: #1e293b; }
+      .lbl { font-size: 10.5px; fill: #334155; }
+      .lbl-b { font-size: 10.5px; font-weight: 700; fill: #0f172a; }
+      .val { font-size: 10px; font-weight: 700; fill: #0f172a; }
+      .muted { font-size: 9.5px; fill: #64748b; }
+      .grid { stroke: #e2e8f0; stroke-width: 1; }
+      .axis { stroke: #94a3b8; stroke-width: 1.2; }
+    </style>
+  </defs>
+  <rect width="960" height="490" fill="#ffffff" rx="10" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="26" y="33" class="title">图 2：主基准 S2（EUR 9.5%）11 品牌 SOTP 拆解（€306.36）与四大原件法证体检</text>
+  <text x="26" y="52" class="subtitle">LV 单品牌独占 50.3% 经营 EV（€161.6/股），叠加丝芙兰与宝格丽托底；但 Dior/二线与 Tiffany 降档叠接班治理折价压低总值</text>
+
+<text x="28" y="84" class="sec">A. 主基准 S2 品牌级归母 EV + 股权桥（€/股）</text>
+<line x1="218" y1="98" x2="218" y2="448" class="axis"/>
+<text x="210" y="120" text-anchor="end" class="lbl">Louis Vuitton 核心现金牛</text>
+<rect x="218.0" y="108" width="100.2" height="20" fill="#1e3a8a" rx="3" opacity="0.9"/>
+<text x="324.2" y="122" class="val">€+161.63 <tspan class="muted" font-weight="400">(50.3% EV)</tspan></text>
+<text x="210" y="164" text-anchor="end" class="lbl">Dior + Loro Piana + 二线</text>
+<rect x="218.0" y="152" width="37.1" height="20" fill="#3b82f6" rx="3" opacity="0.9"/>
+<text x="261.1" y="166" class="val">€+59.91 <tspan class="muted" font-weight="400">(18.7% EV)</tspan></text>
+<text x="210" y="208" text-anchor="end" class="lbl">精品零售/丝芙兰 (SR, 95%)</text>
+<rect x="218.0" y="196" width="25.5" height="20" fill="#0d9488" rx="3" opacity="0.9"/>
+<text x="249.5" y="210" class="val">€+41.11 <tspan class="muted" font-weight="400">(12.8% EV)</tspan></text>
+<text x="210" y="252" text-anchor="end" class="lbl">腕表珠宝 (Bulgari/Tiffany)</text>
+<rect x="218.0" y="240" width="22.1" height="20" fill="#2563eb" rx="3" opacity="0.9"/>
+<text x="246.1" y="254" class="val">€+35.65 <tspan class="muted" font-weight="400">(11.1% EV)</tspan></text>
+<text x="210" y="296" text-anchor="end" class="lbl">酒水 (W&amp;S 69%) + 香化 (96%)</text>
+<rect x="218.0" y="284" width="19.3" height="20" fill="#7c3aed" rx="3" opacity="0.9"/>
+<text x="243.3" y="298" class="val">€+31.13 <tspan class="muted" font-weight="400">(9.7% EV)</tspan></text>
+<text x="210" y="340" text-anchor="end" class="lbl">其他/总部与抵销 (100%)</text>
+<rect x="212.9" y="328" width="5.1" height="20" fill="#94a3b8" rx="3" opacity="0.9"/>
+<text x="224.0" y="342" class="val">€-8.24 <tspan class="muted" font-weight="400">(-2.6% EV)</tspan></text>
+<text x="210" y="384" text-anchor="end" class="lbl">严苛净股权桥 (26H1→12/29)</text>
+<rect x="208.8" y="372" width="9.2" height="20" fill="#dc2626" rx="3" opacity="0.9"/>
+<text x="224.0" y="386" class="val">€-14.83 <tspan class="muted" font-weight="400">(含-€5.6中期息)</tspan></text>
+<text x="210" y="428" text-anchor="end" class="lbl-b">主基准 S2 归母内在价值</text>
+<rect x="218.0" y="416" width="189.9" height="20" fill="#047857" rx="3" opacity="0.9"/>
+<text x="413.9" y="430" class="val">€+306.36 <tspan class="muted" font-weight="400">(加权 €293.03)</tspan></text>
+<text x="520" y="84" class="sec">B. 四大原件法证“挤水与验真”核心发现</text>
+<rect x="520" y="98" width="414" height="86" fill="#fef2f2" stroke="#dc2626" stroke-width="1" rx="6"/>
+<text x="532" y="117" font-size="11" font-weight="700" fill="#dc2626">1. 筛股器 FCF 虚高 +€3.0B（漏扣 IFRS 16 租约本金）</text>
+<text x="532" y="135" font-size="9.5" fill="#1e293b">• FY25 筛股器 FCF €15.1B (8.2%) vs 审计 Operating FCF €11.33B (6.1%)</text>
+<text x="532" y="151" font-size="9.5" fill="#1e293b">• 实付固定租约本息 €3.52B ≈ ROU 折旧+租息 €3.70B（偏差 4.8%）</text>
+<text x="532" y="167" font-size="9.5" fill="#1e293b">• 严守现金租金法：不加回 ROU 折旧，也不在股权桥重复扣 €16.3B 租债</text>
+<rect x="520" y="194" width="414" height="86" fill="#fffbeb" stroke="#d97706" stroke-width="1" rx="6"/>
+<text x="532" y="213" font-size="11" font-weight="700" fill="#d97706">2. 财报利润掺杂非经营炒股浮盈 + 外汇套保隐藏项</text>
+<text x="532" y="231" font-size="9.5" fill="#1e293b">• 流动 AFS (€5.40B, 成本 €3.32B) 含 €2.08B 未实现股票/基金浮盈</text>
+<text x="532" y="247" font-size="9.5" fill="#1e293b">• Note 26：AFS 公允价值变动直接计入净利（FY25 +€835M / 26H1 +€447M）</text>
+<text x="532" y="263" font-size="9.5" fill="#1e293b">• IFRS 18 (2027) 将商业外汇套保成本 (-€278M/yr) 上移营业利润，已提前扣除</text>
+<rect x="520" y="290" width="414" height="86" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1" rx="6"/>
+<text x="532" y="309" font-size="11" font-weight="700" fill="#7c3aed">3. €6.42B 少数股东看跌期权（Diageo 34% MH）精准对账</text>
+<text x="532" y="327" font-size="9.5" fill="#1e293b">• Note 21：Diageo 持轩尼诗 34% 可按 80% 公允价回售 + Loro Piana 6% + ME JV</text>
+<text x="532" y="343" font-size="9.5" fill="#1e293b">• 11 品牌动态归母 95.85%（精准对齐 H1 持续经营归母 95.76%）</text>
+<text x="532" y="359" font-size="9.5" fill="#1e293b">• 先期剥离 €6.87B 少数股东 EV，匹配 €6.91B 非DFS Put+NCI</text>
+<rect x="520" y="386" width="414" height="86" fill="#ecfdf5" stroke="#047857" stroke-width="1" rx="6"/>
+<text x="532" y="405" font-size="11" font-weight="700" fill="#047857">4. €17.3B 黄金地段物业与葡萄园构筑“不重复加计”的物理底板</text>
+<text x="532" y="423" font-size="9.5" fill="#1e293b">• Note 6 净值：土地 €8.33B + 建筑 €5.60B + 葡萄园 €3.05B + 投资物业 €0.34B</text>
+<text x="532" y="439" font-size="9.5" fill="#1e293b">• 香榭丽舍/蒙田大道/第五大道自有旗舰降低租金并支撑 AA-/2.9% 低息债</text>
+<text x="532" y="455" font-size="9.5" fill="#1e293b">• 严守零重复计数原则：不在 EV 上额外叠加，仅作为信用与下行硬底板</text>
+</svg>

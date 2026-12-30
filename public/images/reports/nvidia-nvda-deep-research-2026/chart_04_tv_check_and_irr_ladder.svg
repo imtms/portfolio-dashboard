@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 580" width="1180" height="580" font-family="'PingFang SC', 'Helvetica Neue', 'Arial', sans-serif">
+  <rect width="1180" height="580" fill="#FAFBFD"/>
+  <rect x="0" y="0" width="1180" height="66" fill="#0F2942"/>
+  <text x="26" y="29" fill="#FFFFFF" font-size="18" font-weight="700">英伟达 (NVDA)：终值经济学检验与 10Y 股东持有 IRR / 买价阶梯</text>
+  <text x="26" y="51" fill="#B8CCE0" font-size="11.5">左侧：44.8% 终值占比、TV 压力测试与三率辨析 | 右侧：统一口径 10Y IRR 与治理折价区间</text>
+  <text x="1156" y="29" fill="#93C5FD" font-size="11.5" text-anchor="end" font-weight="700">NVDA: $119.56 | 基准 IV: $132.18</text>
+  <text x="1156" y="49" fill="#B8CCE0" font-size="10" text-anchor="end">研究基准日 2026-12-17 · B=十亿 · MoS=1-P/V</text>
+  <rect x="20" y="82" width="545" height="476" rx="8" fill="#FFFFFF" stroke="#DCE4EE"/>
+<text x="36" y="108" fill="#0F2942" font-size="14" font-weight="700">一、终值经济学体检 (TV% / 零增长终值 / 隐含 WACC)</text>
+<text x="36" y="126" fill="#6E7F91" font-size="10.5">终值仅占 EV 44.8% (12 大龙头中偏低)，显性十年现金流贡献高达 55.2%</text>
+<rect x="40" y="152" width="278.2" height="38" rx="4" fill="#1E6BB8"/>
+<rect x="318.2" y="152" width="225.8" height="38" rx="4" fill="#D97706"/>
+<text x="179.1" y="175" fill="#FFF" font-size="11.2" font-weight="700" text-anchor="middle">10Y+残期显性现值 55.2% ($1730B)</text>
+<text x="431.1" y="175" fill="#FFF" font-size="11.2" font-weight="700" text-anchor="middle">终值 TV 44.8%</text>
+<rect x="40" y="212" width="161" height="92" rx="6" fill="#F1F5F9" stroke="#0F2942"/>
+<text x="120.5" y="234" fill="#4A5A6A" font-size="9.5" font-weight="700" text-anchor="middle">基准 IV (11.5% / g=3.0%)</text>
+<text x="120.5" y="267" fill="#0F2942" font-size="19" font-weight="700" text-anchor="middle">$132.18</text>
+<text x="120.5" y="290" fill="#4A5A6A" font-size="9.8" text-anchor="middle">g=2.5% 标尺 $129.59</text>
+<rect x="211" y="212" width="161" height="92" rx="6" fill="#EFF6FF" stroke="#1E6BB8"/>
+<text x="291.5" y="234" fill="#4A5A6A" font-size="9.5" font-weight="700" text-anchor="middle">终值下调 -20% 检验</text>
+<text x="291.5" y="267" fill="#1E6BB8" font-size="19" font-weight="700" text-anchor="middle">$120.56</text>
+<text x="291.5" y="290" fill="#4A5A6A" font-size="9.8" text-anchor="middle">仍高于现价 +0.8%</text>
+<rect x="382" y="212" width="161" height="92" rx="6" fill="#ECFDF5" stroke="#138A72"/>
+<text x="462.5" y="234" fill="#4A5A6A" font-size="9.5" font-weight="700" text-anchor="middle">Y10 零增长永续替换</text>
+<text x="462.5" y="267" fill="#138A72" font-size="19" font-weight="700" text-anchor="middle">$117.54</text>
+<text x="462.5" y="290" fill="#4A5A6A" font-size="9.8" text-anchor="middle">较现价 -1.7%</text>
+<rect x="40" y="324" width="504" height="104" rx="6" fill="#FFFBEB" stroke="#D97706"/>
+<text x="54" y="346" fill="#0F2942" font-size="11.5" font-weight="700">严守概念边界：反向 DCF 隐含 WACC vs 10Y 股东持有 IRR</text>
+<text x="54" y="368" fill="#4A5A6A" font-size="10.2">• 反向 DCF 隐含 WACC = <tspan fill="#1E6BB8" font-weight="700">12.43%</tspan>（无杠杆永续折现反解，纯主业口径更高）。</text>
+<text x="54" y="388" fill="#4A5A6A" font-size="10.2">• 10Y 现实持有 IRR (18×退出, 50%派息, 10%税) = <tspan fill="#138A72" font-weight="700">14.21%</tspan>（理性全分配 16.25%）。</text>
+<text x="54" y="408" fill="#4A5A6A" font-size="10.2">• 原因：高显性现金流 + 18× 退出倍数高于终值隐含倍数 (8.59× EV/EBIT)，推升 10Y 持有回报。</text>
+<rect x="40" y="446" width="504" height="92" rx="6" fill="#ECFDF5" stroke="#138A72"/>
+<text x="54" y="468" fill="#0F2942" font-size="11.5" font-weight="700">长期价值严苛治理折价区间 (NVDA 2026-12-17)</text>
+<text x="54" y="490" fill="#138A72" font-size="12.2" font-weight="700">25%–30% 严苛安全边际带：$92.52 – $99.13 (标准 20% MoS 为 $105.74)</text>
+<text x="54" y="511" fill="#4A5A6A" font-size="10">• 现价 $119.56 赔率已明显优于 AVGO/KLAC/LRCX，但因 ICFR 缺陷+联邦调查暂不重仓。</text>
+<text x="54" y="528" fill="#4A5A6A" font-size="10">• 双重触发路径：等股价落入 $92–$99 极端安全边际，或等 2027H1 治理与罚款出清。</text>
+<rect x="583" y="82" width="577" height="476" rx="8" fill="#FFFFFF" stroke="#DCE4EE"/>
+<text x="599" y="108" fill="#0F2942" font-size="14" font-weight="700">二、现价 $119.56 对应 10Y 持有 IRR 与目标买价阶梯</text>
+<text x="599" y="126" fill="#6E7F91" font-size="10.5">模型测算 (18×退出, 10% 股息税)；同时对比隐含 WACC 与核心 OE 收益率</text>
+<line x1="954.6" y1="150" x2="954.6" y2="334" stroke="#D97706" stroke-width="1.5" stroke-dasharray="4,4"/>
+<text x="954.6" y="348" fill="#D97706" font-size="9.2" font-weight="700" text-anchor="middle">10%</text>
+<line x1="980.7" y1="150" x2="980.7" y2="334" stroke="#C83737" stroke-width="1.5" stroke-dasharray="4,4"/>
+<text x="980.7" y="348" fill="#C83737" font-size="9.2" font-weight="700" text-anchor="middle">12%门槛</text>
+<text x="814" y="175" fill="#4A5A6A" font-size="9.8" text-anchor="end">纯硬件核心 OE 收益率 (FY27E 静态)</text>
+<rect x="824" y="162" width="93.1" height="20" rx="3" fill="#64748B"/>
+<text x="925.1" y="176" fill="#64748B" font-size="10.2" font-weight="700">7.13%</text>
+<text x="814" y="219" fill="#4A5A6A" font-size="9.8" text-anchor="end">反向 DCF 隐含 WACC (基准永续口径)</text>
+<rect x="824" y="206" width="162.3" height="20" rx="3" fill="#1E6BB8"/>
+<text x="994.3" y="220" fill="#1E6BB8" font-size="10.2" font-weight="700">12.43%</text>
+<text x="814" y="263" fill="#4A5A6A" font-size="9.8" text-anchor="end">10Y 持有 IRR · 现实 50% 派息 (18×)</text>
+<rect x="824" y="250" width="185.5" height="20" rx="3" fill="#138A72"/>
+<text x="1017.5" y="264" fill="#138A72" font-size="10.2" font-weight="700">14.21%</text>
+<text x="814" y="307" fill="#4A5A6A" font-size="9.8" text-anchor="end">10Y 持有 IRR · 理性 FCF 全分配 (18×)</text>
+<rect x="824" y="294" width="212.2" height="20" rx="3" fill="#6D28D9"/>
+<text x="1044.2" y="308" fill="#6D28D9" font-size="10.2" font-weight="700">16.25%</text>
+<rect x="599" y="376" width="545" height="164" rx="6" fill="#F8FAFC" stroke="#DCE4EE"/>
+<text x="615" y="398" fill="#0F2942" font-size="11.5" font-weight="700">NVDA 买价阶梯对照表 (10Y 现实派息 18× 退出 vs DCF 安全边际)</text>
+<text x="615" y="421" fill="#6E7F91" font-size="9.6" font-weight="700">纪律档位 / 回报目标</text>
+<text x="820" y="421" fill="#6E7F91" font-size="9.6" font-weight="700">对应买价 (USD)</text>
+<text x="945" y="421" fill="#6E7F91" font-size="9.6" font-weight="700">相对基准 $132.18 MoS</text>
+<text x="1070" y="421" fill="#6E7F91" font-size="9.6" font-weight="700">定位</text>
+<text x="615" y="448" fill="#0F2942" font-size="10" font-weight="500">10.0% 10Y 现实持有 IRR</text>
+<text x="820" y="448" fill="#64748B" font-size="10.2" font-weight="700">$167.42</text>
+<text x="945" y="448" fill="#4A5A6A" font-size="10">-26.7%</text>
+<text x="1070" y="448" fill="#64748B" font-size="9.8" font-weight="700">溢价区间</text>
+<text x="615" y="472" fill="#0F2942" font-size="10" font-weight="500">12.0% 10Y 现实持有 IRR</text>
+<text x="820" y="472" fill="#1E6BB8" font-size="10.2" font-weight="700">$142.30</text>
+<text x="945" y="472" fill="#4A5A6A" font-size="10">-7.7%</text>
+<text x="1070" y="472" fill="#1E6BB8" font-size="9.8" font-weight="700">微溢价</text>
+<text x="615" y="496" fill="#0F2942" font-size="10" font-weight="700">15.0% 10Y 现实持有 IRR</text>
+<text x="820" y="496" fill="#138A72" font-size="10.2" font-weight="700">$112.49</text>
+<text x="945" y="496" fill="#4A5A6A" font-size="10">+14.9%</text>
+<text x="1070" y="496" fill="#138A72" font-size="9.8" font-weight="700">标准观察区</text>
+<text x="615" y="520" fill="#0F2942" font-size="10" font-weight="700">25%–30% 严苛治理折价区间</text>
+<text x="820" y="520" fill="#C83737" font-size="10.2" font-weight="700">$92.5–$99.1</text>
+<text x="945" y="520" fill="#4A5A6A" font-size="10">+25.0% ~ +30.0%</text>
+<text x="1070" y="520" fill="#C83737" font-size="9.8" font-weight="700">核心安全边际区</text>
+</svg>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 650" width="1240" height="650" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1240" height="650" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1208" height="618" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="50" font-size="19" font-weight="700" fill="#0F172A">图 3｜药明康德多情景估值、全系列统一标尺与刚性海外 CapEx 红队压测</text>
+  <text x="40" y="72" font-size="12" fill="#64748B">统一 9.5% 基准 ¥140.89 (MoS -9.0%)，刚性海外 CapEx 在美客 -15%~-60% 冲击下产生 -¥1.01 至 -¥4.13/股额外拖累</text>
+  <line x1="40" y1="84" x2="1200" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="36" y="98" width="592" height="502" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="52" y="124" font-size="13.8" font-weight="700" fill="#0F172A">左：估值情景、无地缘锚与统一标尺 (9.5%/10.0%) vs ¥153.50</text>
+<text x="52" y="142" font-size="11" fill="#64748B">11 月移出 1260H 后反弹将地缘折价压缩至 -15.6%（模型应折价 -22.5%），现价处于负 MoS</text>
+<rect x="378.3" y="164" width="7.8" height="368" fill="#15803D" opacity="0.16"/>
+<line x1="431.0" y1="162" x2="431.0" y2="536" stroke="#0F172A" stroke-width="1.8" stroke-dasharray="5,3"/>
+<text x="431.0" y="158" font-size="10.4" font-weight="700" fill="#0F172A" text-anchor="middle">A 股现价 ¥153.50</text>
+<text x="254" y="186" font-size="10.8" fill="#0F172A" text-anchor="end">乐观情景 (地缘脱敏+超级十年, 9.0%)</text>
+<rect x="262" y="173" width="239.3" height="19" rx="3" fill="#15803D" opacity="0.88"/>
+<text x="507.3" y="186" font-size="10.2" font-weight="700" fill="#15803D">¥217.39 (+29.4%)</text>
+<text x="254" y="232" font-size="10.8" fill="#0F172A" text-anchor="end">无地缘“瑞士药明”参照锚 (9.0%)</text>
+<rect x="262" y="219" width="200.1" height="19" rx="3" fill="#0284C7" opacity="0.88"/>
+<text x="468.1" y="232" font-size="10.2" font-weight="700" fill="#0284C7">¥181.79 (+15.6%)</text>
+<text x="254" y="278" font-size="10.8" fill="#0F172A" text-anchor="end">XDC/VC 宽松折价 (15%/30%)</text>
+<rect x="262" y="265" width="156.0" height="19" rx="3" fill="#0D9488" opacity="0.88"/>
+<text x="424.0" y="278" font-size="10.2" font-weight="700" fill="#0D9488">¥141.72 (-8.3%)</text>
+<text x="254" y="324" font-size="10.8" fill="#0F172A" text-anchor="end">12/21 现实基准 = 全系列 9.5% 尺</text>
+<rect x="262" y="311" width="155.1" height="19" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="423.1" y="324" font-size="10.2" font-weight="700" fill="#1D4ED8">¥140.89 (-9.0%)</text>
+<text x="254" y="370" font-size="10.8" fill="#0F172A" text-anchor="end">XDC/VC 严苛折价 (35%/70%)</text>
+<rect x="262" y="357" width="154.2" height="19" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="422.2" y="370" font-size="10.2" font-weight="700" fill="#0F766E">¥140.06 (-9.6%)</text>
+<text x="254" y="416" font-size="10.8" fill="#0F172A" text-anchor="end">三情景概率加权 (30%悲/50%基/20%乐)</text>
+<rect x="262" y="403" width="145.6" height="19" rx="3" fill="#4F46E5" opacity="0.88"/>
+<text x="413.6" y="416" font-size="10.2" font-weight="700" fill="#4F46E5">¥132.23 (-16.1%)</text>
+<text x="254" y="462" font-size="10.8" fill="#0F172A" text-anchor="end">严苛地缘统一尺 (WACC 10.0%)</text>
+<rect x="262" y="449" width="145.6" height="19" rx="3" fill="#6D28D9" opacity="0.88"/>
+<text x="413.6" y="462" font-size="10.2" font-weight="700" fill="#6D28D9">¥132.23 (-16.1%)</text>
+<text x="254" y="508" font-size="10.8" fill="#0F172A" text-anchor="end">悲观情景 (OMB 路径二硬脱钩, 10.0%)</text>
+<rect x="262" y="495" width="67.2" height="19" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="335.2" y="508" font-size="10.2" font-weight="700" fill="#B91C1C">¥61.03 (-151.5%)</text>
+<rect x="50" y="558" width="564" height="28" rx="4" fill="#CCFBF1"/>
+<text x="58" y="576" font-size="10.4" font-weight="700" fill="#0F766E">绿色阴影 = 9.5% 基准 20%–25% 核心折价区间 (A 股 ¥105.7–¥112.7 / H 股 HK$123.6–HK$131.8)</text>
+<rect x="644" y="98" width="560" height="502" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="660" y="124" font-size="13.8" font-weight="700" fill="#0F172A">右：红队压测套件 (RT1–RT5) 与海外刚性 CapEx 双击测算</text>
+<text x="660" y="142" font-size="11" fill="#64748B">五维专项压力测试（含海外刚性 CapEx 冲击）：5/5 均低于 ¥153.50</text>
+<line x1="1078.7" y1="162" x2="1078.7" y2="378" stroke="#0F172A" stroke-width="1.6" stroke-dasharray="5,3"/>
+<text x="1078.7" y="158" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="middle">¥153.50</text>
+<text x="854" y="186" font-size="10.8" fill="#0F172A" text-anchor="end">RT1: 美客 -30% + 刚性海外 CapEx</text>
+<rect x="862" y="173" width="159.6" height="19" rx="3" fill="#991B1B" opacity="0.86"/>
+<text x="1027.6" y="186" font-size="10.2" font-weight="700" fill="#991B1B">¥113.02 (-26.4%)</text>
+<text x="854" y="228" font-size="10.8" fill="#0F172A" text-anchor="end">RT2: 美客 -60% + 刚性海外 CapEx</text>
+<rect x="862" y="215" width="119.4" height="19" rx="3" fill="#991B1B" opacity="0.86"/>
+<text x="987.4" y="228" font-size="10.2" font-weight="700" fill="#991B1B">¥84.61 (-44.9%)</text>
+<text x="854" y="270" font-size="10.8" fill="#0F172A" text-anchor="end">RT3: CXO 过剩 EBIT 率 -400bp</text>
+<rect x="862" y="257" width="177.6" height="19" rx="3" fill="#B91C1C" opacity="0.86"/>
+<text x="1045.6" y="270" font-size="10.2" font-weight="700" fill="#B91C1C">¥125.82 (-18.0%)</text>
+<text x="854" y="312" font-size="10.8" fill="#0F172A" text-anchor="end">RT4: 10.0% 严尺 + XDC/VC 70%折</text>
+<rect x="862" y="299" width="184.9" height="19" rx="3" fill="#B91C1C" opacity="0.86"/>
+<text x="1052.9" y="312" font-size="10.2" font-weight="700" fill="#B91C1C">¥130.98 (-14.7%)</text>
+<text x="854" y="354" font-size="10.8" fill="#0F172A" text-anchor="end">RT5: 零增长 Y10 终值</text>
+<rect x="862" y="341" width="172.0" height="19" rx="3" fill="#B91C1C" opacity="0.86"/>
+<text x="1040.0" y="354" font-size="10.2" font-weight="700" fill="#B91C1C">¥121.82 (-20.6%)</text>
+<rect x="658" y="398" width="532" height="186" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="670" y="420" font-size="12" font-weight="700" fill="#0F172A">2026-12-30 刚性海外 CapEx 纠偏：美国客户流失 vs 弹性假设 (CNY/股)</text>
+<text x="670" y="438" font-size="10.2" fill="#64748B">固定前 5 年已承诺海外在建 CapEx 绝对额不随美客下滑缩减，检验负杠杆额外拖累</text>
+<rect x="666" y="448" width="516" height="24" rx="3" fill="#E2E8F0"/>
+<text x="670" y="464" font-size="10.5" font-weight="700" fill="#0F172A">美国客户永久流失</text>
+<text x="844" y="464" font-size="10.5" font-weight="700" fill="#0F172A">弹性 CapEx</text>
+<text x="962" y="464" font-size="10.5" font-weight="700" fill="#0F172A">刚性海外 CapEx</text>
+<text x="1080" y="464" font-size="10.5" font-weight="700" fill="#0F172A">额外拖累/股</text>
+<text x="670" y="488" font-size="10.5" fill="#334155">-15% 美客 (-11.6% 总收)</text>
+<text x="844" y="488" font-size="10.5" fill="#1D4ED8">¥128.00</text>
+<text x="962" y="488" font-size="10.5" font-weight="700" fill="#B91C1C">¥126.99</text>
+<text x="1080" y="488" font-size="10.5" font-weight="700" fill="#991B1B">-1.01 元</text>
+<rect x="666" y="498" width="516" height="22" fill="#F8FAFC"/>
+<text x="670" y="512" font-size="10.5" fill="#334155">-30% 美客 (-23.1% 总收)</text>
+<text x="844" y="512" font-size="10.5" fill="#1D4ED8">¥115.05</text>
+<text x="962" y="512" font-size="10.5" font-weight="700" fill="#B91C1C">¥113.02</text>
+<text x="1080" y="512" font-size="10.5" font-weight="700" fill="#991B1B">-2.04 元</text>
+<text x="670" y="536" font-size="10.5" fill="#334155">-45% 美客 (-34.6% 总收)</text>
+<text x="844" y="536" font-size="10.5" fill="#1D4ED8">¥101.92</text>
+<text x="962" y="536" font-size="10.5" font-weight="700" fill="#B91C1C">¥98.84</text>
+<text x="1080" y="536" font-size="10.5" font-weight="700" fill="#991B1B">-3.07 元</text>
+<rect x="666" y="546" width="516" height="22" fill="#F8FAFC"/>
+<text x="670" y="560" font-size="10.5" fill="#334155">-60% 美客 (-46.2% 总收)</text>
+<text x="844" y="560" font-size="10.5" fill="#1D4ED8">¥88.74</text>
+<text x="962" y="560" font-size="10.5" font-weight="700" fill="#B91C1C">¥84.61</text>
+<text x="1080" y="560" font-size="10.5" font-weight="700" fill="#991B1B">-4.13 元</text>
+  <text x="40" y="626" font-size="10.2" fill="#64748B">来源：药明康德 2025 年报、2026 三季报、港交所 11 月股本报与全周期 DCF 估值模型（含刚性海外 CapEx 压测）（统一 B = 十亿人民币）| 原锚定日 2026-12-21</text>
+</svg>

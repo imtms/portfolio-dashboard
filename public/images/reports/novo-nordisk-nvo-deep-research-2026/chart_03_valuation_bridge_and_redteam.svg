@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 580" width="1180" height="580" font-family="'PingFang SC', 'Helvetica Neue', 'Arial', sans-serif">
+  <rect width="1180" height="580" fill="#FAFBFD"/>
+  <rect x="0" y="0" width="1180" height="64" fill="#0F2942"/>
+  <text x="26" y="29" fill="#FFFFFF" font-size="18" font-weight="700">诺和诺德 (NOVO_B / NVO)：初筛挤水归因瀑布、多标尺谱系与五大红队压力测试</text>
+  <text x="26" y="50" fill="#B8CCE0" font-size="11.5">左侧：12/28 自动化初筛 (411.6) 至原件法证基准 (237.8) 四步归因 | 右侧：九大标尺及 RT1-RT5 对照现价 DKK 281.40</text>
+  <text x="1156" y="29" fill="#93C5FD" font-size="11" text-anchor="end" font-weight="600">NOVO_B: DKK 281.40 | NVO: $40.55</text>
+  <text x="1156" y="48" fill="#B8CCE0" font-size="10" text-anchor="end">基准日 2026-12-29 · 长期价值一手原件法证模型</text>
+  <rect x="20" y="80" width="530" height="476" rx="8" fill="#FFFFFF" stroke="#DCE4EE"/>
+<text x="36" y="106" fill="#0F2942" font-size="14" font-weight="700">一、归因瀑布桥：为什么从初筛 DKK 411.6 挤水至 237.8？</text>
+<text x="36" y="124" fill="#6E7F91" font-size="10.5">总挤水 -42.2% (-DKK 173.8/股)：最大推手为剥离 340B 幻觉+嵌入 2027 IRA/2032 悬崖</text>
+<line x1="62" y1="452.0" x2="530" y2="452.0" stroke="#E7EDF4"/>
+<text x="54" y="456.0" fill="#6E7F91" font-size="10" text-anchor="end">0</text>
+<line x1="62" y1="386.8" x2="530" y2="386.8" stroke="#E7EDF4"/>
+<text x="54" y="390.8" fill="#6E7F91" font-size="10" text-anchor="end">100</text>
+<line x1="62" y1="321.6" x2="530" y2="321.6" stroke="#E7EDF4"/>
+<text x="54" y="325.6" fill="#6E7F91" font-size="10" text-anchor="end">200</text>
+<line x1="62" y1="256.3" x2="530" y2="256.3" stroke="#E7EDF4"/>
+<text x="54" y="260.3" fill="#6E7F91" font-size="10" text-anchor="end">300</text>
+<line x1="62" y1="191.1" x2="530" y2="191.1" stroke="#E7EDF4"/>
+<text x="54" y="195.1" fill="#6E7F91" font-size="10" text-anchor="end">400</text>
+<line x1="62" y1="268.5" x2="530" y2="268.5" stroke="#D97706" stroke-width="1.6" stroke-dasharray="5,4"/>
+<text x="526" y="262.5" fill="#D97706" font-size="10" font-weight="700" text-anchor="end">现价 DKK 281.40</text>
+<rect x="78.0" y="183.6" width="46" height="268.4" rx="3" fill="#64748B"/>
+<text x="101.0" y="177.6" fill="#64748B" font-size="10.5" font-weight="700" text-anchor="middle">411.6</text>
+<text x="101.0" y="468" fill="#4A5A6A" font-size="9.5" text-anchor="middle">12/28初筛</text>
+<text x="101.0" y="481" fill="#4A5A6A" font-size="9.5" text-anchor="middle">自动锚</text>
+<rect x="156.0" y="183.6" width="46" height="68.6" rx="3" fill="#C83737"/>
+<text x="179.0" y="177.6" fill="#C83737" font-size="10.5" font-weight="700" text-anchor="middle">-105.2</text>
+<text x="179.0" y="468" fill="#4A5A6A" font-size="9.5" text-anchor="middle">① 340B剥离</text>
+<text x="179.0" y="481" fill="#4A5A6A" font-size="9.5" text-anchor="middle">+IRA/悬崖</text>
+<rect x="234.0" y="252.1" width="46" height="5.4" rx="3" fill="#C83737"/>
+<text x="257.0" y="246.1" fill="#C83737" font-size="10.5" font-weight="700" text-anchor="middle">-8.3</text>
+<text x="257.0" y="468" fill="#4A5A6A" font-size="9.5" text-anchor="middle">② Q4税负</text>
+<text x="257.0" y="481" fill="#4A5A6A" font-size="9.5" text-anchor="middle">+返利回吐</text>
+<rect x="312.0" y="257.6" width="46" height="26.2" rx="3" fill="#C83737"/>
+<text x="335.0" y="251.6" fill="#C83737" font-size="10.5" font-weight="700" text-anchor="middle">-40.2</text>
+<text x="335.0" y="468" fill="#4A5A6A" font-size="9.5" text-anchor="middle">③ 5%红皇后</text>
+<text x="335.0" y="481" fill="#4A5A6A" font-size="9.5" text-anchor="middle">+常态重组</text>
+<rect x="390.0" y="283.8" width="46" height="13.1" rx="3" fill="#C83737"/>
+<text x="413.0" y="277.8" fill="#C83737" font-size="10.5" font-weight="700" text-anchor="middle">-20.1</text>
+<text x="413.0" y="468" fill="#4A5A6A" font-size="9.5" text-anchor="middle">④ 提严至</text>
+<text x="413.0" y="481" fill="#4A5A6A" font-size="9.5" text-anchor="middle">DKK 9.0%</text>
+<rect x="468.0" y="296.9" width="46" height="155.1" rx="3" fill="#1E6BB8"/>
+<text x="491.0" y="290.9" fill="#1E6BB8" font-size="10.5" font-weight="700" text-anchor="middle">237.77</text>
+<text x="491.0" y="468" fill="#4A5A6A" font-size="9.5" text-anchor="middle">长期价值法证</text>
+<text x="491.0" y="481" fill="#4A5A6A" font-size="9.5" text-anchor="middle">基准估值</text>
+<rect x="36" y="492" width="498" height="48" rx="6" fill="#FFFBEB" stroke="#D97706"/>
+<text x="48" y="512" fill="#0F2942" font-size="10.5" font-weight="700">反向 DCF 洞察：现价 DKK 281.40 隐含 DKK WACC 8.00% (USD 等价 9.99%)</text>
+<text x="48" y="530" fill="#4A5A6A" font-size="10">若按管理层忽略外购 BD 视角 (DKK 275.28, -2.2%) 现价已公允，但未为悬崖与红皇后留出折价。</text>
+<rect x="568" y="80" width="592" height="476" rx="8" fill="#FFFFFF" stroke="#DCE4EE"/>
+<text x="584" y="106" fill="#0F2942" font-size="14" font-weight="700">二、多标尺估值谱系与五大红队压测 (RT1–RT5 vs 现价 DKK 281.40)</text>
+<text x="584" y="124" fill="#6E7F91" font-size="10.5">五大红队全部跌破现价 (-42% ~ -78%)，长期价值 20-25% 安全安全边际带为 DKK 178–190 ($25.7–$27.4)</text>
+<rect x="896.9" y="140" width="5.7" height="388" fill="#DCFCE7" opacity="0.75"/>
+<text x="899.8" y="541" fill="#138A72" font-size="9" font-weight="700" text-anchor="middle">安全边际带 178-190</text>
+<line x1="946.2" y1="138" x2="946.2" y2="528" stroke="#C83737" stroke-width="1.8" stroke-dasharray="5,4"/>
+<text x="950.2" y="541" fill="#C83737" font-size="9.5" font-weight="700">现价 281.4</text>
+<text x="804" y="158.0" fill="#4A5A6A" font-size="9.8" font-weight="500" text-anchor="end">乐观情景 (口服+Glemway 爆发, 8.25%)</text>
+<rect x="812" y="147.0" width="236.7" height="16" rx="2.5" fill="#138A72" opacity="0.9"/>
+<text x="1054.7" y="159.0" fill="#138A72" font-size="9.8" font-weight="700">DKK 496.2 (+43.3%)</text>
+<text x="804" y="189.5" fill="#4A5A6A" font-size="9.8" font-weight="500" text-anchor="end">管理层视角对照 (忽略 BD=0%, 9.0%)</text>
+<rect x="812" y="178.5" width="131.3" height="16" rx="2.5" fill="#0284C7" opacity="0.9"/>
+<text x="949.3" y="190.5" fill="#0284C7" font-size="9.8" font-weight="700">DKK 275.3 (-2.2%)</text>
+<text x="804" y="221.0" fill="#4A5A6A" font-size="9.8" font-weight="500" text-anchor="end">医药同行标尺 (DKK 8.5% / g 2.0%)</text>
+<rect x="812" y="210.0" width="123.0" height="16" rx="2.5" fill="#2563EB" opacity="0.9"/>
+<text x="941.0" y="222.0" fill="#2563EB" font-size="9.8" font-weight="700">DKK 257.9 (-9.1%)</text>
+<text x="804" y="252.5" fill="#0F2942" font-size="9.8" font-weight="700" text-anchor="end">长期价值原件法证基准 (DKK 9.0% / g 2.0%)</text>
+<rect x="812" y="241.5" width="113.4" height="16" rx="2.5" fill="#0F2942" opacity="0.9"/>
+<text x="931.4" y="253.5" fill="#0F2942" font-size="9.8" font-weight="700">DKK 237.8 (-18.3%)</text>
+<text x="804" y="284.0" fill="#4A5A6A" font-size="9.8" font-weight="500" text-anchor="end">同源 10Y 杠杆 OE 验算 (Ke 9.30%)</text>
+<rect x="812" y="273.0" width="110.7" height="16" rx="2.5" fill="#475569" opacity="0.9"/>
+<text x="928.7" y="285.0" fill="#475569" font-size="9.8" font-weight="700">DKK 232.1 (-21.3%)</text>
+<text x="804" y="315.5" fill="#4A5A6A" font-size="9.8" font-weight="500" text-anchor="end">全系列全球统一严尺 (9.5% / g 2.0%)</text>
+<rect x="812" y="304.5" width="105.1" height="16" rx="2.5" fill="#64748B" opacity="0.9"/>
+<text x="923.1" y="316.5" fill="#64748B" font-size="9.8" font-weight="700">DKK 220.3 (-27.7%)</text>
+<text x="804" y="347.0" fill="#4A5A6A" font-size="9.8" font-weight="500" text-anchor="end">终值独立压力：Y10 零增长永续</text>
+<rect x="812" y="336.0" width="98.1" height="16" rx="2.5" fill="#94A3B8" opacity="0.9"/>
+<text x="916.1" y="348.0" fill="#94A3B8" font-size="9.8" font-weight="700">DKK 205.7 (-36.8%)</text>
+<text x="804" y="378.5" fill="#4A5A6A" font-size="9.8" font-weight="500" text-anchor="end">RT3: 司美悬崖加速 + 配制药分流</text>
+<rect x="812" y="367.5" width="94.8" height="16" rx="2.5" fill="#D97706" opacity="0.9"/>
+<text x="912.8" y="379.5" fill="#D97706" font-size="9.8" font-weight="700">DKK 198.7 (-41.6%)</text>
+<text x="804" y="410.0" fill="#4A5A6A" font-size="9.8" font-weight="500" text-anchor="end">RT5: 美药关税 + 美元贬值10% + 税25%</text>
+<rect x="812" y="399.0" width="94.4" height="16" rx="2.5" fill="#D97706" opacity="0.9"/>
+<text x="912.4" y="411.0" fill="#D97706" font-size="9.8" font-weight="700">DKK 198.0 (-42.1%)</text>
+<text x="804" y="441.5" fill="#4A5A6A" font-size="9.8" font-weight="500" text-anchor="end">RT1: 美国 IRA+MFN 恶性价格战 (-500bp)</text>
+<rect x="812" y="430.5" width="84.1" height="16" rx="2.5" fill="#C83737" opacity="0.9"/>
+<text x="902.1" y="442.5" fill="#C83737" font-size="9.8" font-weight="700">DKK 176.3 (-59.6%)</text>
+<text x="804" y="473.0" fill="#4A5A6A" font-size="9.8" font-weight="500" text-anchor="end">RT2: 礼来全线碾压 (Glemway 峰值腰斩)</text>
+<rect x="812" y="462.0" width="83.0" height="16" rx="2.5" fill="#C83737" opacity="0.9"/>
+<text x="901.0" y="474.0" fill="#C83737" font-size="9.8" font-weight="700">DKK 174.1 (-61.6%)</text>
+<text x="804" y="504.5" fill="#4A5A6A" font-size="9.8" font-weight="500" text-anchor="end">RT4: 产能过剩 + 红皇后税飙升至 9.0%</text>
+<rect x="812" y="493.5" width="75.4" height="16" rx="2.5" fill="#991B1B" opacity="0.9"/>
+<text x="893.4" y="505.5" fill="#991B1B" font-size="9.8" font-weight="700">DKK 158.1 (-78.0%)</text>
+</svg>

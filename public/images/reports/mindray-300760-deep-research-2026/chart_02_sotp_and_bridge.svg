@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 650" width="1240" height="650" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1240" height="650" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1208" height="618" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="50" font-size="19" font-weight="700" fill="#0F172A">图 2｜迈瑞医疗双实体穿透股权桥与关键引证审计核查</text>
+  <text x="40" y="72" font-size="12" fill="#64748B">彻底拆分迈瑞本部与惠泰医疗消除 PE 错配，同步标注 APT 27.94% / DiaSys NCI (-¥3.5亿) / 长投 80% 折价审计项</text>
+  <line x1="40" y1="84" x2="1200" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="36" y="98" width="606" height="502" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="52" y="124" font-size="13.8" font-weight="700" fill="#0F172A">左：双实体穿透股权桥 (¥B 十亿，12/10 基准 WACC 9.0%)</text>
+<text x="52" y="142" font-size="11" fill="#64748B">本部 EV ¥170.95B + 惠泰 27.94% DCF ¥7.44B + 净现金调整 = 股权 ¥195.43B (¥161.27/股)</text>
+<line x1="344" y1="156" x2="344" y2="554" stroke="#334155" stroke-width="1.2"/>
+<text x="52" y="176" font-size="10.4" font-weight="500" fill="#0F172A">本部显性期 FCFF 现值 (含Q4残季)</text>
+<rect x="344" y="164" width="76.0" height="17" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="426.0" y="176" font-size="10.2" font-weight="700" fill="#0F766E">+¥74.52B</text>
+<text x="52" y="212" font-size="10.4" font-weight="500" fill="#0F172A">本部永续终值现值 PV(TV) (56.4%)</text>
+<rect x="344" y="200" width="98.4" height="17" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="448.4" y="212" font-size="10.2" font-weight="700" fill="#1D4ED8">+¥96.43B</text>
+<text x="52" y="248" font-size="10.4" font-weight="500" fill="#0F172A">本部非受限现金 (9/30 剔惠泰 ¥1.79B)</text>
+<rect x="344" y="236" width="18.4" height="17" rx="3" fill="#15803D" opacity="0.88"/>
+<text x="368.4" y="248" font-size="10.2" font-weight="700" fill="#15803D">+¥18.01B</text>
+<text x="52" y="284" font-size="10.4" font-weight="500" fill="#0F172A">本部最低营运现金 (5% × ¥31.9B)</text>
+<rect x="341.0" y="272" width="3.0" height="17" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="335.0" y="284" font-size="10.2" font-weight="700" fill="#B91C1C" text-anchor="end">-¥1.60B</text>
+<text x="52" y="320" font-size="10.4" font-weight="500" fill="#0F172A">本部租赁债 (-¥0.29B) + 非惠泰长投 (+¥0.17B)</text>
+<rect x="341.0" y="308" width="3.0" height="17" rx="3" fill="#EA580C" opacity="0.88"/>
+<text x="335.0" y="320" font-size="10.2" font-weight="700" fill="#EA580C" text-anchor="end">-¥0.12B</text>
+<text x="52" y="356" font-size="10.4" font-weight="500" fill="#0F172A">DiaSys (25%) 等非惠泰少数股权 [审计项]</text>
+<rect x="341.0" y="344" width="3.0" height="17" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="335.0" y="356" font-size="10.2" font-weight="700" fill="#B45309" text-anchor="end">-¥0.35B</text>
+<text x="52" y="392" font-size="10.4" font-weight="500" fill="#0F172A">9/30 → 12/10 滚存 (+71天 @9.0%)</text>
+<rect x="344" y="380" width="3.2" height="17" rx="3" fill="#0D9488" opacity="0.88"/>
+<text x="353.2" y="392" font-size="10.2" font-weight="700" fill="#0D9488">+¥3.16B</text>
+<text x="52" y="428" font-size="10.4" font-weight="500" fill="#0F172A">扣 11/09 已除权三季分红 (-¥1.59B)</text>
+<rect x="341.0" y="416" width="3.0" height="17" rx="3" fill="#DC2626" opacity="0.88"/>
+<text x="335.0" y="428" font-size="10.2" font-weight="700" fill="#DC2626" text-anchor="end">-¥1.59B</text>
+<text x="52" y="464" font-size="10.4" font-weight="500" fill="#0F172A">扣 10/20 增持惠泰 1.50% (-¥0.48B)</text>
+<rect x="341.0" y="452" width="3.0" height="17" rx="3" fill="#991B1B" opacity="0.88"/>
+<text x="335.0" y="464" font-size="10.2" font-weight="700" fill="#991B1B" text-anchor="end">-¥0.48B</text>
+<text x="52" y="500" font-size="10.4" font-weight="500" fill="#0F172A">加：惠泰 27.94% 独立 DCF (9.5% 折现)</text>
+<rect x="344" y="488" width="7.6" height="17" rx="3" fill="#6D28D9" opacity="0.88"/>
+<text x="357.6" y="500" font-size="10.2" font-weight="700" fill="#6D28D9">+¥7.44B</text>
+<rect x="46" y="519" width="586" height="26" rx="4" fill="#DBEAFE" opacity="0.6"/>
+<text x="52" y="536" font-size="10.4" font-weight="700" fill="#0F172A">归母股权内在价值 (1.2118B 股)</text>
+<rect x="344" y="524" width="199.3" height="17" rx="3" fill="#0F172A" opacity="0.88"/>
+<text x="549.3" y="536" font-size="10.2" font-weight="700" fill="#0F172A">+¥195.43B</text>
+<rect x="50" y="562" width="578" height="26" rx="4" fill="#CCFBF1"/>
+<text x="58" y="579" font-size="10.4" font-weight="700" fill="#0F766E">注：若将惠泰 27.94% 替换为 12/10 市价 (¥43.57B×27.94% = ¥12.17B)，迈瑞每股微升 +¥3.91 至 ¥165.18</text>
+<rect x="656" y="98" width="548" height="116" rx="8" fill="#DBEAFE" stroke="#1D4ED8" stroke-opacity="0.35"/>
+<text x="670" y="122" font-size="12.0" font-weight="700" fill="#1D4ED8">引证与股权核查 ①｜惠泰医疗 27.94% 穿透权益与独立 DCF</text>
+<text x="670" y="146" font-size="10.1" fill="#0F172A">• 核查项：2024 首期 21.12% + 珠海彤昇 (99.88%LP) + 10/20 增持 1.50% (¥0.47B) → 27.94%。</text>
+<text x="670" y="168" font-size="10.1" fill="#0F172A">• 引证审计提示：27.94% 精确比例由权益公告与 LP 穿透折算，待 FY26 年报附注最终复核。</text>
+<text x="670" y="190" font-size="10.1" fill="#0F172A">• 惠泰独立 10Y DCF (WACC 9.5%) 估值 ¥26.63B (¥188.3/股)，低于市价 ¥307.87 (43×PE)。</text>
+<rect x="656" y="226" width="548" height="116" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-opacity="0.35"/>
+<text x="670" y="250" font-size="12.0" font-weight="700" fill="#B45309">引证与股权核查 ②｜DiaSys NCI (-¥3.5亿) 与长投 80% 折价 [E]</text>
+<text x="670" y="274" font-size="10.1" fill="#0F172A">• DiaSys 少数股权：扣减 -¥0.35B (-¥3.5亿) 覆盖德赛诊断 25% NCI，属 [E] 经验估值估算。</text>
+<text x="670" y="296" font-size="10.1" fill="#0F172A">• 非经营长投：剔惠泰后剩余长投 ¥0.215B 按 80% 计 +¥0.172B (RT5 再压测砍至 50% 折价)。</text>
+<text x="670" y="318" font-size="10.1" fill="#0F172A">• 审计备注：两项合计影响 &lt;¥0.45/股，不改变方向性结论，须于 FY26 年报附注核实明细。</text>
+<rect x="656" y="354" width="548" height="116" rx="8" fill="#CCFBF1" stroke="#0F766E" stroke-opacity="0.35"/>
+<text x="670" y="378" font-size="12.0" font-weight="700" fill="#0F766E">法证穿透 ③｜¥0.44B/年非现金 PPA 摊销与三项现金漏扣闭环</text>
+<text x="670" y="402" font-size="10.1" fill="#0F172A">• 并表惠泰新增 ~¥4.1B 无形资产，带来 ~¥0.44B/年 PPA 摊销（解释少数股东损益偏低）。</text>
+<text x="670" y="424" font-size="10.1" fill="#0F172A">• 修复 12/02 现金差：剔惠泰少数现金 (-¥1.28B)、补扣 11/09 分红 (-¥1.59B) 及增持 (-¥0.48B)。</text>
+<text x="670" y="446" font-size="10.1" fill="#0F172A">• DSO 仅 37 天（联影 140 天 / 安图 103 天），上市 8 年累计 FCF/归母净利 93.3%。</text>
+<rect x="656" y="482" width="548" height="116" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-opacity="0.35"/>
+<text x="670" y="506" font-size="12.0" font-weight="700" fill="#B91C1C">治理与资本配置 ④｜赴港 H 股二次上市稀释盈亏平衡点 (HK$192.13)</text>
+<text x="670" y="530" font-size="10.1" fill="#0F172A">• 拟发 ≤10% H 股（+15% 绿鞋），按内在价值 ¥161.27 及 2% 承销费折算平衡价 HK$192.13。</text>
+<text x="670" y="552" font-size="10.1" fill="#0F172A">• 若以 HK$150–175 折价发行 10% 且无高 NPV 并购，将摊薄原 A 股股东 -¥1.44 至 -¥3.54/股。</text>
+<text x="670" y="574" font-size="10.1" fill="#0F172A">• 同步监控：联合创始人徐航体外地产质押、商誉 ¥11.03B (过半属惠泰) 及 65% 分红承诺。</text>
+  <text x="40" y="626" font-size="10.2" fill="#64748B">来源：迈瑞医疗/惠泰医疗 2025 年报及 2026 三季报与全周期 DCF 估值模型测算（统一 B = 十亿人民币）| 原锚定日 2026-12-11</text>
+</svg>

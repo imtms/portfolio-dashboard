@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 620" width="1220" height="620" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1220" height="620" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1188" height="588" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="52" font-size="19.5" font-weight="700" fill="#0F172A">图 4｜罗格朗终值经济性检验与法国税后 10 年持有 IRR 阶梯</text>
+  <text x="40" y="74" font-size="12" fill="#64748B">现价 €133.05 对应 10Y 现实 EUR IRR 仅 5.65%（理性全分配 6.81%），好公司贵价格，耐心等待 €76–€91 安全边际区</text>
+  <line x1="40" y1="86" x2="1180" y2="86" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="40" y="102" width="560" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="128" font-size="13.5" font-weight="700" fill="#0F172A">左：终值经济性检验 (TV 占 EV 55.7%) 与反向 DCF</text>
+<text x="56" y="146" font-size="11" fill="#64748B">稳态 RONIC 25% 支撑 55.7% 终值占比；但现价要求将终值现值抬升 +26.9% 方能打平</text>
+<rect x="64" y="170" width="226.8" height="32" rx="4" fill="#1D4ED8" opacity="0.88"/>
+<rect x="290.8" y="170" width="285.2" height="32" rx="4" fill="#B45309" opacity="0.85"/>
+<text x="177.4" y="190" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">显式期现值 €15.25B (44.3%)</text>
+<text x="433.4" y="190" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">ROIC 终值现值 €19.18B (55.7%)</text>
+<text x="222" y="249" font-size="10.8" fill="#0F172A" text-anchor="end">12/10 巴黎市场现价</text>
+<rect x="230" y="236" width="256.9" height="20" rx="3" fill="#0F172A" opacity="0.88"/>
+<text x="492.9" y="250" font-size="10.4" font-weight="700" fill="#0F172A">€133.05</text>
+<text x="222" y="295" font-size="10.8" fill="#0F172A" text-anchor="end">原基准估值 (WACC 8.5%, g=2.5%)</text>
+<rect x="230" y="282" width="218.6" height="20" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="454.6" y="296" font-size="10.4" font-weight="700" fill="#1D4ED8">€113.19 (MoS -17.5%)</text>
+<text x="222" y="341" font-size="10.8" fill="#0F172A" text-anchor="end">终值独立下调 -20% (固定桥)</text>
+<rect x="230" y="328" width="190.0" height="20" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="426.0" y="342" font-size="10.4" font-weight="700" fill="#0F766E">€98.40 (MoS -35.2%)</text>
+<text x="222" y="387" font-size="10.8" fill="#0F172A" text-anchor="end">Y10 零增长永续替换终值</text>
+<rect x="230" y="374" width="180.8" height="20" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="416.8" y="388" font-size="10.4" font-weight="700" fill="#B45309">€93.63 (MoS -42.1%)</text>
+<rect x="56" y="434" width="528" height="124" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="66" y="456" font-size="12" font-weight="700" fill="#0F172A">反向 DCF 与真实所有者收益（严禁混用隐含 WACC 与持有 IRR）</text>
+<text x="66" y="478" font-size="11" fill="#334155">• 现价 €133.05 反解欧元隐含 WACC 仅 <tspan font-weight="700" fill="#B91C1C">7.71%</tspan>（低于 8.5% 基准 -79bp / 9.5% 尺 -179bp）</text>
+<text x="66" y="498" font-size="11" fill="#334155">• 在 8.5% WACC 下，现价隐含全期 EBIT 率再上移 <tspan font-weight="700" fill="#B91C1C">+3.10pp</tspan>（稳态超 24%）</text>
+<text x="66" y="518" font-size="11" fill="#334155">• 零增长检验：Y10 FCFF €2.77B 须飙升至 €4.77B (+72.5%) 才可支撑现价</text>
+<text x="66" y="540" font-size="10.5" font-weight="700" fill="#B45309">并购前真实 OE 收益率仅 3.74%–3.91%（低于法国 10Y 国债 4.46%），安全边际缺失</text>
+<rect x="618" y="102" width="562" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="634" y="128" font-size="13.5" font-weight="700" fill="#0F172A">右：法国股息税后 10Y 股东持有 IRR 与目标买价阶梯</text>
+<text x="634" y="146" font-size="11" fill="#64748B">法国法定股息税 25.0%、55% 派息 (留存 75 折)、16× Y10 NOPAT 退出（未含 0.4% FTT）</text>
+<line x1="1059.7" y1="164" x2="1059.7" y2="328" stroke="#15803D" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="1059.7" y="161" font-size="9.8" font-weight="700" fill="#15803D" text-anchor="middle">10% 门槛</text>
+<text x="820" y="187" font-size="10.4" fill="#0F172A" text-anchor="end">现实派息轨 10Y EUR IRR (25%法税)</text>
+<rect x="828" y="174" width="130.9" height="20" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="964.9" y="188" font-size="10.5" font-weight="700" fill="#B91C1C">5.65%</text>
+<text x="820" y="227" font-size="10.4" fill="#0F172A" text-anchor="end">理性全分配轨 10Y EUR IRR (50%回购)</text>
+<rect x="828" y="214" width="157.8" height="20" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="991.8" y="228" font-size="10.5" font-weight="700" fill="#B45309">6.81%</text>
+<text x="820" y="267" font-size="10.4" fill="#0F172A" text-anchor="end">对照：现价隐含无杠杆 WACC</text>
+<rect x="828" y="254" width="178.6" height="20" rx="3" fill="#64748B" opacity="0.88"/>
+<text x="1012.6" y="268" font-size="10.5" font-weight="700" fill="#64748B">7.71%</text>
+<text x="820" y="307" font-size="10.4" fill="#0F172A" text-anchor="end">对照：原报告基准 / 统一标尺 WACC</text>
+<rect x="828" y="294" width="220.1" height="20" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="1054.1" y="308" font-size="10.5" font-weight="700" fill="#1D4ED8">8.5% / 9.5%</text>
+<rect x="632" y="354" width="534" height="204" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="642" y="376" font-size="12" font-weight="700" fill="#0F172A">LR.PA 目标买价阶梯与目标 IRR 阈值 (vs 现价 €133.05)</text>
+<rect x="640" y="386" width="518" height="22" rx="3" fill="#E2E8F0"/>
+<text x="648" y="401" font-size="10.2" font-weight="700" fill="#0F172A">纪律档位</text>
+<text x="862" y="401" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="end">买价 (€)</text>
+<text x="934" y="401" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="end">较现价</text>
+<text x="952" y="401" font-size="10.2" font-weight="700" fill="#0F172A">定位说明</text>
+<text x="648" y="428" font-size="10.4" fill="#334155">10% 现实 10Y EUR IRR 买价</text>
+<text x="862" y="428" font-size="10.8" font-weight="700" fill="#1D4ED8" text-anchor="end">€92.52</text>
+<text x="934" y="428" font-size="10.5" font-weight="700" fill="#B91C1C" text-anchor="end">-30.5%</text>
+<text x="952" y="428" font-size="10.2" fill="#64748B">接近 8.5% 原尺 20% 边际</text>
+<rect x="640" y="440" width="518" height="25" fill="#F8FAFC"/>
+<text x="648" y="456" font-size="10.4" fill="#334155">8.5% 原基准 20% 严苛击球线</text>
+<text x="862" y="456" font-size="10.8" font-weight="700" fill="#1D4ED8" text-anchor="end">€90.55</text>
+<text x="934" y="456" font-size="10.5" font-weight="700" fill="#B91C1C" text-anchor="end">-31.9%</text>
+<text x="952" y="456" font-size="10.2" fill="#64748B">仅覆盖欧洲低利率视角</text>
+<text x="648" y="484" font-size="10.4" fill="#334155">12% 现实 10Y EUR IRR 买价</text>
+<text x="862" y="484" font-size="10.8" font-weight="700" fill="#1D4ED8" text-anchor="end">€78.91</text>
+<text x="934" y="484" font-size="10.5" font-weight="700" fill="#B91C1C" text-anchor="end">-40.7%</text>
+<text x="952" y="484" font-size="10.2" fill="#64748B">接近 9.5% 统一尺安全边际区</text>
+<rect x="640" y="496" width="518" height="25" fill="#F8FAFC"/>
+<text x="648" y="512" font-size="10.4" fill="#334155">9.5% 统一严尺 20% 黄金击球线</text>
+<text x="862" y="512" font-size="10.8" font-weight="700" fill="#1D4ED8" text-anchor="end">€75.63</text>
+<text x="934" y="512" font-size="10.5" font-weight="700" fill="#B91C1C" text-anchor="end">-43.2%</text>
+<text x="952" y="512" font-size="10.2" fill="#64748B">真正跨市场可比安全买点</text>
+<text x="648" y="540" font-size="10.4" fill="#334155">15% 现实 10Y EUR IRR 买价</text>
+<text x="862" y="540" font-size="10.8" font-weight="700" fill="#1D4ED8" text-anchor="end">€62.73</text>
+<text x="934" y="540" font-size="10.5" font-weight="700" fill="#B91C1C" text-anchor="end">-52.9%</text>
+<text x="952" y="540" font-size="10.2" fill="#64748B">精确落于悲观情景 €62.87</text>
+  <text x="40" y="594" font-size="10.5" fill="#64748B">来源：Legrand 2025 URD / 9M2026 业绩与合并报表、2026 CMD与全周期 DCF 估值模型测算 | 基准日 2026-12-11（锚定 12/10 收盘 €133.05）| B = 十亿欧元</text>
+</svg>

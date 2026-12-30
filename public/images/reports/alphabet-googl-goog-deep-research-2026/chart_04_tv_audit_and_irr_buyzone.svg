@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 640" width="1240" height="640" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1240" height="640" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1208" height="608" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="50" font-size="19.5" font-weight="700" fill="#0F172A">图 4｜谷歌 Alphabet 终值 70.9% 经济核查与十年持有 IRR / 目标买价阶梯</text>
+  <text x="40" y="72" font-size="12" fill="#64748B">现价 $282.49 隐含 WACC 仅 8.03%、现实 10Y 持有 IRR 仅 8.05%（理性 8.62%），须耐心等待 $157–$168 核心折价区间</text>
+  <line x1="40" y1="84" x2="1200" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="40" y="98" width="575" height="492" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="124" font-size="13.8" font-weight="700" fill="#0F172A">左：终值 70.9% 经济拆解与「零增长终值」严苛检验</text>
+<text x="56" y="142" font-size="11" fill="#64748B">终值现值 $1705.8B 占经营 EV $2405.0B 的 70.9%，源自前 3 期重资本负 FCF 压缩显式现值</text>
+<rect x="60" y="164" width="155.5" height="34" rx="4" fill="#0F766E" opacity="0.88"/>
+<rect x="217.5" y="164" width="377.5" height="34" rx="4" fill="#B45309" opacity="0.88"/>
+<text x="137.8" y="185" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">显式期 $699.2B (29.1%)</text>
+<text x="405.3" y="185" font-size="11.2" font-weight="700" fill="#FFFFFF" text-anchor="middle">永续终值现值 $1705.8B (70.9%)</text>
+<rect x="60.0" y="212" width="261.5" height="44" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="72.0" y="229" font-size="10" fill="#64748B">Y10 (2036E) 营收 / OPM</text>
+<text x="72.0" y="247" font-size="11.5" font-weight="700" fill="#1D4ED8">$1265.9B / 33.68%</text>
+<rect x="333.5" y="212" width="261.5" height="44" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="345.5" y="229" font-size="10" fill="#64748B">Y10 折旧 / CapEx 比值</text>
+<text x="345.5" y="247" font-size="11.5" font-weight="700" fill="#6D28D9">0.744×（仍为净扩产）</text>
+<rect x="60.0" y="264" width="261.5" height="44" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="72.0" y="281" font-size="10" fill="#64748B">终值 RONIC / 再投资率</text>
+<text x="72.0" y="299" font-size="11.5" font-weight="700" fill="#0F766E">15% / 20% (g=3.0%)</text>
+<rect x="333.5" y="264" width="261.5" height="44" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="345.5" y="281" font-size="10" fill="#64748B">退出倍数 (EV/EBIT · EBITDA)</text>
+<text x="345.5" y="299" font-size="11.5" font-weight="700" fill="#334155">10.14× / 6.97×（非泡沫倍数）</text>
+<text x="60" y="334" font-size="12" font-weight="700" fill="#0F172A">终值剥离压力对比（固定显式现金流与股权桥，$/股）</text>
+<line x1="490.0" y1="344" x2="490.0" y2="534" stroke="#0F172A" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="490.0" y="341" font-size="9.5" font-weight="700" fill="#0F172A" text-anchor="middle">现价 $282.49</text>
+<text x="240" y="366" font-size="10.2" fill="#0F172A" text-anchor="end">原基准 (g=3.0%, RONIC 15%)</text>
+<rect x="248" y="354" width="179.6" height="19" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="433.6" y="367" font-size="10.2" font-weight="700" fill="#1D4ED8">$209.69 (-35%)</text>
+<text x="240" y="404" font-size="10.2" fill="#0F172A" text-anchor="end">统一标尺 (g=2.5% 名义 GDP 中枢)</text>
+<rect x="248" y="392" width="175.2" height="19" rx="3" fill="#1E40AF" opacity="0.88"/>
+<text x="429.2" y="405" font-size="10.2" font-weight="700" fill="#1E40AF">$204.46 (-38%)</text>
+<text x="240" y="442" font-size="10.2" fill="#0F172A" text-anchor="end">保守永续 (g=2.0%)</text>
+<rect x="248" y="430" width="171.2" height="19" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="425.2" y="443" font-size="10.2" font-weight="700" fill="#0F766E">$199.88 (-41%)</text>
+<text x="240" y="480" font-size="10.2" fill="#0F172A" text-anchor="end">终值现值下调 -20%</text>
+<rect x="248" y="468" width="155.7" height="19" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="409.7" y="481" font-size="10.2" font-weight="700" fill="#B45309">$181.76 (-55%)</text>
+<text x="240" y="518" font-size="10.2" fill="#0F172A" text-anchor="end">第十年 FCFF 零增长永续 (Y10 平坦)</text>
+<rect x="248" y="506" width="139.1" height="19" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="393.1" y="519" font-size="10.2" font-weight="700" fill="#B91C1C">$162.42 (-74%)</text>
+<rect x="56" y="546" width="543" height="30" rx="5" fill="#FEF3C7"/>
+<text x="64" y="565" font-size="10.3" font-weight="700" fill="#B45309">终值解剖：TV 占比 70.9% 并非高倍数泡沫（仅 10.1× EBIT），而是 $775B 扩产把现金流推迟至 2030+ 所致</text>
+<rect x="635" y="98" width="565" height="492" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="651" y="124" font-size="13.8" font-weight="700" fill="#0F172A">右：隐含 WACC vs 10 年持有 IRR 与目标买价阶梯</text>
+<text x="651" y="142" font-size="11" fill="#64748B">严守口径分离：不混用隐含 WACC（8.03%）与 10Y 股东持有 IRR（8.05% / 8.62%）</text>
+<line x1="1080.0" y1="162" x2="1080.0" y2="334" stroke="#B91C1C" stroke-width="1.4" stroke-dasharray="4,3"/>
+<text x="1080.0" y="159" font-size="9.5" font-weight="700" fill="#B91C1C" text-anchor="middle">10% 权益目标</text>
+<text x="847" y="183" font-size="10.2" fill="#0F172A" text-anchor="end">美债 10Y 无风险锚 (^TNX)</text>
+<rect x="855" y="171" width="112.1" height="18" rx="3" fill="#94A3B8" opacity="0.88"/>
+<text x="973.0" y="184" font-size="10.5" font-weight="700" fill="#94A3B8">4.98%</text>
+<text x="847" y="217" font-size="10.2" fill="#0F172A" text-anchor="end">现价隐含 WACC (纯 FCFF 反推)</text>
+<rect x="855" y="205" width="180.7" height="18" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="1041.7" y="218" font-size="10.5" font-weight="700" fill="#B45309">8.03%</text>
+<text x="847" y="251" font-size="10.2" fill="#0F172A" text-anchor="end">10Y 持有 IRR · 现实分配 (45%派息/18×)</text>
+<rect x="855" y="239" width="181.1" height="18" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="1042.1" y="252" font-size="10.5" font-weight="700" fill="#1D4ED8">8.05%</text>
+<text x="847" y="285" font-size="10.2" fill="#0F172A" text-anchor="end">10Y 持有 IRR · 理性全分配 (50股息/50回购)</text>
+<rect x="855" y="273" width="193.9" height="18" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="1055.0" y="286" font-size="10.5" font-weight="700" fill="#0F766E">8.62%</text>
+<text x="847" y="319" font-size="10.2" fill="#0F172A" text-anchor="end">全系列审慎基准折现门槛</text>
+<rect x="855" y="307" width="213.8" height="18" rx="3" fill="#15803D" opacity="0.88"/>
+<text x="1074.8" y="320" font-size="10.5" font-weight="700" fill="#15803D">9.50%</text>
+<line x1="653" y1="350" x2="1182" y2="350" stroke="#E2E8F0"/>
+<text x="655" y="372" font-size="12" font-weight="700" fill="#0F172A">10Y 持有 IRR（18× PE 退出、10% 股息税）与长期价值击球买价阶梯</text>
+<rect x="651" y="384" width="533" height="24" rx="4" fill="#E2E8F0"/>
+<text x="657" y="400" font-size="10" font-weight="700" fill="#0F172A">价格档位</text>
+<text x="850" y="400" font-size="10" font-weight="700" fill="#0F172A" text-anchor="middle">参考价 ($)</text>
+<text x="927" y="400" font-size="10" font-weight="700" fill="#0F172A" text-anchor="middle">基准 MoS</text>
+<text x="1005" y="400" font-size="10" font-weight="700" fill="#0F172A" text-anchor="middle">10Y IRR</text>
+<text x="1050" y="400" font-size="10" font-weight="700" fill="#0F172A">纪律定位</text>
+<text x="657" y="418" font-size="9.8" font-weight="600" fill="#0F172A">当前市价 (12/18 收盘 GOOGL)</text>
+<text x="850" y="418" font-size="10" font-weight="700" fill="#B91C1C" text-anchor="middle">$282.49</text>
+<text x="927" y="418" font-size="9.8" font-weight="700" fill="#B91C1C" text-anchor="middle">-34.7%</text>
+<text x="1005" y="418" font-size="9.6" fill="#334155" text-anchor="middle">8.05% / 8.62%</text>
+<text x="1050" y="418" font-size="9.4" fill="#334155">观察不追买 (GOOG 便宜 1.37%)</text>
+<rect x="651" y="427" width="533" height="24" fill="#F1F5F9"/>
+<text x="657" y="443" font-size="9.8" font-weight="600" fill="#0F172A">10% 目标 10Y IRR 买价</text>
+<text x="850" y="443" font-size="10" font-weight="700" fill="#B45309" text-anchor="middle">$237.53</text>
+<text x="927" y="443" font-size="9.8" font-weight="700" fill="#B45309" text-anchor="middle">-13.3%</text>
+<text x="1005" y="443" font-size="9.6" fill="#334155" text-anchor="middle">10.00% (现实)</text>
+<text x="1050" y="443" font-size="9.4" fill="#334155">仍高于 DCF 基准，仅适合险资</text>
+<text x="657" y="468" font-size="9.8" font-weight="600" fill="#0F172A">基准内在价值 (g=2.5% / 3.0%)</text>
+<text x="850" y="468" font-size="10" font-weight="700" fill="#1D4ED8" text-anchor="middle">$204.46–$209.69</text>
+<text x="927" y="468" font-size="9.8" font-weight="700" fill="#1D4ED8" text-anchor="middle">0% ~ +2.5%</text>
+<text x="1005" y="468" font-size="9.6" fill="#334155" text-anchor="middle">11.4%–11.8%</text>
+<text x="1050" y="468" font-size="9.4" fill="#334155">合理中枢（尚无安全边际）</text>
+<rect x="651" y="477" width="533" height="24" fill="#F1F5F9"/>
+<text x="657" y="493" font-size="9.8" font-weight="600" fill="#0F172A">12% 目标 10Y IRR 买价</text>
+<text x="850" y="493" font-size="10" font-weight="700" fill="#0F766E" text-anchor="middle">$199.49</text>
+<text x="927" y="493" font-size="9.8" font-weight="700" fill="#0F766E" text-anchor="middle">+4.9%</text>
+<text x="1005" y="493" font-size="9.6" fill="#334155" text-anchor="middle">12.00% (现实)</text>
+<text x="1050" y="493" font-size="9.4" fill="#334155">左侧关注线（跌破 $200）</text>
+<rect x="651" y="502" width="533" height="24" rx="3" fill="#DCFCE7"/>
+<text x="657" y="518" font-size="9.8" font-weight="600" fill="#0F172A">长期价值 20%–25% 核心折价区间</text>
+<text x="850" y="518" font-size="10" font-weight="700" fill="#15803D" text-anchor="middle">$157.26–$167.75</text>
+<text x="927" y="518" font-size="9.8" font-weight="700" fill="#15803D" text-anchor="middle">+20% ~ +25%</text>
+<text x="1005" y="518" font-size="9.6" fill="#334155" text-anchor="middle">13.9%–14.8%</text>
+<text x="1050" y="518" font-size="9.4" fill="#334155">重仓安全边际区（贴近零增长终值）</text>
+<rect x="651" y="527" width="533" height="24" fill="#F1F5F9"/>
+<text x="657" y="543" font-size="9.8" font-weight="600" fill="#0F172A">15% 目标 IRR 极端击球价</text>
+<text x="850" y="543" font-size="10" font-weight="700" fill="#166534" text-anchor="middle">$154.54</text>
+<text x="927" y="543" font-size="9.8" font-weight="700" fill="#166534" text-anchor="middle">+26.3%</text>
+<text x="1005" y="543" font-size="9.6" fill="#334155" text-anchor="middle">15.00% (现实)</text>
+<text x="1050" y="543" font-size="9.4" fill="#334155">抗住 4/5 红队压测（仅 RT3 更低）</text>
+<rect x="651" y="548" width="533" height="28" rx="5" fill="#CCFBF1"/>
+<text x="659" y="566" font-size="10.2" font-weight="700" fill="#0F766E">配股提醒：同等经济权益下无投票权 C 类 GOOG ($278.61) 折价 1.37%，长期买断恒优于 A 类 GOOGL</text>
+  <text x="40" y="614" font-size="10.2" fill="#64748B">来源：Alphabet Q3 2026 Form 10-Q、2026 融资 8-K与全周期 DCF 估值模型测算 | 报告锚定日 2026-12-19（12/18 收盘 GOOGL $282.49）</text>
+</svg>

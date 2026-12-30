@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif; }
+      .title { font-size: 17.5px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 11.5px; fill: #475569; }
+      .sec { font-size: 13px; font-weight: 700; fill: #1e293b; }
+      .lbl { font-size: 10.5px; fill: #334155; }
+      .lbl-b { font-size: 10.5px; font-weight: 700; fill: #0f172a; }
+      .val { font-size: 10px; font-weight: 700; fill: #0f172a; }
+      .muted { font-size: 9.5px; fill: #64748b; }
+      .grid { stroke: #e2e8f0; stroke-width: 1; }
+      .axis { stroke: #94a3b8; stroke-width: 1.2; }
+    </style>
+  </defs>
+  <rect width="960" height="480" fill="#ffffff" rx="10" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="26" y="33" class="title">图 4：法国双奢同日同尺正面决战（爱马仕 vs LVMH）与 10 年持有税后 IRR 阶梯</text>
+  <text x="26" y="52" class="subtitle">左：2026-12-29 同一 EUR 9.0% 长期价值法证标尺正面对比；右：计入法国 0.4% FTT 买入税后的爱马仕 10 年复利回报</text>
+
+<text x="28" y="84" class="sec">A. 同日同尺对决：爱马仕 (RMS) vs LVMH (MC)</text>
+<rect x="26" y="98" width="165" height="28" fill="#0f172a" rx="2"/>
+<text x="108.5" y="116" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">核心法证维度 (12/29)</text>
+<rect x="193" y="98" width="148" height="28" fill="#c2410c" rx="2"/>
+<text x="267.0" y="116" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">爱马仕 EURONEXT:RMS</text>
+<rect x="343" y="98" width="148" height="28" fill="#1e3a8a" rx="2"/>
+<text x="417.0" y="116" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">LVMH EURONEXT:MC</text>
+<rect x="26" y="128" width="165" height="26" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="34.0" y="145" text-anchor="start" font-size="9.5" font-weight="400" fill="#0f172a">护城河 / AI 免疫等级</text>
+<rect x="193" y="128" width="148" height="26" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="267.0" y="145" text-anchor="middle" font-size="9.5" font-weight="700" fill="#c2410c">10 / 10 (绝对 L0)</text>
+<rect x="343" y="128" width="148" height="26" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="417.0" y="145" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">9.0 / 10 (顶级 L0)</text>
+<rect x="26" y="155" width="165" height="26" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="34.0" y="172" text-anchor="start" font-size="9.5" font-weight="400" fill="#0f172a">现价 / 距 52W 高点</text>
+<rect x="193" y="155" width="148" height="26" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="267.0" y="172" text-anchor="middle" font-size="9.5" font-weight="400" fill="#0f172a">€1,209 (-47.4%)</text>
+<rect x="343" y="155" width="148" height="26" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="417.0" y="172" text-anchor="middle" font-size="9.5" font-weight="400" fill="#0f172a">€375.45 (-42.6%)</text>
+<rect x="26" y="182" width="165" height="26" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="34.0" y="199" text-anchor="start" font-size="9.5" font-weight="400" fill="#0f172a">巴黎主场 30D 日均成交</text>
+<rect x="193" y="182" width="148" height="26" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="267.0" y="199" text-anchor="middle" font-size="9.5" font-weight="400" fill="#0f172a">€111.1M (深池)</text>
+<rect x="343" y="182" width="148" height="26" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="417.0" y="199" text-anchor="middle" font-size="9.5" font-weight="400" fill="#0f172a">€215.4M (全欧最深)</text>
+<rect x="26" y="209" width="165" height="26" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="34.0" y="226" text-anchor="start" font-size="9.5" font-weight="400" fill="#0f172a">26H1 营业利润率</text>
+<rect x="193" y="209" width="148" height="26" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="267.0" y="226" text-anchor="middle" font-size="9.5" font-weight="700" fill="#c2410c">41.0% (含完整SBC)</text>
+<rect x="343" y="209" width="148" height="26" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="417.0" y="226" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">22.5% (FLG 34.1%)</text>
+<rect x="26" y="236" width="165" height="26" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="34.0" y="253" text-anchor="start" font-size="9.5" font-weight="400" fill="#0f172a">净现金 / 金融杠杆</text>
+<rect x="193" y="236" width="148" height="26" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="267.0" y="253" text-anchor="middle" font-size="9.5" font-weight="700" fill="#c2410c">+€12.93B 零债纯现金</text>
+<rect x="343" y="236" width="148" height="26" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="417.0" y="253" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">-€8.25B 净债+€6.4B Put</text>
+<rect x="26" y="263" width="165" height="26" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="34.0" y="280" text-anchor="start" font-size="9.5" font-weight="400" fill="#0f172a">EUR 9.0% 基准 / MoS</text>
+<rect x="193" y="263" width="148" height="26" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="267.0" y="280" text-anchor="middle" font-size="9.5" font-weight="700" fill="#dc2626">€1,079 (-12.0%)</text>
+<rect x="343" y="263" width="148" height="26" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="417.0" y="280" text-anchor="middle" font-size="9.5" font-weight="700" fill="#047857">€392.2 (+4.3%)</text>
+<rect x="26" y="290" width="165" height="26" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="34.0" y="307" text-anchor="start" font-size="9.5" font-weight="400" fill="#0f172a">同尺 9.0%/g2.5% MoS</text>
+<rect x="193" y="290" width="148" height="26" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="267.0" y="307" text-anchor="middle" font-size="9.5" font-weight="400" fill="#dc2626">€1,039 (-16.3%)</text>
+<rect x="343" y="290" width="148" height="26" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="417.0" y="307" text-anchor="middle" font-size="9.5" font-weight="400" fill="#047857">€392.2 (+4.3%)</text>
+<rect x="26" y="317" width="165" height="26" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="34.0" y="334" text-anchor="start" font-size="9.5" font-weight="400" fill="#0f172a">隐含 EUR / USD WACC</text>
+<rect x="193" y="317" width="148" height="26" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="267.0" y="334" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">8.32% / 10.07%</text>
+<rect x="343" y="317" width="148" height="26" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="417.0" y="334" text-anchor="middle" font-size="9.5" font-weight="700" fill="#047857">9.27% / 11.02%</text>
+<rect x="26" y="344" width="165" height="26" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="34.0" y="361" text-anchor="start" font-size="9.5" font-weight="400" fill="#0f172a">10Y 税后 IRR (25%税)</text>
+<rect x="193" y="344" width="148" height="26" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="267.0" y="361" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">9.43% (25×退出)</text>
+<rect x="343" y="344" width="148" height="26" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="417.0" y="361" text-anchor="middle" font-size="9.5" font-weight="700" fill="#047857">10.90% (18×退出)</text>
+<rect x="26" y="371" width="165" height="26" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="34.0" y="388" text-anchor="start" font-size="9.5" font-weight="400" fill="#0f172a">红队压测守住现价数</text>
+<rect x="193" y="371" width="148" height="26" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="267.0" y="388" text-anchor="middle" font-size="9.5" font-weight="400" fill="#dc2626">0 / 5 守住 (偏贵)</text>
+<rect x="343" y="371" width="148" height="26" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="417.0" y="388" text-anchor="middle" font-size="9.5" font-weight="400" fill="#0f172a">1 / 5 守住 (合理微折)</text>
+<rect x="26" y="398" width="165" height="26" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="34.0" y="415" text-anchor="start" font-size="9.5" font-weight="400" fill="#0f172a">首档观察 / 深度折价带</text>
+<rect x="193" y="398" width="148" height="26" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="267.0" y="415" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">€970–1,080 / €810–865</text>
+<rect x="343" y="398" width="148" height="26" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.6"/>
+<text x="417.0" y="415" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">€340–375 / €295–325</text>
+<text x="514" y="84" class="sec">B. 爱马仕现价 €1,209 持有 10 年 IRR（含 0.4% FTT）</text>
+<line x1="778.4" y1="98" x2="778.4" y2="397" stroke="#10b981" stroke-width="1.4" stroke-dasharray="4,3"/>
+<text x="778.4" y="95" text-anchor="middle" font-size="9" font-weight="700" fill="#047857">10% EUR 门槛</text>
+<text x="640" y="118.0" text-anchor="end" class="lbl">25%法定税 · 22×保守退出</text>
+<rect x="646" y="107.0" width="110.3" height="16" fill="#64748b" opacity="0.92" rx="3"/>
+<text x="761.3" y="118.0" font-size="9.0" font-weight="700" fill="#0f172a">8.33% <tspan font-weight="400" fill="#475569">(CIP套保 10.0%)</tspan></text>
+<text x="646" y="136.0" font-size="8.5" fill="#64748b">10%/12%/15% EUR买价: €1049 / €889 / €699</text>
+<text x="640" y="167.16666666666666" text-anchor="end" class="lbl">25%法定税 · 25×基准退出</text>
+<rect x="646" y="156.16666666666666" width="124.9" height="16" fill="#c2410c" opacity="0.92" rx="3"/>
+<text x="775.9" y="167.16666666666666" font-size="9.0" font-weight="700" fill="#0f172a">9.43% <tspan font-weight="400" fill="#475569">(CIP套保 11.1%)</tspan></text>
+<text x="646" y="185.16666666666666" font-size="8.5" fill="#64748b">10%/12%/15% EUR买价: €1152 / €975 / €765</text>
+<text x="640" y="216.33333333333331" text-anchor="end" class="lbl">15%美欧协定 · 25×退出</text>
+<rect x="646" y="205.33333333333331" width="127.5" height="16" fill="#ea580c" opacity="0.92" rx="3"/>
+<text x="778.5" y="216.33333333333331" font-size="9.0" font-weight="700" fill="#0f172a">9.63% <tspan font-weight="400" fill="#475569">(CIP套保 11.3%)</tspan></text>
+<text x="646" y="234.33333333333331" font-size="8.5" fill="#64748b">10%/12%/15% EUR买价: €1172 / €992 / €780</text>
+<text x="640" y="265.5" text-anchor="end" class="lbl">10%中法协定 · 25×退出</text>
+<rect x="646" y="254.5" width="128.8" height="16" fill="#0d9488" opacity="0.92" rx="3"/>
+<text x="779.8" y="265.5" font-size="9.0" font-weight="700" fill="#0f172a">9.72% <tspan font-weight="400" fill="#475569">(CIP套保 11.4%)</tspan></text>
+<text x="646" y="283.5" font-size="8.5" fill="#64748b">10%/12%/15% EUR买价: €1181 / €1001 / €788</text>
+<text x="640" y="314.66666666666663" text-anchor="end" class="lbl">理性高分红回购 · 25×退出</text>
+<rect x="646" y="303.66666666666663" width="132.1" height="16" fill="#2563eb" opacity="0.92" rx="3"/>
+<text x="783.1" y="314.66666666666663" font-size="9.0" font-weight="700" fill="#0f172a">9.97% <tspan font-weight="400" fill="#475569">(CIP套保 11.6%)</tspan></text>
+<text x="646" y="332.66666666666663" font-size="8.5" fill="#64748b">10%/12%/15% EUR买价: €1206 / €1029 / €817</text>
+<text x="640" y="363.8333333333333" text-anchor="end" class="lbl">25%法定税 · 30×溢价退出</text>
+<rect x="646" y="352.8333333333333" width="146.6" height="16" fill="#7c3aed" opacity="0.92" rx="3"/>
+<text x="797.6" y="363.8333333333333" font-size="9.0" font-weight="700" fill="#0f172a">11.07% <tspan font-weight="400" fill="#475569">(CIP套保 12.8%)</tspan></text>
+<text x="646" y="381.8333333333333" font-size="8.5" fill="#64748b">10%/12%/15% EUR买价: €1324 / €1119 / €875</text>
+<rect x="26" y="438" width="908" height="30" fill="#f8fafc" rx="6" stroke="#e2e8f0"/>
+<text x="40" y="457" class="lbl">双奢结论：爱马仕本币 EUR IRR（9.4%–10.0%）在 LVMH 下修至 S2（8.0%–9.0%）后已反超，但 5/5 红队破线，耐心等 €970–€1,080。</text>
+</svg>

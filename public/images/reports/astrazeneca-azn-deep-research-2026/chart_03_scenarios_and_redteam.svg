@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 650" width="1240" height="650" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1240" height="650" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1208" height="618" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="50" font-size="19" font-weight="700" fill="#0F172A">图 3｜阿斯利康多情景估值、全系列统一标尺 (9.5%/10.0%) 与红队压测套件</text>
+  <text x="40" y="72" font-size="12" fill="#64748B">统一标尺 WACC 9.5% 下仅值 $97.73 (MoS -78.4%)；即使计入 Rhythm 概率与应付款去重上限，估值仍集中在 $112–$113.5</text>
+  <line x1="40" y1="84" x2="1200" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="36" y="98" width="592" height="502" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="52" y="124" font-size="13.8" font-weight="700" fill="#0F172A">左：估值情景、统一标尺 (9.5%/10.0%) 与法证边界 vs 现价 $174.40</text>
+<text x="52" y="142" font-size="11" fill="#64748B">除极端乐观 ($194.03) 外，所有基准、统一严尺与法证去重情景均远低于 12/23 现价</text>
+<rect x="362.7" y="164" width="7.2" height="369" fill="#15803D" opacity="0.16"/>
+<line x1="479.9" y1="162" x2="479.9" y2="537" stroke="#0F172A" stroke-width="1.8" stroke-dasharray="5,3"/>
+<text x="479.9" y="158" font-size="10.4" font-weight="700" fill="#0F172A" text-anchor="middle">现价 $174.40</text>
+<text x="246" y="186" font-size="10.8" fill="#0F172A" text-anchor="end">乐观情景 (2030 $86B+, 8.25%)</text>
+<rect x="254" y="173" width="251.3" height="19" rx="3" fill="#15803D" opacity="0.88"/>
+<text x="511.3" y="186" font-size="10.2" font-weight="700" fill="#15803D">$194.03 (+10.1%)</text>
+<text x="246" y="227" font-size="10.8" fill="#0F172A" text-anchor="end">对照线 (不扣小并购, 8.75%)</text>
+<rect x="254" y="214" width="182.9" height="19" rx="3" fill="#64748B" opacity="0.88"/>
+<text x="442.9" y="227" font-size="10.2" font-weight="700" fill="#64748B">$141.18 (-23.5%)</text>
+<text x="246" y="268" font-size="10.8" fill="#0F172A" text-anchor="end">法证去重上限 (加回应付+$1.64)</text>
+<rect x="254" y="255" width="147.0" height="19" rx="3" fill="#0D9488" opacity="0.88"/>
+<text x="407.0" y="268" font-size="10.2" font-weight="700" fill="#0D9488">$113.50 (-53.7%)</text>
+<text x="246" y="309" font-size="10.8" fill="#0F172A" text-anchor="end">Rhythm 75%概率交割加权</text>
+<rect x="254" y="296" width="145.7" height="19" rx="3" fill="#0284C7" opacity="0.88"/>
+<text x="405.7" y="309" font-size="10.2" font-weight="700" fill="#0284C7">$112.49 (-55.0%)</text>
+<text x="246" y="350" font-size="10.8" fill="#0F172A" text-anchor="end">Rhythm 2027H1 折现时点</text>
+<rect x="254" y="337" width="145.1" height="19" rx="3" fill="#2563EB" opacity="0.88"/>
+<text x="405.1" y="350" font-size="10.2" font-weight="700" fill="#2563EB">$112.04 (-55.7%)</text>
+<text x="246" y="391" font-size="10.8" fill="#0F172A" text-anchor="end">12/23 严苛基准 (WACC 8.75%)</text>
+<rect x="254" y="378" width="144.9" height="19" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="404.9" y="391" font-size="10.2" font-weight="700" fill="#1D4ED8">$111.86 (-55.9%)</text>
+<text x="246" y="432" font-size="10.8" fill="#0F172A" text-anchor="end">全系列统一严尺 (WACC 9.5%)</text>
+<rect x="254" y="419" width="126.6" height="19" rx="3" fill="#6D28D9" opacity="0.88"/>
+<text x="386.6" y="432" font-size="10.2" font-weight="700" fill="#6D28D9">$97.73 (-78.5%)</text>
+<text x="246" y="473" font-size="10.8" fill="#0F172A" text-anchor="end">极限严尺 (WACC 10.0%)</text>
+<rect x="254" y="460" width="116.4" height="19" rx="3" fill="#7C3AED" opacity="0.88"/>
+<text x="376.4" y="473" font-size="10.2" font-weight="700" fill="#7C3AED">$89.85 (-94.1%)</text>
+<text x="246" y="514" font-size="10.8" fill="#0F172A" text-anchor="end">悲观情景 (悬崖+失利, 9.5%)</text>
+<rect x="254" y="501" width="65.2" height="19" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="325.2" y="514" font-size="10.2" font-weight="700" fill="#B91C1C">$50.32 (-246.6%)</text>
+<rect x="50" y="558" width="564" height="28" rx="4" fill="#CCFBF1"/>
+<text x="58" y="576" font-size="10.4" font-weight="700" fill="#0F766E">绿色阴影 = 基准 20%–25% 安全边际带 ($83.9–$89.5)；全系列 9.5% 统一标尺 $97.73 对应安全边际带 $73.3–$78.2</text>
+<rect x="644" y="98" width="560" height="502" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="660" y="124" font-size="13.8" font-weight="700" fill="#0F172A">右：标准化红队压测套件 (RT1–RT5) 与专项边界表</text>
+<text x="660" y="142" font-size="11" fill="#64748B">五维专项压力测试测算：5/5 红队情景较现价下行 -36.7% 至 -48.0%</text>
+<line x1="1087.1" y1="162" x2="1087.1" y2="378" stroke="#0F172A" stroke-width="1.6" stroke-dasharray="5,3"/>
+<text x="1087.1" y="158" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="middle">$174.40</text>
+<text x="851" y="186" font-size="10.8" fill="#0F172A" text-anchor="end">RT1: 全系列统一标尺 9.5%</text>
+<rect x="859" y="173" width="127.8" height="19" rx="3" fill="#B91C1C" opacity="0.86"/>
+<text x="992.8" y="186" font-size="10.2" font-weight="700" fill="#B91C1C">$97.73 (-44.0%)</text>
+<text x="851" y="228" font-size="10.8" fill="#0F172A" text-anchor="end">RT2: 红皇后外购税升至 9.0%</text>
+<rect x="859" y="215" width="126.4" height="19" rx="3" fill="#B91C1C" opacity="0.86"/>
+<text x="991.4" y="228" font-size="10.2" font-weight="700" fill="#B91C1C">$96.59 (-44.6%)</text>
+<text x="851" y="270" font-size="10.8" fill="#0F172A" text-anchor="end">RT3: Rhythm 收购收入折半</text>
+<rect x="859" y="257" width="144.3" height="19" rx="3" fill="#B91C1C" opacity="0.86"/>
+<text x="1009.3" y="270" font-size="10.2" font-weight="700" fill="#B91C1C">$110.32 (-36.7%)</text>
+<text x="851" y="312" font-size="10.8" fill="#0F172A" text-anchor="end">RT4: 美 IRA/MFN OPM -350bp</text>
+<rect x="859" y="299" width="118.6" height="19" rx="3" fill="#991B1B" opacity="0.86"/>
+<text x="983.6" y="312" font-size="10.2" font-weight="700" fill="#991B1B">$90.65 (-48.0%)</text>
+<text x="851" y="354" font-size="10.8" fill="#0F172A" text-anchor="end">RT5: 零增长 Y10 终值</text>
+<rect x="859" y="341" width="119.6" height="19" rx="3" fill="#991B1B" opacity="0.86"/>
+<text x="984.6" y="354" font-size="10.2" font-weight="700" fill="#991B1B">$91.46 (-47.6%)</text>
+<rect x="658" y="396" width="532" height="190" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="670" y="418" font-size="12" font-weight="700" fill="#0F172A">专项法证核验明细：Rhythm 交割时点/概率 &amp; 桥应付款去重</text>
+<text x="670" y="441" font-size="10.4" fill="#334155">Rhythm 100% 交割 · T0 基准 (主模型)</text>
+<text x="1036" y="441" font-size="10.4" font-weight="700" fill="#1D4ED8" text-anchor="end">$111.86</text>
+<text x="1178" y="441" font-size="10.2" font-weight="700" fill="#B45309" text-anchor="end">基准锚</text>
+<rect x="664" y="450" width="520" height="21" fill="#F8FAFC"/>
+<text x="670" y="464" font-size="10.4" fill="#334155">Rhythm 100% 交割 · 2027H1 (0.35yr 折现)</text>
+<text x="1036" y="464" font-size="10.4" font-weight="700" fill="#1D4ED8" text-anchor="end">$112.04</text>
+<text x="1178" y="464" font-size="10.2" font-weight="700" fill="#B45309" text-anchor="end">+$0.18</text>
+<text x="670" y="487" font-size="10.4" fill="#334155">Rhythm 90% / 75% 概率加权</text>
+<text x="1036" y="487" font-size="10.4" font-weight="700" fill="#1D4ED8" text-anchor="end">$112.11 / $112.49</text>
+<text x="1178" y="487" font-size="10.2" font-weight="700" fill="#B45309" text-anchor="end">+$0.25 / +$0.63</text>
+<rect x="664" y="496" width="520" height="21" fill="#F8FAFC"/>
+<text x="670" y="510" font-size="10.4" fill="#334155">Rhythm 流产回退独立经营 (0% 交割)</text>
+<text x="1036" y="510" font-size="10.4" font-weight="700" fill="#1D4ED8" text-anchor="end">$114.41</text>
+<text x="1178" y="510" font-size="10.2" font-weight="700" fill="#B45309" text-anchor="end">+$2.55</text>
+<text x="670" y="533" font-size="10.4" fill="#334155">红皇后税 vs 桥应付款去重上限 (加回$2.56B)</text>
+<text x="1036" y="533" font-size="10.4" font-weight="700" fill="#1D4ED8" text-anchor="end">$113.50</text>
+<text x="1178" y="533" font-size="10.2" font-weight="700" fill="#B45309" text-anchor="end">+$1.64 (上限)</text>
+<rect x="664" y="542" width="520" height="21" fill="#F8FAFC"/>
+<text x="670" y="556" font-size="10.4" fill="#334155">AZN.html ($175.09) vs 严苛基准差额归因</text>
+<text x="1036" y="556" font-size="10.4" font-weight="700" fill="#1D4ED8" text-anchor="end">-$63.23/股</text>
+<text x="1178" y="556" font-size="10.2" font-weight="700" fill="#B45309" text-anchor="end">WACC-$32 / 红皇后-$35</text>
+  <text x="40" y="626" font-size="10.2" fill="#64748B">来源：AZN FY2025 20-F、Q3 2026 6-K、10/05 Summit / 12/15 Rhythm / 12/22 Volrustomig 6-K与全周期 DCF 估值模型测算 | 基准日 2026-12-23</text>
+</svg>

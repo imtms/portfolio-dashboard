@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 650" width="1240" height="650" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1240" height="650" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1208" height="618" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="50" font-size="19" font-weight="700" fill="#0F172A">图 4｜葛兰素史克终值经济学检验、十年持有 IRR 与目标买价阶梯</text>
+  <text x="40" y="72" font-size="12" fill="#64748B">现价 £18.52 对应 9.22% 现实 10Y 股东持有 IRR（大药企三强中最接近合理带），但叠加高杠杆与 IFRS 16 纠偏仍须等待 £11.5–£12.9</text>
+  <line x1="40" y1="84" x2="1200" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="36" y="98" width="578" height="502" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="52" y="124" font-size="13.8" font-weight="700" fill="#0F172A">左：终值经济学检验 (TV 占比 54.1%) 与反向 DCF 隐含 WACC</text>
+<text x="52" y="142" font-size="11" fill="#64748B">严格区分“反向 DCF 隐含 WACC”与右图“10 年股东持有 IRR”，绝不混用口径</text>
+<text x="60" y="158" font-size="11" font-weight="700" fill="#334155">经营 EV (£96.73B) 结构拆解：显性期 PV vs 永续终值 PV</text>
+<rect x="60" y="164" width="243.3" height="28" rx="4" fill="#0F766E"/>
+<rect x="303.3" y="164" width="286.7" height="28" rx="4" fill="#1D4ED8"/>
+<text x="181.6" y="182" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">显性 10Y: £44.4B (45.9%)</text>
+<text x="446.6" y="182" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">终值 PV: £52.3B (54.1%)</text>
+<line x1="86" y1="405.0" x2="584" y2="405.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="78" y="409.0" font-size="10.2" fill="#64748B" text-anchor="end">£0</text>
+<line x1="86" y1="365.2" x2="584" y2="365.2" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="78" y="369.2" font-size="10.2" fill="#64748B" text-anchor="end">£5</text>
+<line x1="86" y1="325.5" x2="584" y2="325.5" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="78" y="329.5" font-size="10.2" fill="#64748B" text-anchor="end">£10</text>
+<line x1="86" y1="285.7" x2="584" y2="285.7" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="78" y="289.7" font-size="10.2" fill="#64748B" text-anchor="end">£15</text>
+<line x1="86" y1="245.9" x2="584" y2="245.9" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="78" y="249.9" font-size="10.2" fill="#64748B" text-anchor="end">£20</text>
+<rect x="120.2" y="257.7" width="56" height="147.3" rx="4" fill="#0F172A" opacity="0.88"/>
+<text x="148.2" y="251.7" font-size="11" font-weight="700" fill="#0F172A" text-anchor="middle">£18.52</text>
+<text x="148.2" y="421" font-size="10.2" fill="#334155" text-anchor="middle">12/21 现价</text>
+<rect x="244.8" y="276.7" width="56" height="128.3" rx="4" fill="#1D4ED8" opacity="0.88"/>
+<text x="272.8" y="270.7" font-size="11" font-weight="700" fill="#1D4ED8" text-anchor="middle">£16.13</text>
+<text x="272.8" y="421" font-size="10.2" fill="#334155" text-anchor="middle">12/21 基准</text>
+<text x="272.8" y="435" font-size="10.2" fill="#334155" text-anchor="middle">(g=2.0%)</text>
+<rect x="369.2" y="297.1" width="56" height="107.9" rx="4" fill="#B45309" opacity="0.88"/>
+<text x="397.2" y="291.1" font-size="11" font-weight="700" fill="#B45309" text-anchor="middle">£13.56</text>
+<text x="397.2" y="421" font-size="10.2" fill="#334155" text-anchor="middle">终值下调 20%</text>
+<text x="397.2" y="435" font-size="10.2" fill="#334155" text-anchor="middle">(独立压力)</text>
+<rect x="493.8" y="302.3" width="56" height="102.7" rx="4" fill="#B91C1C" opacity="0.88"/>
+<text x="521.8" y="296.3" font-size="11" font-weight="700" fill="#B91C1C" text-anchor="middle">£12.91</text>
+<text x="521.8" y="421" font-size="10.2" fill="#334155" text-anchor="middle">Y10 零增长终值</text>
+<text x="521.8" y="435" font-size="10.2" fill="#334155" text-anchor="middle">(保留再投资)</text>
+<rect x="52" y="458" width="546" height="128" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="480" font-size="12" font-weight="700" fill="#0F172A">反向 DCF 诊断（以现价 £18.52 反解无杠杆 FCFF 折现率）</text>
+<text x="64" y="504" font-size="11" fill="#334155">• 现价隐含 WACC = <tspan font-weight="700" fill="#B91C1C">7.91%</tspan>（超英债 5.00% 利差 <tspan font-weight="700" fill="#B45309">+291bp</tspan>；若叠加 IFRS 16 纠偏隐含 WACC 更低）</text>
+<text x="64" y="528" font-size="11" fill="#334155">• 终值压力验证：保持显性期与桥不变，支撑 £18.52 需终值现值抬升 <tspan font-weight="700" fill="#B45309">+18.6%</tspan> 或 Y10 后永续 FCFF +58.2%</text>
+<text x="64" y="552" font-size="11" fill="#334155">• 经营变量反解：在 WACC 8.50% 下，需常态小并购压至 <tspan font-weight="700" fill="#1D4ED8">1.59%</tspan>（历史 5.6%）或 Core EBIT 升至 <tspan font-weight="700" fill="#1D4ED8">33.16%</tspan></text>
+<text x="64" y="574" font-size="10.4" font-weight="700" fill="#64748B">注：Y10 有效再投资率 29.1%（含 6.5% 外部补血），退出倍数 8.95× EV/Adj EBIT</text>
+<rect x="626" y="98" width="578" height="502" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="642" y="124" font-size="13.8" font-weight="700" fill="#0F172A">右：10 年股东持有 IRR 阶梯与目标安全边际参考价位</text>
+<text x="642" y="142" font-size="11" fill="#64748B">英国注册股息预提税 0% · 10 年期末按 13× Y10 NOPAT 退出（留存现金 75 折）</text>
+<line x1="1052.5" y1="164" x2="1052.5" y2="355" stroke="#15803D" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="846" y="187" font-size="10.6" fill="#0F172A" text-anchor="end">10Y 现实派息轨 (45%派息+留存75折)</text>
+<rect x="854" y="175" width="183.0" height="18" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="1043.0" y="188" font-size="10.6" font-weight="700" fill="#B45309">9.22%</text>
+<text x="846" y="224" font-size="10.6" fill="#0F172A" text-anchor="end">10Y 理性全分配轨 (50%股息+50%回购)</text>
+<rect x="854" y="212" width="226.5" height="18" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="1086.5" y="225" font-size="10.6" font-weight="700" fill="#0F766E">11.41%</text>
+<text x="846" y="261" font-size="10.6" fill="#0F172A" text-anchor="end">对照：反向 DCF 隐含 WACC (企业口径)</text>
+<rect x="854" y="249" width="157.0" height="18" rx="3" fill="#64748B" opacity="0.88"/>
+<text x="1017.0" y="262" font-size="10.6" font-weight="700" fill="#64748B">7.91%</text>
+<text x="846" y="298" font-size="10.6" fill="#0F172A" text-anchor="end">医药同行折现标尺 (GBP WACC)</text>
+<rect x="854" y="286" width="168.7" height="18" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="1028.7" y="299" font-size="10.6" font-weight="700" fill="#1D4ED8">8.50%</text>
+<text x="846" y="335" font-size="10.6" fill="#0F172A" text-anchor="end">全系列统一严尺 / 10% 持有门槛</text>
+<rect x="854" y="323" width="198.5" height="18" rx="3" fill="#15803D" opacity="0.88"/>
+<text x="1058.5" y="336" font-size="10.6" font-weight="700" fill="#15803D">10.00%</text>
+<rect x="642" y="376" width="546" height="210" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="654" y="400" font-size="12.2" font-weight="700" fill="#0F172A">现价 £18.52 对应的目标 IRR 买价阶梯与安全边际参考区 (GBP/股)</text>
+<text x="654" y="426" font-size="10.8" fill="#334155">10% 持有 IRR 对应买价 (现实派息轨)</text>
+<text x="1011" y="426" font-size="11.2" font-weight="700" fill="#1D4ED8" text-anchor="end">£17.42 (-5.9%)</text>
+<text x="1176" y="426" font-size="10.2" fill="#64748B" text-anchor="end">合理回报底线</text>
+<rect x="648" y="439" width="534" height="26" rx="3" fill="#F8FAFC"/>
+<text x="654" y="456" font-size="10.8" fill="#334155">12% 持有 IRR 对应买价 (现实派息轨)</text>
+<text x="1011" y="456" font-size="11.2" font-weight="700" fill="#0F766E" text-anchor="end">£14.92 (-19.4%)</text>
+<text x="1176" y="456" font-size="10.2" fill="#64748B" text-anchor="end">具吸引力赔率</text>
+<text x="654" y="486" font-size="10.8" fill="#334155">15% 持有 IRR 对应买价 (现实派息轨)</text>
+<text x="1011" y="486" font-size="11.2" font-weight="700" fill="#15803D" text-anchor="end">£11.95 (-35.5%)</text>
+<text x="1176" y="486" font-size="10.2" fill="#64748B" text-anchor="end">深度折价击球</text>
+<rect x="648" y="499" width="534" height="26" rx="3" fill="#F8FAFC"/>
+<text x="654" y="516" font-size="10.8" fill="#334155">IFRS 16 纠偏 (£15.30) 20%–25% 安全边际带</text>
+<text x="1176" y="516" font-size="11.2" font-weight="700" fill="#15803D" text-anchor="end">£11.48 – £12.24</text>
+<text x="654" y="546" font-size="10.8" fill="#334155">全系列 9.5% 统一标尺 (£12.96) 安全边际带</text>
+<text x="1176" y="546" font-size="11.2" font-weight="700" fill="#6D28D9" text-anchor="end">£9.72 – £10.37</text>
+  <text x="40" y="626" font-size="10.2" fill="#64748B">来源：GSK FY2025 20-F、Q3 2026 6-K、ViiV/Nuvalent 6-K与全周期 DCF 估值模型（含 2026-12-30 IFRS 16 租赁桥纠偏） | 原锚定日 2026-12-21</text>
+</svg>

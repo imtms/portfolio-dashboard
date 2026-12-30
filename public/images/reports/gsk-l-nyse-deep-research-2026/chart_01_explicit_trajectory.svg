@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 650" width="1240" height="650" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1240" height="650" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1208" height="618" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="50" font-size="19" font-weight="700" fill="#0F172A">图 1｜葛兰素史克 (GSK) 十年显性营收换血、利润率与红皇后补血后 FCFF 轨迹</text>
+  <text x="40" y="72" font-size="12" fill="#64748B">2027 Trelegy IRA 谈判降价与 2028–30 HIV DTG 专利悬崖双重压顶，6.5% 稳态外部管线补血税压制自由现金流弹性</text>
+  <line x1="40" y1="84" x2="1200" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="36" y="98" width="578" height="502" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="52" y="124" font-size="13.8" font-weight="700" fill="#0F172A">左：2027–2036E 五引擎营收换血轨 (£B，10Y CAGR +2.59%)</text>
+<text x="52" y="142" font-size="11" fill="#64748B">2027 Trelegy IRA 降价 + 2028–30 HIV DTG 悬崖 (-27%)，靠 RI&amp;I 与 Nuvalent 肿瘤对冲至 2031E £39.31B</text>
+<line x1="82" y1="496.0" x2="594" y2="496.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="74" y="500.0" font-size="10.2" fill="#64748B" text-anchor="end">£0B</text>
+<line x1="82" y1="430.8" x2="594" y2="430.8" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="74" y="434.8" font-size="10.2" fill="#64748B" text-anchor="end">£10B</text>
+<line x1="82" y1="365.6" x2="594" y2="365.6" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="74" y="369.6" font-size="10.2" fill="#64748B" text-anchor="end">£20B</text>
+<line x1="82" y1="300.4" x2="594" y2="300.4" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="74" y="304.4" font-size="10.2" fill="#64748B" text-anchor="end">£30B</text>
+<line x1="82" y1="235.2" x2="594" y2="235.2" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="74" y="239.2" font-size="10.2" fill="#64748B" text-anchor="end">£40B</text>
+<line x1="82" y1="170.0" x2="594" y2="170.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="74" y="174.0" font-size="10.2" fill="#64748B" text-anchor="end">£50B</text>
+<rect x="91.6" y="438.8" width="32" height="57.2" fill="#B91C1C" opacity="0.88"/>
+<rect x="91.6" y="405.6" width="32" height="33.3" fill="#0F766E" opacity="0.88"/>
+<rect x="91.6" y="385.2" width="32" height="20.3" fill="#6D28D9" opacity="0.88"/>
+<rect x="91.6" y="323.0" width="32" height="62.2" fill="#1D4ED8" opacity="0.88"/>
+<rect x="91.6" y="266.6" width="32" height="56.4" fill="#94A3B8" opacity="0.88"/>
+<text x="107.6" y="260.6" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="middle">35.2</text>
+<text x="107.6" y="513" font-size="10.2" fill="#334155" text-anchor="middle">27E</text>
+<rect x="142.8" y="441.1" width="32" height="54.9" fill="#B91C1C" opacity="0.88"/>
+<rect x="142.8" y="402.5" width="32" height="38.6" fill="#0F766E" opacity="0.88"/>
+<rect x="142.8" y="376.5" width="32" height="26.0" fill="#6D28D9" opacity="0.88"/>
+<rect x="142.8" y="312.4" width="32" height="64.0" fill="#1D4ED8" opacity="0.88"/>
+<rect x="142.8" y="258.9" width="32" height="53.6" fill="#94A3B8" opacity="0.88"/>
+<text x="158.8" y="252.9" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="middle">36.4</text>
+<text x="158.8" y="513" font-size="10.2" fill="#334155" text-anchor="middle">28E</text>
+<rect x="194.0" y="448.8" width="32" height="47.2" fill="#B91C1C" opacity="0.88"/>
+<rect x="194.0" y="404.8" width="32" height="44.0" fill="#0F766E" opacity="0.88"/>
+<rect x="194.0" y="372.5" width="32" height="32.3" fill="#6D28D9" opacity="0.88"/>
+<rect x="194.0" y="306.5" width="32" height="66.0" fill="#1D4ED8" opacity="0.88"/>
+<rect x="194.0" y="255.1" width="32" height="51.4" fill="#94A3B8" opacity="0.88"/>
+<text x="210.0" y="249.1" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="middle">36.9</text>
+<text x="210.0" y="513" font-size="10.2" fill="#334155" text-anchor="middle">29E</text>
+<rect x="245.2" y="453.5" width="32" height="42.5" fill="#B91C1C" opacity="0.88"/>
+<rect x="245.2" y="404.7" width="32" height="48.8" fill="#0F766E" opacity="0.88"/>
+<rect x="245.2" y="366.6" width="32" height="38.1" fill="#6D28D9" opacity="0.88"/>
+<rect x="245.2" y="298.6" width="32" height="67.9" fill="#1D4ED8" opacity="0.88"/>
+<rect x="245.2" y="248.8" width="32" height="49.9" fill="#94A3B8" opacity="0.88"/>
+<text x="261.2" y="242.8" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="middle">37.9</text>
+<text x="261.2" y="513" font-size="10.2" fill="#334155" text-anchor="middle">30E</text>
+<rect x="296.4" y="454.4" width="32" height="41.6" fill="#B91C1C" opacity="0.88"/>
+<rect x="296.4" y="401.1" width="32" height="53.2" fill="#0F766E" opacity="0.88"/>
+<rect x="296.4" y="358.1" width="32" height="43.1" fill="#6D28D9" opacity="0.88"/>
+<rect x="296.4" y="288.1" width="32" height="70.0" fill="#1D4ED8" opacity="0.88"/>
+<rect x="296.4" y="239.7" width="32" height="48.4" fill="#94A3B8" opacity="0.88"/>
+<text x="312.4" y="233.7" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="middle">39.3</text>
+<text x="312.4" y="513" font-size="10.2" fill="#334155" text-anchor="middle">31E</text>
+<rect x="347.6" y="453.5" width="32" height="42.5" fill="#B91C1C" opacity="0.88"/>
+<rect x="347.6" y="397.6" width="32" height="55.9" fill="#0F766E" opacity="0.88"/>
+<rect x="347.6" y="351.1" width="32" height="46.5" fill="#6D28D9" opacity="0.88"/>
+<rect x="347.6" y="279.8" width="32" height="71.4" fill="#1D4ED8" opacity="0.88"/>
+<rect x="347.6" y="232.3" width="32" height="47.4" fill="#94A3B8" opacity="0.88"/>
+<text x="363.6" y="226.3" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="middle">40.4</text>
+<text x="363.6" y="513" font-size="10.2" fill="#334155" text-anchor="middle">32E</text>
+<rect x="398.8" y="452.7" width="32" height="43.3" fill="#B91C1C" opacity="0.88"/>
+<rect x="398.8" y="394.6" width="32" height="58.1" fill="#0F766E" opacity="0.88"/>
+<rect x="398.8" y="345.3" width="32" height="49.3" fill="#6D28D9" opacity="0.88"/>
+<rect x="398.8" y="272.5" width="32" height="72.8" fill="#1D4ED8" opacity="0.88"/>
+<rect x="398.8" y="226.0" width="32" height="46.5" fill="#94A3B8" opacity="0.88"/>
+<text x="414.8" y="220.0" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="middle">41.4</text>
+<text x="414.8" y="513" font-size="10.2" fill="#334155" text-anchor="middle">33E</text>
+<rect x="450.0" y="451.8" width="32" height="44.2" fill="#B91C1C" opacity="0.88"/>
+<rect x="450.0" y="391.9" width="32" height="59.9" fill="#0F766E" opacity="0.88"/>
+<rect x="450.0" y="340.2" width="32" height="51.8" fill="#6D28D9" opacity="0.88"/>
+<rect x="450.0" y="265.9" width="32" height="74.3" fill="#1D4ED8" opacity="0.88"/>
+<rect x="450.0" y="220.4" width="32" height="45.5" fill="#94A3B8" opacity="0.88"/>
+<text x="466.0" y="214.4" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="middle">42.3</text>
+<text x="466.0" y="513" font-size="10.2" fill="#334155" text-anchor="middle">34E</text>
+<rect x="501.2" y="450.9" width="32" height="45.1" fill="#B91C1C" opacity="0.88"/>
+<rect x="501.2" y="389.3" width="32" height="61.7" fill="#0F766E" opacity="0.88"/>
+<rect x="501.2" y="335.4" width="32" height="53.8" fill="#6D28D9" opacity="0.88"/>
+<rect x="501.2" y="259.7" width="32" height="75.8" fill="#1D4ED8" opacity="0.88"/>
+<rect x="501.2" y="215.1" width="32" height="44.6" fill="#94A3B8" opacity="0.88"/>
+<text x="517.2" y="209.1" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="middle">43.1</text>
+<text x="517.2" y="513" font-size="10.2" fill="#334155" text-anchor="middle">35E</text>
+<rect x="552.4" y="450.0" width="32" height="46.0" fill="#B91C1C" opacity="0.88"/>
+<rect x="552.4" y="387.1" width="32" height="62.9" fill="#0F766E" opacity="0.88"/>
+<rect x="552.4" y="331.7" width="32" height="55.4" fill="#6D28D9" opacity="0.88"/>
+<rect x="552.4" y="254.4" width="32" height="77.3" fill="#1D4ED8" opacity="0.88"/>
+<rect x="552.4" y="210.7" width="32" height="43.7" fill="#94A3B8" opacity="0.88"/>
+<text x="568.4" y="204.7" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="middle">43.8</text>
+<text x="568.4" y="513" font-size="10.2" fill="#334155" text-anchor="middle">36E</text>
+<rect x="137.2" y="174" width="145.6" height="20" rx="4" fill="#FEE2E2"/>
+<text x="210.0" y="187" font-size="9.8" font-weight="700" fill="#B91C1C" text-anchor="middle">2028–2030 HIV DTG 专利悬崖窗口</text>
+<rect x="82" y="534" width="11" height="11" rx="2" fill="#B91C1C"/>
+<text x="97" y="544" font-size="10.3" fill="#334155">HIV (ViiV, 2028–30悬崖)</text>
+<rect x="254" y="534" width="11" height="11" rx="2" fill="#0F766E"/>
+<text x="269" y="544" font-size="10.3" fill="#334155">RI&amp;I+肝病专科</text>
+<rect x="426" y="534" width="11" height="11" rx="2" fill="#6D28D9"/>
+<text x="441" y="544" font-size="10.3" fill="#334155">肿瘤 (含Nuvalent)</text>
+<rect x="82" y="558" width="11" height="11" rx="2" fill="#1D4ED8"/>
+<text x="97" y="568" font-size="10.3" fill="#334155">疫苗 (Shingrix/脑膜炎/RSV)</text>
+<rect x="317" y="558" width="11" height="11" rx="2" fill="#94A3B8"/>
+<text x="332" y="568" font-size="10.3" fill="#334155">普药 (Trelegy 2027 IRA -73%)</text>
+<rect x="626" y="98" width="578" height="502" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="642" y="124" font-size="13.8" font-weight="700" fill="#0F172A">右：10Y 自由现金流 FCFF、外部补血支出与营业利润率轨</text>
+<text x="642" y="142" font-size="11" fill="#64748B">10 年累计许可 (£11.9B) + 常态小并购 (£12.8B) = £24.7B</text>
+<line x1="672" y1="496.0" x2="1158" y2="496.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="665" y="500.0" font-size="10.2" fill="#64748B" text-anchor="end">£0B</text>
+<line x1="672" y1="414.5" x2="1158" y2="414.5" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="665" y="418.5" font-size="10.2" fill="#64748B" text-anchor="end">£3B</text>
+<line x1="672" y1="333.0" x2="1158" y2="333.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="665" y="337.0" font-size="10.2" fill="#64748B" text-anchor="end">£6B</text>
+<line x1="672" y1="251.5" x2="1158" y2="251.5" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="665" y="255.5" font-size="10.2" fill="#64748B" text-anchor="end">£9B</text>
+<line x1="672" y1="170.0" x2="1158" y2="170.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="665" y="174.0" font-size="10.2" fill="#64748B" text-anchor="end">£12B</text>
+<text x="1165" y="500.0" font-size="10.2" fill="#0F766E">0%</text>
+<text x="1165" y="418.5" font-size="10.2" fill="#0F766E">10%</text>
+<text x="1165" y="337.0" font-size="10.2" fill="#0F766E">20%</text>
+<text x="1165" y="255.5" font-size="10.2" fill="#0F766E">30%</text>
+<text x="1165" y="174.0" font-size="10.2" fill="#0F766E">40%</text>
+<rect x="679.3" y="323.8" width="16" height="172.2" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="697.3" y="448.2" width="16" height="47.8" rx="2" fill="#B45309" opacity="0.85"/>
+<text x="687.3" y="319.8" font-size="8.8" font-weight="700" fill="#0F766E" text-anchor="middle">6.3</text>
+<text x="705.3" y="444.2" font-size="8.6" font-weight="700" fill="#B45309" text-anchor="middle">1.8</text>
+<text x="696.3" y="513" font-size="10.2" fill="#334155" text-anchor="middle">27E</text>
+<rect x="727.9" y="309.8" width="16" height="186.2" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="745.9" y="446.6" width="16" height="49.4" rx="2" fill="#B45309" opacity="0.85"/>
+<text x="735.9" y="305.8" font-size="8.8" font-weight="700" fill="#0F766E" text-anchor="middle">6.9</text>
+<text x="744.9" y="513" font-size="10.2" fill="#334155" text-anchor="middle">28E</text>
+<rect x="776.5" y="325.4" width="16" height="170.6" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="794.5" y="430.8" width="16" height="65.2" rx="2" fill="#B45309" opacity="0.85"/>
+<text x="784.5" y="321.4" font-size="8.8" font-weight="700" fill="#0F766E" text-anchor="middle">6.3</text>
+<text x="802.5" y="426.8" font-size="8.6" font-weight="700" fill="#B45309" text-anchor="middle">2.4</text>
+<text x="793.5" y="513" font-size="10.2" fill="#334155" text-anchor="middle">29E</text>
+<rect x="825.1" y="324.9" width="16" height="171.1" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="843.1" y="429.0" width="16" height="67.0" rx="2" fill="#B45309" opacity="0.85"/>
+<text x="833.1" y="320.9" font-size="8.8" font-weight="700" fill="#0F766E" text-anchor="middle">6.3</text>
+<text x="842.1" y="513" font-size="10.2" fill="#334155" text-anchor="middle">30E</text>
+<rect x="873.7" y="317.3" width="16" height="178.7" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="891.7" y="426.6" width="16" height="69.4" rx="2" fill="#B45309" opacity="0.85"/>
+<text x="881.7" y="313.3" font-size="8.8" font-weight="700" fill="#0F766E" text-anchor="middle">6.6</text>
+<text x="890.7" y="513" font-size="10.2" fill="#334155" text-anchor="middle">31E</text>
+<rect x="922.3" y="308.4" width="16" height="187.6" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="940.3" y="424.6" width="16" height="71.4" rx="2" fill="#B45309" opacity="0.85"/>
+<text x="930.3" y="304.4" font-size="8.8" font-weight="700" fill="#0F766E" text-anchor="middle">6.9</text>
+<text x="948.3" y="420.6" font-size="8.6" font-weight="700" fill="#B45309" text-anchor="middle">2.6</text>
+<text x="939.3" y="513" font-size="10.2" fill="#334155" text-anchor="middle">32E</text>
+<rect x="970.9" y="303.3" width="16" height="192.7" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="988.9" y="422.9" width="16" height="73.1" rx="2" fill="#B45309" opacity="0.85"/>
+<text x="978.9" y="299.3" font-size="8.8" font-weight="700" fill="#0F766E" text-anchor="middle">7.1</text>
+<text x="987.9" y="513" font-size="10.2" fill="#334155" text-anchor="middle">33E</text>
+<rect x="1019.5" y="298.9" width="16" height="197.1" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="1037.5" y="421.4" width="16" height="74.6" rx="2" fill="#B45309" opacity="0.85"/>
+<text x="1027.5" y="294.9" font-size="8.8" font-weight="700" fill="#0F766E" text-anchor="middle">7.3</text>
+<text x="1036.5" y="513" font-size="10.2" fill="#334155" text-anchor="middle">34E</text>
+<rect x="1068.1" y="294.8" width="16" height="201.2" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="1086.1" y="419.9" width="16" height="76.1" rx="2" fill="#B45309" opacity="0.85"/>
+<text x="1076.1" y="290.8" font-size="8.8" font-weight="700" fill="#0F766E" text-anchor="middle">7.4</text>
+<text x="1085.1" y="513" font-size="10.2" fill="#334155" text-anchor="middle">35E</text>
+<rect x="1116.7" y="291.2" width="16" height="204.8" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="1134.7" y="418.7" width="16" height="77.3" rx="2" fill="#B45309" opacity="0.85"/>
+<text x="1124.7" y="287.2" font-size="8.8" font-weight="700" fill="#0F766E" text-anchor="middle">7.5</text>
+<text x="1142.7" y="414.7" font-size="8.6" font-weight="700" fill="#B45309" text-anchor="middle">2.8</text>
+<text x="1133.7" y="513" font-size="10.2" fill="#334155" text-anchor="middle">36E</text>
+<polyline points="696.3,239.3 744.9,235.2 793.5,245.0 842.1,249.9 890.7,247.4 939.3,243.3 987.9,243.3 1036.5,243.3 1085.1,243.3 1133.7,243.3" fill="none" stroke="#1D4ED8" stroke-width="2.4"/>
+<polyline points="696.3,253.9 744.9,246.6 793.5,253.1 842.1,256.4 890.7,253.9 939.3,249.9 987.9,249.9 1036.5,249.9 1085.1,249.9 1133.7,249.9" fill="none" stroke="#B91C1C" stroke-width="2.0" stroke-dasharray="5,3"/>
+<circle cx="696.3" cy="239.3" r="3.2" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="696.3" y="231.3" font-size="9.4" font-weight="700" fill="#1D4ED8" text-anchor="middle">31.5%</text>
+<circle cx="744.9" cy="235.2" r="3.2" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<circle cx="793.5" cy="245.0" r="3.2" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<circle cx="842.1" cy="249.9" r="3.2" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="842.1" y="241.9" font-size="9.4" font-weight="700" fill="#1D4ED8" text-anchor="middle">30.2%</text>
+<circle cx="890.7" cy="247.4" r="3.2" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<circle cx="939.3" cy="243.3" r="3.2" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<circle cx="987.9" cy="243.3" r="3.2" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<circle cx="1036.5" cy="243.3" r="3.2" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<circle cx="1085.1" cy="243.3" r="3.2" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<circle cx="1133.7" cy="243.3" r="3.2" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="1133.7" y="235.3" font-size="9.4" font-weight="700" fill="#1D4ED8" text-anchor="middle">31.0%</text>
+<text x="696.3" y="267.9" font-size="9.2" font-weight="700" fill="#B91C1C" text-anchor="middle">29.7%</text>
+<text x="1133.7" y="263.9" font-size="9.2" font-weight="700" fill="#B91C1C" text-anchor="middle">30.2%</text>
+<rect x="672" y="534" width="11" height="11" rx="2" fill="#0F766E"/>
+<text x="687" y="544" font-size="10.3" fill="#334155">无杠杆 FCFF (£6.3B → £7.5B，左轴)</text>
+<rect x="917" y="534" width="11" height="11" rx="2" fill="#B45309"/>
+<text x="932" y="544" font-size="10.3" fill="#334155">外部管线补血 (许可3%+BD 3.5%)</text>
+<line x1="672" y1="563" x2="690" y2="563" stroke="#1D4ED8" stroke-width="2.4"/>
+<text x="695" y="567" font-size="10.3" fill="#1D4ED8">Core EBIT 率 (31.5%→30.2%→31.0%)</text>
+<line x1="917" y1="563" x2="935" y2="563" stroke="#B91C1C" stroke-width="2.0" stroke-dasharray="4,2"/>
+<text x="940" y="567" font-size="10.3" fill="#B91C1C">Adj EBIT 率 (扣重构/法务)</text>
+  <text x="40" y="626" font-size="10.2" fill="#64748B">来源：GSK FY2025 20-F、Q3 2026 6-K、ViiV/Nuvalent 6-K与全周期 DCF 估值模型（含 2026-12-30 IFRS 16 租赁桥纠偏） | 原锚定日 2026-12-21</text>
+</svg>

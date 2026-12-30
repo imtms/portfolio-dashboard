@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 540" width="1120" height="540" style="background:#FFFFFF;font-family:'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;">
+  <title>北新建材三引擎商业经济学与SOTP拆解</title>
+  <rect width="1120" height="540" fill="#FFFFFF"/>
+  <text x="36" y="40" font-size="21" font-weight="700" fill="#0F172A">“一体两翼”三引擎商业经济学与审慎 SOTP 归母价值拆解（基准 ¥18.89）</text>
+  <text x="36" y="64" font-size="12.5" fill="#64748B">WACC = 9.5%、g = 2.5%、动态归母比例 owner = 93.87%（永久扣减 6.13% 少数股权）｜ 现价 ¥15.87 隐含“两翼不到五折”</text>
+  <rect x="36" y="86" width="336" height="285" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="36" y="86" width="336" height="8" rx="4" fill="#0F172A"/>
+  <text x="52" y="116" font-size="11" font-weight="700" fill="#0F172A">ENGINE 1 · 一体（核心收费桥）</text>
+  <text x="52" y="140" font-size="16" font-weight="700" fill="#0F172A">轻质建材（石膏板+龙骨+海外）</text>
+  <rect x="52" y="152" width="304" height="46" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="62" y="172" font-size="12" font-weight="700" fill="#0F172A">归母 EV：¥201.43 亿（占经营 EV 67.3%）</text>
+  <text x="62" y="190" font-size="12" font-weight="700" fill="#0F172A">折合每股价值：¥11.86 / 股</text>
+  <text x="52" y="220" font-size="11.2" font-weight="700" fill="#0F172A">2025 营收：</text>
+  <text x="118" y="220" font-size="11.2" fill="#334155">¥151.3 亿（石膏板 119.6 / 龙骨 1</text>
+  <text x="118" y="236" font-size="11.2" fill="#334155">9.7）</text>
+  <text x="52" y="260" font-size="11.2" font-weight="700" fill="#0F172A">盈利韧性：</text>
+  <text x="118" y="260" font-size="11.2" fill="#059669">石膏板毛利率 36.9%（26H1 36.8%）</text>
+  <text x="52" y="284" font-size="11.2" font-weight="700" fill="#0F172A">护城河/格局：</text>
+  <text x="118" y="284" font-size="11.2" fill="#334155">国内市占率 ~70% · 脱硫石膏电厂卡位 + 护</text>
+  <text x="118" y="300" font-size="11.2" fill="#334155">面纸自供 + 300km 物理半径</text>
+  <text x="52" y="324" font-size="11.2" font-weight="700" fill="#0F172A">核心隐患：</text>
+  <text x="118" y="324" font-size="11.2" fill="#DC2626">地产新开工下行；护面纸短期涨价扰动</text>
+  <text x="52" y="348" font-size="11.2" font-weight="700" fill="#0F172A">权益穿透：</text>
+  <text x="118" y="348" font-size="11.2" fill="#64748B">归母 99.0%（泰山/梦牌 100% 控股）</text>
+  <rect x="392" y="86" width="336" height="285" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="392" y="86" width="336" height="8" rx="4" fill="#0D9488"/>
+  <text x="408" y="116" font-size="11" font-weight="700" fill="#0D9488">ENGINE 2 · 右翼（第二增长极）</text>
+  <text x="408" y="140" font-size="16" font-weight="700" fill="#0F172A">涂料板块（嘉宝莉+大桥+龙牌）</text>
+  <rect x="408" y="152" width="304" height="46" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="418" y="172" font-size="12" font-weight="700" fill="#0F172A">归母 EV：¥61.71 亿（占经营 EV 20.6%）</text>
+  <text x="418" y="190" font-size="12" font-weight="700" fill="#0D9488">折合每股价值：¥3.63 / 股</text>
+  <text x="408" y="220" font-size="11.2" font-weight="700" fill="#0F172A">2025 营收：</text>
+  <text x="474" y="220" font-size="11.2" fill="#334155">¥50.93 亿（+23.0% YoY）</text>
+  <text x="408" y="244" font-size="11.2" font-weight="700" fill="#0F172A">盈利韧性：</text>
+  <text x="474" y="244" font-size="11.2" fill="#059669">涂料毛利率 32.4%（26H1 31.6%）</text>
+  <text x="408" y="268" font-size="11.2" font-weight="700" fill="#0F172A">护城河/格局：</text>
+  <text x="474" y="268" font-size="11.2" fill="#334155">存量重涂 C 端属性 + 工业/重防腐替代；渠道协</text>
+  <text x="474" y="284" font-size="11.2" fill="#334155">同仍待兑现</text>
+  <text x="408" y="308" font-size="11.2" font-weight="700" fill="#0F172A">核心隐患：</text>
+  <text x="474" y="308" font-size="11.2" fill="#DC2626">嘉宝莉两年对赌完成率 84.7%，账面商誉 25.</text>
+  <text x="474" y="324" font-size="11.2" fill="#DC2626">91 亿高悬</text>
+  <text x="408" y="348" font-size="11.2" font-weight="700" fill="#0F172A">权益穿透：</text>
+  <text x="474" y="348" font-size="11.2" fill="#64748B">归母 82.0%（嘉宝莉 78.3% / 大桥 5</text>
+  <text x="474" y="364" font-size="11.2" fill="#64748B">1.4%）</text>
+  <rect x="748" y="86" width="336" height="285" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="748" y="86" width="336" height="8" rx="4" fill="#2563EB"/>
+  <text x="764" y="116" font-size="11" font-weight="700" fill="#2563EB">ENGINE 3 · 左翼（周期防御翼）</text>
+  <text x="764" y="140" font-size="16" font-weight="700" fill="#0F172A">防水及综合建材（北新防水）</text>
+  <rect x="764" y="152" width="304" height="46" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="774" y="172" font-size="12" font-weight="700" fill="#0F172A">归母 EV：¥35.96 亿（占经营 EV 12.0%）</text>
+  <text x="774" y="190" font-size="12" font-weight="700" fill="#2563EB">折合每股价值：¥2.12 / 股</text>
+  <text x="764" y="220" font-size="11.2" font-weight="700" fill="#0F172A">2025 营收：</text>
+  <text x="830" y="220" font-size="11.2" fill="#334155">¥50.57 亿（卷材 33.14 / 工程 3.</text>
+  <text x="830" y="236" font-size="11.2" fill="#334155">9）</text>
+  <text x="764" y="260" font-size="11.2" font-weight="700" fill="#0F172A">盈利韧性：</text>
+  <text x="830" y="260" font-size="11.2" fill="#059669">卷材毛利率 17.2% → 26H1 升至 21.</text>
+  <text x="830" y="276" font-size="11.2" fill="#059669">1%</text>
+  <text x="764" y="300" font-size="11.2" font-weight="700" fill="#0F172A">护城河/格局：</text>
+  <text x="830" y="300" font-size="11.2" fill="#334155">央企信用背书 + 低融资成本；反内卷不垫资抢份额</text>
+  <text x="764" y="324" font-size="11.2" font-weight="700" fill="#0F172A">核心隐患：</text>
+  <text x="830" y="324" font-size="11.2" fill="#DC2626">行业集中度低、工程应收回款慢，ROE 天花板显著低</text>
+  <text x="830" y="340" font-size="11.2" fill="#DC2626">于石膏板</text>
+  <text x="764" y="364" font-size="11.2" font-weight="700" fill="#0F172A">权益穿透：</text>
+  <text x="830" y="364" font-size="11.2" fill="#64748B">归母 90.0%（禹王/蜀羊/自建基地混合）</text>
+  <text x="36" y="392" font-size="13.5" font-weight="700" fill="#0F172A">每股价值构成对比：内在价值基准（¥18.89） vs 2026-12-26 现价（¥15.87）</text>
+  <text x="36" y="427" font-size="12.5" font-weight="700" fill="#0F172A">基准内在价值</text>
+  <rect x="185.0" y="406" width="485.9" height="32" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="427.9" y="426" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">轻质一体 ¥11.86</text>
+  <rect x="670.9" y="406" width="148.9" height="32" fill="#0D9488" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="745.3" y="426" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">涂料右翼 ¥3.63</text>
+  <rect x="819.7" y="406" width="86.7" height="32" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="863.1" y="426" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">¥2.12</text>
+  <rect x="906.5" y="406" width="52.0" height="32" fill="#D97706" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="932.5" y="426" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">¥1.27</text>
+  <text x="968.5" y="427" font-size="13" font-weight="700" fill="#0F172A">¥18.89</text>
+  <text x="36" y="475" font-size="12.5" font-weight="700" fill="#DC2626">当前市场价格</text>
+  <rect x="185.0" y="454" width="649.9" height="32" rx="4" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.6"/>
+  <text x="510.0" y="474" text-anchor="middle" font-size="12" font-weight="700" fill="#DC2626">现价 ¥15.87（扣净现金垫后仅 ¥14.60 ≈ 轻质一体 + 两翼 48 折）</text>
+  <rect x="834.9" y="454" width="123.5" height="32" rx="4" fill="#ECFDF5" stroke="#059669" stroke-dasharray="4,3" stroke-width="1.5"/>
+  <text x="896.7" y="474" text-anchor="middle" font-size="11" font-weight="700" fill="#059669">MoS +16.0%</text>
+  <rect x="36" y="495" width="1048" height="32" rx="8" fill="#F0FDF4" stroke="#10B981" stroke-width="1"/>
+  <text x="52" y="515" font-size="12" font-weight="600" fill="#065F46">核心不对称性：石膏板“一体”+ 严格净现金垫已贡献 ¥13.13/股（覆盖现价 82.8%），涂料与防水两翼当前几乎按半价计价。</text>
+</svg>

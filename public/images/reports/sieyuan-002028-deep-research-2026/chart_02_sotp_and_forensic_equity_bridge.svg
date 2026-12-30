@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 640" width="1240" height="640" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1240" height="640" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1208" height="608" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="50" font-size="19.5" font-weight="700" fill="#0F172A">图 2｜思源电气五引擎归母 SOTP、东芝 30% 永久 NCI 与统一稀释股本法证桥</text>
+  <text x="40" y="72" font-size="12" fill="#64748B">永久按 owner=92.8% 扣除东芝少数股东求偿权，并以 7.9174 亿完全稀释股本核算，基准内在价值 ¥83.84/股</text>
+  <line x1="40" y1="84" x2="1200" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="40" y="98" width="575" height="492" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="124" font-size="13.8" font-weight="700" fill="#0F172A">左：五引擎归母 SOTP 拆解（已扣 7.2% 东芝少数股权）</text>
+<text x="56" y="142" font-size="11" fill="#64748B">开关 (50.0%) + 变压器 (24.8%) + 二电 (14.9%) 贡献 89.7% 归母经营 EV；储能+EPC 仅占 10.3%</text>
+<text x="236" y="184" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="end">开关类业务（GIS/GIL/断路器）</text>
+<text x="236" y="199" font-size="9.3" fill="#64748B" text-anchor="end">毛利现值占比 50.0%</text>
+<rect x="246" y="174" width="216.5" height="21" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="470.5" y="189" font-size="10.4" font-weight="700" fill="#1D4ED8">¥29.40B (¥37.13/股)</text>
+<text x="236" y="236" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="end">变压器类业务（思源东芝/特变）</text>
+<text x="236" y="251" font-size="9.3" fill="#64748B" text-anchor="end">毛利现值占比 24.8%</text>
+<rect x="246" y="226" width="107.3" height="21" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="361.3" y="241" font-size="10.4" font-weight="700" fill="#0F766E">¥14.58B (¥18.41/股)</text>
+<text x="236" y="288" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="end">保护自动化及电力电子</text>
+<text x="236" y="303" font-size="9.3" fill="#64748B" text-anchor="end">毛利现值占比 14.9%</text>
+<rect x="246" y="278" width="64.5" height="21" rx="3" fill="#6D28D9" opacity="0.88"/>
+<text x="318.5" y="293" font-size="10.4" font-weight="700" fill="#6D28D9">¥8.76B (¥11.07/股)</text>
+<text x="236" y="340" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="end">EPC 工程总承包</text>
+<text x="236" y="355" font-size="9.3" fill="#64748B" text-anchor="end">毛利现值占比 3.2%</text>
+<rect x="246" y="330" width="13.8" height="21" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="267.8" y="345" font-size="10.4" font-weight="700" fill="#B45309">¥1.88B (¥2.37/股)</text>
+<text x="236" y="392" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="end">储能系统及元件（含超容/车电）</text>
+<text x="236" y="407" font-size="9.3" fill="#64748B" text-anchor="end">毛利现值占比 7.1%</text>
+<rect x="246" y="382" width="30.8" height="21" rx="3" fill="#64748B" opacity="0.88"/>
+<text x="284.8" y="397" font-size="10.4" font-weight="700" fill="#64748B">¥4.18B (¥5.28/股)</text>
+<text x="236" y="444" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="end">租赁及其他</text>
+<text x="236" y="459" font-size="9.3" fill="#64748B" text-anchor="end">毛利现值占比 0.1%</text>
+<rect x="246" y="434" width="5.0" height="21" rx="3" fill="#94A3B8" opacity="0.88"/>
+<text x="259.0" y="449" font-size="10.4" font-weight="700" fill="#94A3B8">¥0.06B (¥0.07/股)</text>
+<rect x="56" y="500" width="543" height="76" rx="6" fill="#DBEAFE"/>
+<text x="66" y="520" font-size="11" font-weight="700" fill="#1D4ED8">现金安全垫与主业结构结论：</text>
+<text x="66" y="541" font-size="10.3" fill="#0F172A">• 滚存净现金桥（扣 12/18 中期分红）= <tspan font-weight="700" fill="#0F766E">+¥6.26B（¥7.90/股，占内在价值 9.4%）</tspan></text>
+<text x="66" y="561" font-size="10.3" fill="#334155">• 26H1 储能营收虽暴增 +231% 但毛利仅 10.5%，严禁给予高估值倍数，主业定锚仍在开关与主变</text>
+<rect x="635" y="98" width="565" height="492" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="651" y="124" font-size="13.8" font-weight="700" fill="#0F172A">右：法证股权桥、东芝 30% 永久 NCI 与 7.9174 亿稀释股本</text>
+<text x="651" y="142" font-size="11" fill="#64748B">拒绝按账面 ¥0.445B 低估少数股权，直接按 owner=92.8% 永久扣减 -¥4.57B (-¥5.77/股)</text>
+<rect x="649" y="160" width="537" height="23" rx="4" fill="#E2E8F0"/>
+<text x="657" y="175" font-size="10.2" font-weight="700" fill="#0F172A">法证桥接分项</text>
+<text x="963" y="175" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="end">金额 (¥B)</text>
+<text x="1027" y="175" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="end">每股 (¥)</text>
+<text x="1039" y="175" font-size="10.2" font-weight="700" fill="#0F172A">审计依据</text>
+<rect x="649" y="175" width="537" height="27" rx="4" fill="#DBEAFE"/>
+<text x="655" y="193" font-size="10.0" font-weight="700" fill="#0F172A">合并经营 EV（显式 43.9% + 终值 56.1%）</text>
+<text x="963" y="193" font-size="10.1" font-weight="700" fill="#1D4ED8" text-anchor="end">¥63.42</text>
+<text x="1027" y="193" font-size="10.1" font-weight="700" fill="#1D4ED8" text-anchor="end">¥80.10</text>
+<text x="1039" y="193" font-size="9.1" fill="#334155">WACC 9.5% / g=2.5%</text>
+<rect x="649" y="208" width="537" height="27" fill="#F1F5F9"/>
+<text x="655" y="226" font-size="10.0" font-weight="600" fill="#0F172A">− 东芝等少数股东经营 EV (-7.2%)</text>
+<text x="963" y="226" font-size="10.1" font-weight="700" fill="#B91C1C" text-anchor="end">-4.57</text>
+<text x="1027" y="226" font-size="10.1" font-weight="700" fill="#B91C1C" text-anchor="end">-5.77</text>
+<text x="1039" y="226" font-size="9.1" fill="#334155">owner=92.8%，非账面 ¥0.445B</text>
+<text x="655" y="259" font-size="10.0" font-weight="600" fill="#0F172A">+ 非受限现金 + 结构性存款 + 3年定存</text>
+<text x="963" y="259" font-size="10.1" font-weight="700" fill="#0F766E" text-anchor="end">+7.99</text>
+<text x="1027" y="259" font-size="10.1" font-weight="700" fill="#0F766E" text-anchor="end">+10.09</text>
+<text x="1039" y="259" font-size="9.1" fill="#334155">已踢出 ¥0.338B 受限资金</text>
+<rect x="649" y="274" width="537" height="27" fill="#F1F5F9"/>
+<text x="655" y="292" font-size="10.0" font-weight="600" fill="#0F172A">− 3%周转现金 − 全部债务 + 非经营投资五折</text>
+<text x="963" y="292" font-size="10.1" font-weight="700" fill="#B91C1C" text-anchor="end">-1.71</text>
+<text x="1027" y="292" font-size="10.1" font-weight="700" fill="#B91C1C" text-anchor="end">-2.16</text>
+<text x="1039" y="292" font-size="9.1" fill="#334155">-0.81B -0.96B +0.06B</text>
+<text x="655" y="325" font-size="10.0" font-weight="600" fill="#0F172A">+ 86 天滚存 (9/30→12/25)</text>
+<text x="963" y="325" font-size="10.1" font-weight="700" fill="#2563EB" text-anchor="end">+1.41</text>
+<text x="1027" y="325" font-size="10.1" font-weight="700" fill="#2563EB" text-anchor="end">+1.78</text>
+<text x="1039" y="325" font-size="9.1" fill="#334155">× 1.095^(86/365)</text>
+<rect x="649" y="340" width="537" height="27" fill="#F1F5F9"/>
+<text x="655" y="358" font-size="10.0" font-weight="600" fill="#0F172A">− 期后 12/18 已除权中期分红 (-1.574亿)</text>
+<text x="963" y="358" font-size="10.1" font-weight="700" fill="#B45309" text-anchor="end">-0.16</text>
+<text x="1027" y="358" font-size="10.1" font-weight="700" fill="#B45309" text-anchor="end">-0.20</text>
+<text x="1039" y="358" font-size="9.1" fill="#334155">7.8734亿股 × ¥0.20 实付</text>
+<rect x="649" y="373" width="537" height="27" rx="4" fill="#CCFBF1"/>
+<text x="655" y="391" font-size="10.0" font-weight="700" fill="#0F172A">= 归母普通股价值（统一稀释 7.9174亿股）</text>
+<text x="963" y="391" font-size="10.1" font-weight="700" fill="#0F172A" text-anchor="end">¥66.38</text>
+<text x="1027" y="391" font-size="10.1" font-weight="700" fill="#0F172A" text-anchor="end">¥83.84</text>
+<text x="1039" y="391" font-size="9.1" fill="#334155">精确值 ¥83.84/股</text>
+<rect x="649" y="422" width="537" height="154" rx="7" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="661" y="444" font-size="11.8" font-weight="700" fill="#B91C1C">两项核心法证穿透：东芝 30% 永久 NCI 与统一稀释股本</text>
+<text x="661" y="468" font-size="10.3" fill="#334155">① <tspan font-weight="700" fill="#B91C1C">东芝 100 元行权购回 20%（持股升至 30%）</tspan>：2026-05 行使 2018 年看涨期权，致 Q3 少数</text>
+<text x="661" y="488" font-size="10.3" fill="#334155">   股东损益占比由 3.36% 跳升至 7.98%；若误按老口径 96.6% 会高估至 ¥86.95 (+¥3.11/股)。</text>
+<text x="661" y="514" font-size="10.3" fill="#334155">② <tspan font-weight="700" fill="#0F172A">统一完全稀释股本 = 7.9174 亿股（0.79174B）</tspan>：法定总股本 7.8734 亿股（12/18 除权）</text>
+<text x="661" y="534" font-size="10.3" fill="#334155">   + 库藏股法 2023 期权剩余 763.3 万份（行权价 ¥43.60）净稀释 440.5 万股，对齐 Q3 稀释 EPS。</text>
+<text x="661" y="560" font-size="10.3" font-weight="700" fill="#0F766E">注：若常州思源东芝超高压新厂投产后 NCI 升至 10% (owner=90.0%)，估值进一步降至 ¥81.55 (-¥2.29)</text>
+  <text x="40" y="614" font-size="10.2" fill="#64748B">来源：思源电气 2025 年报、2026 半年报/三季报原件与全周期 DCF 估值模型测算 | 报告锚定日 2026-12-25（现价 ¥103.10，统一稀释股本 7.9174 亿，B = 十亿）</text>
+</svg>

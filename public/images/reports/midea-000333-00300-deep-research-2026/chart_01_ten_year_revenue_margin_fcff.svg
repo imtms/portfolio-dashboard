@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 620" width="1220" height="620" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1220" height="620" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1188" height="588" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="52" font-size="19.5" font-weight="700" fill="#0F172A">图 1｜美的集团 2027–2036E 六分部显式营收、利润率与自由现金流轨迹</text>
+  <text x="40" y="74" font-size="12" fill="#64748B">核心 EBIT 率严守 9.4%–10.1% 十年历史走廊，稳态 FCFF 温和复利增长 (+4.8%/yr)，绝不外推 Q3 汇兑与历史浮存红利</text>
+  <line x1="40" y1="86" x2="1180" y2="86" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="40" y="102" width="560" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="128" font-size="13.5" font-weight="700" fill="#0F172A">左：2027–2036E 六分部合并营收 (¥B) 与核心 EBIT 率轨</text>
+<text x="56" y="146" font-size="11" fill="#64748B">营收 ¥482.3B→¥665.3B (10Y CAGR +3.69%)；核心 EBIT 率严守历史上限 9.4%→10.1%</text>
+<line x1="90" y1="489.0" x2="554" y2="489.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="83" y="493.0" font-size="10" fill="#64748B" text-anchor="end">¥0B</text>
+<line x1="90" y1="426.0" x2="554" y2="426.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="83" y="430.0" font-size="10" fill="#64748B" text-anchor="end">¥150B</text>
+<line x1="90" y1="363.0" x2="554" y2="363.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="83" y="367.0" font-size="10" fill="#64748B" text-anchor="end">¥300B</text>
+<line x1="90" y1="300.0" x2="554" y2="300.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="83" y="304.0" font-size="10" fill="#64748B" text-anchor="end">¥450B</text>
+<line x1="90" y1="237.0" x2="554" y2="237.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="83" y="241.0" font-size="10" fill="#64748B" text-anchor="end">¥600B</text>
+<line x1="90" y1="174.0" x2="554" y2="174.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="83" y="178.0" font-size="10" fill="#64748B" text-anchor="end">¥750B</text>
+<text x="560" y="493.0" font-size="10" fill="#B45309">0%</text>
+<text x="560" y="403.0" font-size="10" fill="#B45309">4%</text>
+<text x="560" y="313.0" font-size="10" fill="#B45309">8%</text>
+<text x="560" y="223.0" font-size="10" fill="#B45309">12%</text>
+<rect x="100.2" y="286.4" width="26" height="202.6" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="113.2" y="281.4" font-size="9.4" font-weight="700" fill="#0F172A" text-anchor="middle">482</text>
+<text x="113.2" y="506" font-size="10" fill="#334155" text-anchor="middle">27E</text>
+<rect x="146.6" y="277.2" width="26" height="211.8" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="159.6" y="506" font-size="10" fill="#334155" text-anchor="middle">28E</text>
+<rect x="193.0" y="267.6" width="26" height="221.4" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="206.0" y="506" font-size="10" fill="#334155" text-anchor="middle">29E</text>
+<rect x="239.4" y="258.1" width="26" height="230.9" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="252.4" y="253.1" font-size="9.4" font-weight="700" fill="#0F172A" text-anchor="middle">550</text>
+<text x="252.4" y="506" font-size="10" fill="#334155" text-anchor="middle">30E</text>
+<rect x="285.8" y="248.9" width="26" height="240.1" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="298.8" y="506" font-size="10" fill="#334155" text-anchor="middle">31E</text>
+<rect x="332.2" y="240.0" width="26" height="249.0" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="345.2" y="506" font-size="10" fill="#334155" text-anchor="middle">32E</text>
+<rect x="378.6" y="231.6" width="26" height="257.4" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="391.6" y="226.6" font-size="9.4" font-weight="700" fill="#0F172A" text-anchor="middle">613</text>
+<text x="391.6" y="506" font-size="10" fill="#334155" text-anchor="middle">33E</text>
+<rect x="425.0" y="223.8" width="26" height="265.2" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="438.0" y="506" font-size="10" fill="#334155" text-anchor="middle">34E</text>
+<rect x="471.4" y="216.5" width="26" height="272.5" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="484.4" y="506" font-size="10" fill="#334155" text-anchor="middle">35E</text>
+<rect x="517.8" y="209.6" width="26" height="279.4" rx="3" fill="#1D4ED8" opacity="0.82"/>
+<text x="530.8" y="204.6" font-size="9.4" font-weight="700" fill="#0F172A" text-anchor="middle">665</text>
+<text x="530.8" y="506" font-size="10" fill="#334155" text-anchor="middle">36E</text>
+<polyline points="113.2,277.7 159.6,275.7 206.0,273.7 252.4,271.7 298.8,269.8 345.2,268.0 391.6,266.3 438.0,264.6 484.4,263.0 530.8,261.4" fill="none" stroke="#B45309" stroke-width="2.5"/>
+<circle cx="113.2" cy="277.7" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<text x="113.2" y="269.7" font-size="9.5" font-weight="700" fill="#B45309" text-anchor="middle">9.39%</text>
+<circle cx="159.6" cy="275.7" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="206.0" cy="273.7" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="252.4" cy="271.7" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="298.8" cy="269.8" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<text x="298.8" y="261.8" font-size="9.5" font-weight="700" fill="#B45309" text-anchor="middle">9.74%</text>
+<circle cx="345.2" cy="268.0" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="391.6" cy="266.3" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="438.0" cy="264.6" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="484.4" cy="263.0" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<circle cx="530.8" cy="261.4" r="3.4" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<text x="530.8" y="253.4" font-size="9.5" font-weight="700" fill="#B45309" text-anchor="middle">10.12%</text>
+<rect x="90" y="526" width="11" height="11" rx="2" fill="#1D4ED8"/>
+<text x="106" y="535" font-size="10.2" fill="#334155">合并营业总收入 (海外 OBM 与楼宇科技驱动增量，国内 ToC 仅 0%–1.5%)</text>
+<line x1="90" y1="552" x2="108" y2="552" stroke="#B45309" stroke-width="2.5"/>
+<text x="114" y="556" font-size="10.2" fill="#B45309">右轴折线：剔除汇兑与套保噪音后的纯主营核心 EBIT 率 (10 年历史从未破 10%)</text>
+<rect x="618" y="102" width="562" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="634" y="128" font-size="13.5" font-weight="700" fill="#0F172A">右：克制资本开支下的 10 年稳健 FCFF 复利轨迹 (¥B)</text>
+<text x="634" y="146" font-size="11" fill="#64748B">10Y 累计 FCFF ¥413.9B vs CapEx ¥169.2B；稳态 FCFF 由 ¥32.7B 增至 ¥49.9B</text>
+<line x1="666" y1="489.0" x2="1156" y2="489.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="659" y="493.0" font-size="10" fill="#64748B" text-anchor="end">¥0B</text>
+<line x1="666" y1="410.2" x2="1156" y2="410.2" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="659" y="414.2" font-size="10" fill="#64748B" text-anchor="end">¥15B</text>
+<line x1="666" y1="331.5" x2="1156" y2="331.5" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="659" y="335.5" font-size="10" fill="#64748B" text-anchor="end">¥30B</text>
+<line x1="666" y1="252.8" x2="1156" y2="252.8" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="659" y="256.8" font-size="10" fill="#64748B" text-anchor="end">¥45B</text>
+<line x1="666" y1="174.0" x2="1156" y2="174.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="659" y="178.0" font-size="10" fill="#64748B" text-anchor="end">¥60B</text>
+<rect x="676.5" y="317.5" width="16" height="171.5" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="693.5" y="416.3" width="11" height="72.7" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="684.5" y="312.5" font-size="9.2" font-weight="700" fill="#0F766E" text-anchor="middle">32.7</text>
+<text x="690.5" y="506" font-size="10" fill="#334155" text-anchor="middle">27E</text>
+<rect x="725.5" y="308.0" width="16" height="181.0" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="742.5" y="412.6" width="11" height="76.4" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="739.5" y="506" font-size="10" fill="#334155" text-anchor="middle">28E</text>
+<rect x="774.5" y="297.6" width="16" height="191.4" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="791.5" y="408.8" width="11" height="80.2" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="788.5" y="506" font-size="10" fill="#334155" text-anchor="middle">29E</text>
+<rect x="823.5" y="287.0" width="16" height="202.0" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="840.5" y="405.0" width="11" height="84.0" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="831.5" y="282.0" font-size="9.2" font-weight="700" fill="#0F766E" text-anchor="middle">38.5</text>
+<text x="837.5" y="506" font-size="10" fill="#334155" text-anchor="middle">30E</text>
+<rect x="872.5" y="276.4" width="16" height="212.6" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="889.5" y="401.4" width="11" height="87.6" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="886.5" y="506" font-size="10" fill="#334155" text-anchor="middle">31E</text>
+<rect x="921.5" y="265.8" width="16" height="223.2" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="938.5" y="397.8" width="11" height="91.2" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="935.5" y="506" font-size="10" fill="#334155" text-anchor="middle">32E</text>
+<rect x="970.5" y="255.6" width="16" height="233.4" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="987.5" y="394.5" width="11" height="94.5" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="978.5" y="250.6" font-size="9.2" font-weight="700" fill="#0F766E" text-anchor="middle">44.5</text>
+<text x="984.5" y="506" font-size="10" fill="#334155" text-anchor="middle">33E</text>
+<rect x="1019.5" y="245.7" width="16" height="243.3" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="1036.5" y="391.4" width="11" height="97.6" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="1033.5" y="506" font-size="10" fill="#334155" text-anchor="middle">34E</text>
+<rect x="1068.5" y="236.2" width="16" height="252.8" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="1085.5" y="388.4" width="11" height="100.6" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="1082.5" y="506" font-size="10" fill="#334155" text-anchor="middle">35E</text>
+<rect x="1117.5" y="227.1" width="16" height="261.9" rx="2" fill="#0F766E" opacity="0.88"/>
+<rect x="1134.5" y="385.7" width="11" height="103.3" rx="2" fill="#B91C1C" opacity="0.72"/>
+<text x="1125.5" y="222.1" font-size="9.2" font-weight="700" fill="#0F766E" text-anchor="middle">49.9</text>
+<text x="1131.5" y="506" font-size="10" fill="#334155" text-anchor="middle">36E</text>
+<polyline points="690.5,291.2 739.5,280.2 788.5,268.7 837.5,257.2 886.5,245.8 935.5,234.7 984.5,224.0 1033.5,213.9 1082.5,204.2 1131.5,195.0" fill="none" stroke="#6D28D9" stroke-width="2.3"/>
+<circle cx="690.5" cy="291.2" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="739.5" cy="280.2" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="788.5" cy="268.7" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="837.5" cy="257.2" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="886.5" cy="245.8" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="935.5" cy="234.7" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="984.5" cy="224.0" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="1033.5" cy="213.9" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="1082.5" cy="204.2" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<circle cx="1131.5" cy="195.0" r="3.2" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+<rect x="666" y="526" width="11" height="11" rx="2" fill="#0F766E"/>
+<text x="681" y="535" font-size="10.2" fill="#334155">无杠杆 FCFF (¥32.7B → ¥49.9B，高稳定度)</text>
+<rect x="930" y="526" width="11" height="11" rx="2" fill="#B91C1C" opacity="0.75"/>
+<text x="945" y="535" font-size="10.2" fill="#334155">CapEx (约 2.9%)</text>
+<line x1="666" y1="552" x2="684" y2="552" stroke="#6D28D9" stroke-width="2.3"/>
+<text x="690" y="556" font-size="10.2" fill="#6D28D9">紫线：税后经营利润 NOPAT（已计入 ToB/海外正营运资金占用，不外推历史浮存扩张）</text>
+  <text x="40" y="594" font-size="10.5" fill="#64748B">来源：美的集团 2025 年报 / 2026Q3 财报 / 12-12 注销公告与全周期 DCF 估值模型测算 | 12/23 滚存基准（A 股 ¥94.93）| B = 十亿人民币</text>
+</svg>

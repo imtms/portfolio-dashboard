@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif; }
+      .title { font-size: 17.5px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 11.5px; fill: #475569; }
+      .sec { font-size: 13px; font-weight: 700; fill: #1e293b; }
+      .lbl { font-size: 10.5px; fill: #334155; }
+      .lbl-b { font-size: 10.5px; font-weight: 700; fill: #0f172a; }
+      .val { font-size: 10px; font-weight: 700; fill: #0f172a; }
+      .muted { font-size: 9.5px; fill: #64748b; }
+      .grid { stroke: #e2e8f0; stroke-width: 1; }
+      .axis { stroke: #94a3b8; stroke-width: 1.2; }
+    </style>
+  </defs>
+  <rect width="960" height="480" fill="#ffffff" rx="10" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="26" y="33" class="title">图 1：LVMH 十年周期穿越史（2016–2026E）——疫后超级周期、去泡沫与均值回归</text>
+  <text x="26" y="52" class="subtitle">来源：LVMH 历年审计年报及 2026 H1/Q3 财报；2021–2023 年 PRO 率飙至 26.5%+ 极值，2024–2026E 软奢 10 季 8 负回归常态</text>
+
+<line x1="64" y1="382.0" x2="892" y2="382.0" class="grid"/>
+<text x="56" y="386.0" text-anchor="end" class="muted">€0B</text>
+<text x="900" y="386.0" text-anchor="start" class="muted">0%</text>
+<line x1="64" y1="324.0" x2="892" y2="324.0" class="grid"/>
+<text x="56" y="328.0" text-anchor="end" class="muted">€20B</text>
+<text x="900" y="328.0" text-anchor="start" class="muted">6%</text>
+<line x1="64" y1="266.0" x2="892" y2="266.0" class="grid"/>
+<text x="56" y="270.0" text-anchor="end" class="muted">€40B</text>
+<text x="900" y="270.0" text-anchor="start" class="muted">12%</text>
+<line x1="64" y1="208.0" x2="892" y2="208.0" class="grid"/>
+<text x="56" y="212.0" text-anchor="end" class="muted">€60B</text>
+<text x="900" y="212.0" text-anchor="start" class="muted">18%</text>
+<line x1="64" y1="150.0" x2="892" y2="150.0" class="grid"/>
+<text x="56" y="154.0" text-anchor="end" class="muted">€80B</text>
+<text x="900" y="154.0" text-anchor="start" class="muted">24%</text>
+<line x1="64" y1="92.0" x2="892" y2="92.0" class="grid"/>
+<text x="56" y="96.0" text-anchor="end" class="muted">€100B</text>
+<text x="900" y="96.0" text-anchor="start" class="muted">30%</text>
+<rect x="438.4" y="92" width="229.8" height="290" fill="#fffbeb" opacity="0.9"/>
+<text x="553.3" y="107" text-anchor="middle" font-size="10" font-weight="700" fill="#b45309">2021–2023 疫后超级周期</text>
+<text x="553.3" y="120" text-anchor="middle" font-size="9" fill="#d97706">FLG 利润率冲顶 40%+</text>
+<rect x="668.2" y="92" width="223.8" height="290" fill="#fef2f2" opacity="0.75"/>
+<text x="780.1" y="107" text-anchor="middle" font-size="10" font-weight="700" fill="#b91c1c">2024–2026E 大重置期</text>
+<text x="780.1" y="120" text-anchor="middle" font-size="9" fill="#dc2626">FLG 10季8负+DFS/MJ剥离</text>
+<rect x="74.6" y="273.0" width="26" height="109.0" fill="#1e3a8a" rx="3" opacity="0.88"/>
+<text x="87.6" y="269.0" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1e3a8a">37.6</text>
+<rect x="102.6" y="370.5" width="22" height="11.5" fill="#10b981" rx="3" opacity="0.88"/>
+<text x="113.6" y="366.5" text-anchor="middle" font-size="8.5" font-weight="700" fill="#047857">4.0</text>
+<text x="101.6" y="398" text-anchor="middle" class="lbl-b">2016</text>
+<rect x="149.9" y="258.3" width="26" height="123.7" fill="#1e3a8a" rx="3" opacity="0.88"/>
+<text x="162.9" y="254.3" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1e3a8a">42.6</text>
+<rect x="177.9" y="368.2" width="22" height="13.8" fill="#10b981" rx="3" opacity="0.88"/>
+<text x="188.9" y="364.2" text-anchor="middle" font-size="8.5" font-weight="700" fill="#047857">4.8</text>
+<text x="176.9" y="398" text-anchor="middle" class="lbl-b">2017</text>
+<rect x="225.2" y="246.2" width="26" height="135.8" fill="#1e3a8a" rx="3" opacity="0.88"/>
+<text x="238.2" y="242.2" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1e3a8a">46.8</text>
+<rect x="253.2" y="366.2" width="22" height="15.8" fill="#10b981" rx="3" opacity="0.88"/>
+<text x="264.2" y="362.2" text-anchor="middle" font-size="8.5" font-weight="700" fill="#047857">5.5</text>
+<text x="252.2" y="398" text-anchor="middle" class="lbl-b">2018</text>
+<rect x="300.5" y="226.4" width="26" height="155.6" fill="#1e3a8a" rx="3" opacity="0.88"/>
+<text x="313.5" y="222.4" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1e3a8a">53.7</text>
+<rect x="328.5" y="364.1" width="22" height="17.9" fill="#10b981" rx="3" opacity="0.88"/>
+<text x="339.5" y="360.1" text-anchor="middle" font-size="8.5" font-weight="700" fill="#047857">6.2</text>
+<text x="327.5" y="398" text-anchor="middle" class="lbl-b">2019</text>
+<rect x="375.7" y="252.5" width="26" height="129.5" fill="#1e3a8a" rx="3" opacity="0.88"/>
+<text x="388.7" y="248.5" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1e3a8a">44.6</text>
+<rect x="403.7" y="364.3" width="22" height="17.7" fill="#10b981" rx="3" opacity="0.88"/>
+<text x="414.7" y="360.3" text-anchor="middle" font-size="8.5" font-weight="700" fill="#047857">6.1</text>
+<text x="402.7" y="398" text-anchor="middle" class="lbl-b">2020</text>
+<rect x="451.0" y="195.8" width="26" height="186.2" fill="#1e3a8a" rx="3" opacity="0.88"/>
+<text x="464.0" y="191.8" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1e3a8a">64.2</text>
+<rect x="479.0" y="342.8" width="22" height="39.2" fill="#10b981" rx="3" opacity="0.88"/>
+<text x="490.0" y="338.8" text-anchor="middle" font-size="8.5" font-weight="700" fill="#047857">13.5</text>
+<text x="478.0" y="398" text-anchor="middle" class="lbl-b">2021</text>
+<rect x="526.3" y="152.4" width="26" height="229.6" fill="#1e3a8a" rx="3" opacity="0.88"/>
+<text x="539.3" y="148.4" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1e3a8a">79.2</text>
+<rect x="554.3" y="352.7" width="22" height="29.3" fill="#10b981" rx="3" opacity="0.88"/>
+<text x="565.3" y="348.7" text-anchor="middle" font-size="8.5" font-weight="700" fill="#047857">10.1</text>
+<text x="553.3" y="398" text-anchor="middle" class="lbl-b">2022</text>
+<rect x="601.5" y="132.2" width="26" height="249.8" fill="#1e3a8a" rx="3" opacity="0.88"/>
+<text x="614.5" y="128.2" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1e3a8a">86.2</text>
+<rect x="629.5" y="358.5" width="22" height="23.5" fill="#10b981" rx="3" opacity="0.88"/>
+<text x="640.5" y="354.5" text-anchor="middle" font-size="8.5" font-weight="700" fill="#047857">8.1</text>
+<text x="628.5" y="398" text-anchor="middle" class="lbl-b">2023</text>
+<rect x="676.8" y="136.4" width="26" height="245.6" fill="#1e3a8a" rx="3" opacity="0.88"/>
+<text x="689.8" y="132.4" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1e3a8a">84.7</text>
+<rect x="704.8" y="351.6" width="22" height="30.4" fill="#10b981" rx="3" opacity="0.88"/>
+<text x="715.8" y="347.6" text-anchor="middle" font-size="8.5" font-weight="700" fill="#047857">10.5</text>
+<text x="703.8" y="398" text-anchor="middle" class="lbl-b">2024</text>
+<rect x="752.1" y="147.7" width="26" height="234.3" fill="#1e3a8a" rx="3" opacity="0.88"/>
+<text x="765.1" y="143.7" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1e3a8a">80.8</text>
+<rect x="780.1" y="349.1" width="22" height="32.9" fill="#10b981" rx="3" opacity="0.88"/>
+<text x="791.1" y="345.1" text-anchor="middle" font-size="8.5" font-weight="700" fill="#047857">11.3</text>
+<text x="779.1" y="398" text-anchor="middle" class="lbl-b">2025</text>
+<rect x="827.4" y="152.6" width="26" height="229.4" fill="#3b82f6" rx="3" opacity="0.88"/>
+<text x="840.4" y="148.6" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1e3a8a">79.1</text>
+<rect x="855.4" y="352.1" width="22" height="29.9" fill="#10b981" rx="3" opacity="0.88"/>
+<text x="866.4" y="348.1" text-anchor="middle" font-size="8.5" font-weight="700" fill="#047857">10.3</text>
+<text x="854.4" y="398" text-anchor="middle" class="lbl-b">2026E</text>
+<polyline points="101.6,201.2 176.9,193.5 252.2,175.1 327.5,175.1 402.7,202.2 478.0,123.9 553.3,124.9 628.5,125.8 703.8,158.7 779.1,169.3 854.4,167.4" fill="none" stroke="#d97706" stroke-width="2.6"/>
+<circle cx="101.6" cy="201.2" r="4" fill="#ffffff" stroke="#d97706" stroke-width="2.2"/>
+<text x="101.6" y="192.2" text-anchor="middle" font-size="9" font-weight="700" fill="#b45309">18.7%</text>
+<circle cx="176.9" cy="193.5" r="4" fill="#ffffff" stroke="#d97706" stroke-width="2.2"/>
+<text x="176.9" y="184.5" text-anchor="middle" font-size="9" font-weight="700" fill="#b45309">19.5%</text>
+<circle cx="252.2" cy="175.1" r="4" fill="#ffffff" stroke="#d97706" stroke-width="2.2"/>
+<text x="252.2" y="166.1" text-anchor="middle" font-size="9" font-weight="700" fill="#b45309">21.4%</text>
+<circle cx="327.5" cy="175.1" r="4" fill="#ffffff" stroke="#d97706" stroke-width="2.2"/>
+<text x="327.5" y="166.1" text-anchor="middle" font-size="9" font-weight="700" fill="#b45309">21.4%</text>
+<circle cx="402.7" cy="202.2" r="4" fill="#ffffff" stroke="#d97706" stroke-width="2.2"/>
+<text x="402.7" y="193.2" text-anchor="middle" font-size="9" font-weight="700" fill="#b45309">18.6%</text>
+<circle cx="478.0" cy="123.9" r="4" fill="#ffffff" stroke="#d97706" stroke-width="2.2"/>
+<text x="478.0" y="114.9" text-anchor="middle" font-size="9" font-weight="700" fill="#b45309">26.7%</text>
+<circle cx="553.3" cy="124.9" r="4" fill="#ffffff" stroke="#d97706" stroke-width="2.2"/>
+<text x="553.3" y="115.9" text-anchor="middle" font-size="9" font-weight="700" fill="#b45309">26.6%</text>
+<circle cx="628.5" cy="125.8" r="4" fill="#ffffff" stroke="#d97706" stroke-width="2.2"/>
+<text x="628.5" y="116.8" text-anchor="middle" font-size="9" font-weight="700" fill="#b45309">26.5%</text>
+<circle cx="703.8" cy="158.7" r="4" fill="#ffffff" stroke="#d97706" stroke-width="2.2"/>
+<text x="703.8" y="149.7" text-anchor="middle" font-size="9" font-weight="700" fill="#b45309">23.1%</text>
+<circle cx="779.1" cy="169.3" r="4" fill="#ffffff" stroke="#d97706" stroke-width="2.2"/>
+<text x="779.1" y="160.3" text-anchor="middle" font-size="9" font-weight="700" fill="#b45309">22.0%</text>
+<circle cx="854.4" cy="167.4" r="4" fill="#ffffff" stroke="#d97706" stroke-width="2.2"/>
+<text x="854.4" y="158.4" text-anchor="middle" font-size="9" font-weight="700" fill="#b45309">22.2%</text>
+<line x1="64" y1="382" x2="892" y2="382" class="axis"/>
+<rect x="64" y="411" width="12" height="10" fill="#1e3a8a" rx="2"/>
+<text x="82" y="420" class="lbl">总营收 (€B, 左轴)</text>
+<rect x="200" y="411" width="12" height="10" fill="#10b981" rx="2"/>
+<text x="218" y="420" class="lbl">审计口径经营自由现金流 Operating FCF (€B, 已扣租约本金, 左轴)</text>
+<line x1="560" y1="416" x2="584" y2="416" stroke="#d97706" stroke-width="2.6"/>
+<text x="590" y="420" class="lbl">经常性营业利润率 PRO% (右轴)</text>
+<rect x="26" y="438" width="908" height="30" fill="#f8fafc" rx="6" stroke="#e2e8f0"/>
+<text x="40" y="457" class="lbl">核心洞见：2016–2025 营收 CAGR +8.9%，2025 审计 Operating FCF €11.33B 逆势创高，但 2024–2026 FLG 营收累计 -14.6%、营业利润 -27%。</text>
+</svg>

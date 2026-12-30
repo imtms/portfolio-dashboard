@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 640" width="1240" height="640" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1240" height="640" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1208" height="608" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="50" font-size="19.5" font-weight="700" fill="#0F172A">图 3｜谷歌 Alphabet 估值情景、全系列统一标尺与五大红队压测（RT1–RT5）</text>
+  <text x="40" y="72" font-size="12" fill="#64748B">统一 g=2.5% 标尺下估值 $204.46（-$5.23），WACC 10.0%+g=2.5% 降至 $188.05；5/5 红队均远低于现价 $282.49</text>
+  <line x1="40" y1="84" x2="1200" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="40" y="98" width="575" height="492" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="124" font-size="13.8" font-weight="700" fill="#0F172A">左：三情景、全系列统一标尺与 CapEx / 折旧年限审计</text>
+<text x="56" y="142" font-size="11" fill="#64748B">除乐观情景外，全线基准、统一 g=2.5% ($204.46)、5/7 年折旧与 CapEx ±15% 均低于现价 $282.49</text>
+<line x1="429.6" y1="162" x2="429.6" y2="542" stroke="#0F172A" stroke-width="1.6" stroke-dasharray="5,3"/>
+<rect x="385.6" y="148" width="88" height="16" rx="3" fill="#0F172A"/>
+<text x="429.6" y="160" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">现价 $282.49</text>
+<text x="250" y="187" font-size="10.2" fill="#0F172A" text-anchor="end">乐观情景 (WACC 8.75%, TPU降本)</text>
+<rect x="258" y="175" width="231.7" height="18" rx="3" fill="#15803D" opacity="0.88"/>
+<text x="495.7" y="188" font-size="10" font-weight="700" fill="#15803D">$381.38 (+26%)</text>
+<text x="250" y="221" font-size="10.2" fill="#0F172A" text-anchor="end">CapEx 利用率优化 (-15% 投入)</text>
+<rect x="258" y="209" width="144.9" height="18" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="408.9" y="222" font-size="10" font-weight="700" fill="#0F766E">$238.57 (-18%)</text>
+<text x="250" y="255" font-size="10.2" fill="#0F172A" text-anchor="end">服务器/TPU 延长折旧 (7年代理)</text>
+<rect x="258" y="243" width="133.2" height="18" rx="3" fill="#0D9488" opacity="0.88"/>
+<text x="397.2" y="256" font-size="10" font-weight="700" fill="#0D9488">$219.19 (-29%)</text>
+<text x="250" y="289" font-size="10.2" fill="#0F172A" text-anchor="end">原基准 (WACC 9.5% / g=3.0%)</text>
+<rect x="258" y="277" width="127.4" height="18" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="391.4" y="290" font-size="10" font-weight="700" fill="#1D4ED8">$209.69 (-35%)</text>
+<text x="250" y="323" font-size="10.2" fill="#0F172A" text-anchor="end">全系列统一 g 标尺 (9.5% / g=2.5%)</text>
+<rect x="258" y="311" width="124.2" height="18" rx="3" fill="#1E40AF" opacity="0.88"/>
+<text x="388.2" y="324" font-size="10" font-weight="700" fill="#1E40AF">$204.46 (-38%)</text>
+<text x="250" y="357" font-size="10.2" fill="#0F172A" text-anchor="end">从严永续增速 (9.5% / g=2.0%)</text>
+<rect x="258" y="345" width="121.4" height="18" rx="3" fill="#3B82F6" opacity="0.88"/>
+<text x="385.4" y="358" font-size="10" font-weight="700" fill="#3B82F6">$199.88 (-41%)</text>
+<text x="250" y="391" font-size="10.2" fill="#0F172A" text-anchor="end">服务器/TPU 缩短折旧 (5年代理)</text>
+<rect x="258" y="379" width="118.7" height="18" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="382.7" y="392" font-size="10" font-weight="700" fill="#B45309">$195.42 (-45%)</text>
+<text x="250" y="425" font-size="10.2" fill="#0F172A" text-anchor="end">周期严尺 (WACC 10.0% / g=3.0%)</text>
+<rect x="258" y="413" width="116.7" height="18" rx="3" fill="#475569" opacity="0.88"/>
+<text x="380.7" y="426" font-size="10" font-weight="700" fill="#475569">$192.07 (-47%)</text>
+<text x="250" y="459" font-size="10.2" fill="#0F172A" text-anchor="end">严尺+统一g (WACC 10.0% / g=2.5%)</text>
+<rect x="258" y="447" width="114.2" height="18" rx="3" fill="#64748B" opacity="0.88"/>
+<text x="378.2" y="460" font-size="10" font-weight="700" fill="#64748B">$188.05 (-50%)</text>
+<text x="250" y="493" font-size="10.2" fill="#0F172A" text-anchor="end">CapEx 失控超支 (+15% 投入)</text>
+<rect x="258" y="481" width="109.8" height="18" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="373.8" y="494" font-size="10" font-weight="700" fill="#B91C1C">$180.80 (-56%)</text>
+<text x="250" y="527" font-size="10.2" fill="#0F172A" text-anchor="end">悲观情景 (WACC 10.25%, 利润-4.5pp)</text>
+<rect x="258" y="515" width="46.2" height="18" rx="3" fill="#991B1B" opacity="0.88"/>
+<text x="310.2" y="528" font-size="10" font-weight="700" fill="#991B1B">$75.98 (-272%)</text>
+<rect x="56" y="550" width="543" height="28" rx="5" fill="#DBEAFE"/>
+<text x="64" y="568" font-size="10.3" font-weight="700" fill="#1D4ED8">折旧/CapEx 弹性：5年 vs 7年折旧差 $23.77/股；CapEx ±15% 跨度 $180.80–$238.57</text>
+<rect x="635" y="98" width="565" height="492" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="651" y="124" font-size="13.8" font-weight="700" fill="#0F172A">右：五大专属红队压测（RT1–RT5 压力测试）</text>
+<text x="651" y="142" font-size="11" fill="#64748B">5/5 红队全部大幅击穿现价 $282.49（区间 $145.03–$188.05，低于现价 33%–49%）</text>
+<line x1="1070.0" y1="166" x2="1070.0" y2="410" stroke="#0F172A" stroke-width="1.6" stroke-dasharray="5,3"/>
+<rect x="1026.0" y="152" width="88" height="16" rx="3" fill="#0F172A"/>
+<text x="1070.0" y="164" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">现价 $282.49</text>
+<rect x="979.1" y="170" width="7.6" height="240" fill="#15803D" opacity="0.16"/>
+<text x="855" y="189" font-size="10.8" font-weight="700" fill="#B91C1C" text-anchor="end">RT1</text>
+<text x="855" y="204" font-size="9.5" fill="#334155" text-anchor="end">AI 搜索分流致利润率永降 -400bp</text>
+<rect x="865" y="181" width="129.2" height="22" rx="3" fill="#B91C1C" opacity="0.86"/>
+<text x="1001.2" y="196" font-size="10.5" font-weight="700" fill="#B91C1C">$177.99 (-37.0%)</text>
+<text x="855" y="237" font-size="10.8" font-weight="700" fill="#DC2626" text-anchor="end">RT2</text>
+<text x="855" y="252" font-size="9.5" fill="#334155" text-anchor="end">AI CapEx 失控 +15% 且服务器 5 年折旧</text>
+<rect x="865" y="229" width="131.2" height="22" rx="3" fill="#DC2626" opacity="0.86"/>
+<text x="1003.2" y="244" font-size="10.5" font-weight="700" fill="#DC2626">$180.80 (-36.0%)</text>
+<text x="855" y="285" font-size="10.8" font-weight="700" fill="#991B1B" text-anchor="end">RT3</text>
+<text x="855" y="300" font-size="9.5" fill="#334155" text-anchor="end">反垄断+增长降速 -2.5%/yr + g 降至 2.5%</text>
+<rect x="865" y="277" width="105.3" height="22" rx="3" fill="#991B1B" opacity="0.86"/>
+<text x="977.3" y="292" font-size="10.5" font-weight="700" fill="#991B1B">$145.03 (-48.7%)</text>
+<text x="855" y="333" font-size="10.8" font-weight="700" fill="#B45309" text-anchor="end">RT4</text>
+<text x="855" y="348" font-size="9.5" fill="#334155" text-anchor="end">全系列严尺 WACC 10.0% + g=2.5%</text>
+<rect x="865" y="325" width="136.5" height="22" rx="3" fill="#B45309" opacity="0.86"/>
+<text x="1008.5" y="340" font-size="10.5" font-weight="700" fill="#B45309">$188.05 (-33.4%)</text>
+<text x="855" y="381" font-size="10.8" font-weight="700" fill="#B91C1C" text-anchor="end">RT5</text>
+<text x="855" y="396" font-size="9.5" fill="#334155" text-anchor="end">零增长 Y10 平坦终值 (剥离 70.9% 终值溢价)</text>
+<rect x="865" y="373" width="117.9" height="22" rx="3" fill="#B91C1C" opacity="0.86"/>
+<text x="989.9" y="388" font-size="10.5" font-weight="700" fill="#B91C1C">$162.42 (-42.5%)</text>
+<rect x="651" y="430" width="533" height="146" rx="7" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="663" y="452" font-size="12" font-weight="700" fill="#0F172A">反向 DCF 与新增算力设备最低年回款门槛（9.5% 折现）</text>
+<text x="663" y="476" font-size="10.6" fill="#334155">• 现价 $282.49 对应 <tspan font-weight="700" fill="#B91C1C">隐含 WACC = 8.03%</tspan>（仅高美债 4.98% 约 +305bp；严禁称“隐含 IRR”）</text>
+<text x="663" y="498" font-size="10.6" fill="#334155">• 维持 WACC 9.5% 不变，支撑现价需全周期利润率抬升 <tspan font-weight="700" fill="#B91C1C">+9.19pp</tspan>（末年 EBITDA 率 58.2%）</text>
+<text x="663" y="520" font-size="10.6" fill="#334155">• 每投入 $100B 服务器（9.5% 年金）：寿命 6 / 5 / 4 年所需税后年回款至少 <tspan font-weight="700" fill="#0F172A">$22.6B / $26.0B / $31.2B</tspan></text>
+<text x="663" y="542" font-size="10.6" fill="#334155">• 若 5 年设备平均可售利用率仅 70%，满载口径年创现门槛跃升至 <tspan font-weight="700" fill="#B91C1C">$37.2B/年</tspan></text>
+<text x="663" y="564" font-size="10.2" font-weight="700" fill="#0F766E">绿色阴影区 = 长期价值 20%–25% 安全边际安全边际带（$157.26–$167.75），仅 RT3 ($145.03) 低于下沿</text>
+  <text x="40" y="614" font-size="10.2" fill="#64748B">来源：Alphabet Q3 2026 Form 10-Q、2026 融资 8-K与全周期 DCF 估值模型测算 | 报告锚定日 2026-12-19（12/18 收盘 GOOGL $282.49）</text>
+</svg>

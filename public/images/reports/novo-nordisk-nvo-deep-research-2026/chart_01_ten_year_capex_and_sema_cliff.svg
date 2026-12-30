@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 560" width="1180" height="560" font-family="'PingFang SC', 'Helvetica Neue', 'Arial', sans-serif">
+  <rect width="1180" height="560" fill="#FAFBFD"/>
+  <rect x="0" y="0" width="1180" height="64" fill="#0F2942"/>
+  <text x="26" y="29" fill="#FFFFFF" font-size="18" font-weight="700">诺和诺德 (NOVO_B / NVO)：十年资本开支周期、2032 司美专利悬崖与六引擎接棒路径</text>
+  <text x="26" y="50" fill="#B8CCE0" font-size="11.5">左侧：2019-2026E SEC 审计现金流与产能投资周期 | 右侧：2027E-2036E 审慎基准六引擎营收与扣红皇后税真实 FCFF</text>
+  <text x="1156" y="29" fill="#93C5FD" font-size="11" text-anchor="end" font-weight="600">NOVO_B: DKK 281.40 | NVO: $40.55</text>
+  <text x="1156" y="48" fill="#B8CCE0" font-size="10" text-anchor="end">基准日 2026-12-29 · 长期价值一手原件法证模型</text>
+  <rect x="20" y="80" width="530" height="456" rx="8" fill="#FFFFFF" stroke="#DCE4EE"/>
+<text x="36" y="106" fill="#0F2942" font-size="14" font-weight="700">一、2019–2026E 资本开支与并购巨浪 (DKK B, SEC 审计原件)</text>
+<text x="36" y="124" fill="#6E7F91" font-size="10.5">2024 收购 Catalent (82.2B) + 2025 PP&amp;E 达峰 (60.1B)，2026E 资本开支拐点向下 (50B)</text>
+<line x1="66" y1="447.0" x2="530" y2="447.0" stroke="#E7EDF4"/>
+<text x="58" y="451.0" fill="#6E7F91" font-size="10" text-anchor="end">0</text>
+<line x1="66" y1="388.0" x2="530" y2="388.0" stroke="#E7EDF4"/>
+<text x="58" y="392.0" fill="#6E7F91" font-size="10" text-anchor="end">30</text>
+<line x1="66" y1="329.0" x2="530" y2="329.0" stroke="#E7EDF4"/>
+<text x="58" y="333.0" fill="#6E7F91" font-size="10" text-anchor="end">60</text>
+<line x1="66" y1="270.0" x2="530" y2="270.0" stroke="#E7EDF4"/>
+<text x="58" y="274.0" fill="#6E7F91" font-size="10" text-anchor="end">90</text>
+<line x1="66" y1="211.0" x2="530" y2="211.0" stroke="#E7EDF4"/>
+<text x="58" y="215.0" fill="#6E7F91" font-size="10" text-anchor="end">120</text>
+<line x1="66" y1="152.0" x2="530" y2="152.0" stroke="#E7EDF4"/>
+<text x="58" y="156.0" fill="#6E7F91" font-size="10" text-anchor="end">150</text>
+<rect x="82.0" y="429.5" width="26" height="17.5" fill="#D97706" rx="2"/>
+<rect x="82.0" y="426.5" width="26" height="3.0" fill="#C83737" opacity="0.85" rx="2"/>
+<text x="95.0" y="463" fill="#4A5A6A" font-size="10" text-anchor="middle">2019</text>
+<rect x="140.0" y="435.4" width="26" height="11.6" fill="#D97706" rx="2"/>
+<rect x="140.0" y="403.1" width="26" height="32.3" fill="#C83737" opacity="0.85" rx="2"/>
+<text x="153.0" y="463" fill="#4A5A6A" font-size="10" text-anchor="middle">2020</text>
+<rect x="198.0" y="434.6" width="26" height="12.4" fill="#D97706" rx="2"/>
+<rect x="198.0" y="396.7" width="26" height="38.0" fill="#C83737" opacity="0.85" rx="2"/>
+<text x="211.0" y="463" fill="#4A5A6A" font-size="10" text-anchor="middle">2021</text>
+<rect x="256.0" y="423.2" width="26" height="23.8" fill="#D97706" rx="2"/>
+<rect x="256.0" y="404.1" width="26" height="19.1" fill="#C83737" opacity="0.85" rx="2"/>
+<text x="269.0" y="463" fill="#4A5A6A" font-size="10" text-anchor="middle">2022</text>
+<rect x="314.0" y="396.3" width="26" height="50.7" fill="#D97706" rx="2"/>
+<rect x="314.0" y="370.5" width="26" height="25.8" fill="#C83737" opacity="0.85" rx="2"/>
+<text x="327.0" y="463" fill="#4A5A6A" font-size="10" text-anchor="middle">2023</text>
+<rect x="372.0" y="354.2" width="26" height="92.8" fill="#D97706" rx="2"/>
+<rect x="372.0" y="184.4" width="26" height="169.7" fill="#C83737" opacity="0.85" rx="2"/>
+<text x="385.0" y="463" fill="#4A5A6A" font-size="10" text-anchor="middle">2024</text>
+<text x="385.0" y="179.4" fill="#C83737" font-size="9.5" font-weight="700" text-anchor="middle">134B</text>
+<rect x="430.0" y="328.8" width="26" height="118.2" fill="#D97706" rx="2"/>
+<rect x="430.0" y="269.8" width="26" height="59.0" fill="#C83737" opacity="0.85" rx="2"/>
+<text x="443.0" y="463" fill="#4A5A6A" font-size="10" text-anchor="middle">2025</text>
+<text x="443.0" y="264.8" fill="#0F2942" font-size="9.5" font-weight="700" text-anchor="middle">90B</text>
+<rect x="488.0" y="348.7" width="26" height="98.3" fill="#D97706" rx="2"/>
+<rect x="488.0" y="342.8" width="26" height="5.9" fill="#C83737" opacity="0.85" rx="2"/>
+<text x="501.0" y="463" fill="#4A5A6A" font-size="10" text-anchor="middle">2026E</text>
+<text x="501.0" y="337.8" fill="#0F2942" font-size="9.5" font-weight="700" text-anchor="middle">53B</text>
+<polyline points="95.0,356.1 153.0,345.9 211.0,339.6 269.0,291.8 327.0,232.4 385.0,209.0 443.0,212.8 501.0,220.8" fill="none" stroke="#1E6BB8" stroke-width="2.8"/>
+<circle cx="95.0" cy="356.1" r="3.8" fill="#1E6BB8" stroke="#FFF" stroke-width="1.2"/>
+<text x="95.0" y="348.1" fill="#1E6BB8" font-size="9.5" font-weight="700" text-anchor="middle">46B</text>
+<circle cx="153.0" cy="345.9" r="3.8" fill="#1E6BB8" stroke="#FFF" stroke-width="1.2"/>
+<circle cx="211.0" cy="339.6" r="3.8" fill="#1E6BB8" stroke="#FFF" stroke-width="1.2"/>
+<circle cx="269.0" cy="291.8" r="3.8" fill="#1E6BB8" stroke="#FFF" stroke-width="1.2"/>
+<circle cx="327.0" cy="232.4" r="3.8" fill="#1E6BB8" stroke="#FFF" stroke-width="1.2"/>
+<text x="327.0" y="224.4" fill="#1E6BB8" font-size="9.5" font-weight="700" text-anchor="middle">109B</text>
+<circle cx="385.0" cy="209.0" r="3.8" fill="#1E6BB8" stroke="#FFF" stroke-width="1.2"/>
+<circle cx="443.0" cy="212.8" r="3.8" fill="#1E6BB8" stroke="#FFF" stroke-width="1.2"/>
+<text x="443.0" y="204.8" fill="#1E6BB8" font-size="9.5" font-weight="700" text-anchor="middle">119B</text>
+<circle cx="501.0" cy="220.8" r="3.8" fill="#1E6BB8" stroke="#FFF" stroke-width="1.2"/>
+<text x="501.0" y="212.8" fill="#1E6BB8" font-size="9.5" font-weight="700" text-anchor="middle">115B</text>
+<line x1="40" y1="486" x2="60" y2="486" stroke="#1E6BB8" stroke-width="2.8"/><text x="66" y="490" fill="#4A5A6A" font-size="10.5">经营现金流 OCF</text>
+<rect x="172" y="480" width="12" height="12" fill="#D97706" rx="2"/><text x="190" y="490" fill="#4A5A6A" font-size="10.5">PP&amp;E 产能扩建</text>
+<rect x="295" y="480" width="12" height="12" fill="#C83737" opacity="0.85" rx="2"/><text x="313" y="490" fill="#4A5A6A" font-size="10.5">无形许可+并购 (24年含Catalent 82B)</text>
+<text x="36" y="518" fill="#6E7F91" font-size="10">注：2025年底在建工程 (AUC) 高达 DKK 130.6B (占PP&amp;E 62.7%)，2027-30 逐步转固并释放维护型自由现金流。</text>
+<rect x="568" y="80" width="592" height="456" rx="8" fill="#FFFFFF" stroke="#DCE4EE"/>
+<text x="584" y="106" fill="#0F2942" font-size="14" font-weight="700">二、2027E–2036E 六引擎专利接棒与真实 FCFF (基准情景, DKK B)</text>
+<text x="584" y="124" fill="#6E7F91" font-size="10.5">显式嵌入 2027 IRA $274 冲击 + 2032 司美格鲁肽悬崖；新一代 Glemway (2037)+Amycretin 扛起接力棒</text>
+<line x1="612" y1="447.0" x2="1138" y2="447.0" stroke="#E7EDF4"/>
+<text x="604" y="451.0" fill="#6E7F91" font-size="10" text-anchor="end">0</text>
+<line x1="612" y1="381.4" x2="1138" y2="381.4" stroke="#E7EDF4"/>
+<text x="604" y="385.4" fill="#6E7F91" font-size="10" text-anchor="end">100</text>
+<line x1="612" y1="315.9" x2="1138" y2="315.9" stroke="#E7EDF4"/>
+<text x="604" y="319.9" fill="#6E7F91" font-size="10" text-anchor="end">200</text>
+<line x1="612" y1="250.3" x2="1138" y2="250.3" stroke="#E7EDF4"/>
+<text x="604" y="254.3" fill="#6E7F91" font-size="10" text-anchor="end">300</text>
+<line x1="612" y1="184.8" x2="1138" y2="184.8" stroke="#E7EDF4"/>
+<text x="604" y="188.8" fill="#6E7F91" font-size="10" text-anchor="end">400</text>
+<line x1="612" y1="152.0" x2="1138" y2="152.0" stroke="#E7EDF4"/>
+<text x="604" y="156.0" fill="#6E7F91" font-size="10" text-anchor="end">450</text>
+<rect x="875.0" y="152" width="105.2" height="295" fill="#FEF2F2" opacity="0.7"/>
+<text x="927.6" y="166" fill="#C83737" font-size="9.5" font-weight="700" text-anchor="middle">2032-33 悬崖期</text>
+<rect x="624.3" y="397.9" width="28" height="49.1" fill="#94A3B8"/>
+<rect x="624.3" y="287.4" width="28" height="110.5" fill="#1E6BB8"/>
+<rect x="624.3" y="250.0" width="28" height="37.4" fill="#38BDF8"/>
+<rect x="624.3" y="243.5" width="28" height="6.6" fill="#138A72"/>
+<text x="638.3" y="238.5" fill="#0F2942" font-size="9.5" font-weight="700" text-anchor="middle">310B</text>
+<text x="638.3" y="463" fill="#4A5A6A" font-size="10" text-anchor="middle">2027</text>
+<rect x="676.9" y="397.0" width="28" height="50.0" fill="#94A3B8"/>
+<rect x="676.9" y="289.8" width="28" height="107.2" fill="#1E6BB8"/>
+<rect x="676.9" y="242.0" width="28" height="47.8" fill="#38BDF8"/>
+<rect x="676.9" y="224.9" width="28" height="17.0" fill="#138A72"/>
+<text x="690.9" y="463" fill="#4A5A6A" font-size="10" text-anchor="middle">2028</text>
+<rect x="729.5" y="395.2" width="28" height="51.8" fill="#94A3B8"/>
+<rect x="729.5" y="290.2" width="28" height="105.0" fill="#1E6BB8"/>
+<rect x="729.5" y="234.7" width="28" height="55.5" fill="#38BDF8"/>
+<rect x="729.5" y="204.5" width="28" height="30.2" fill="#138A72"/>
+<text x="743.5" y="463" fill="#4A5A6A" font-size="10" text-anchor="middle">2029</text>
+<rect x="782.1" y="392.3" width="28" height="54.7" fill="#94A3B8"/>
+<rect x="782.1" y="290.4" width="28" height="101.9" fill="#1E6BB8"/>
+<rect x="782.1" y="229.4" width="28" height="61.0" fill="#38BDF8"/>
+<rect x="782.1" y="184.8" width="28" height="44.6" fill="#138A72"/>
+<text x="796.1" y="463" fill="#4A5A6A" font-size="10" text-anchor="middle">2030</text>
+<rect x="834.7" y="388.8" width="28" height="58.2" fill="#94A3B8"/>
+<rect x="834.7" y="292.0" width="28" height="96.8" fill="#1E6BB8"/>
+<rect x="834.7" y="228.5" width="28" height="63.5" fill="#38BDF8"/>
+<rect x="834.7" y="168.2" width="28" height="60.3" fill="#138A72"/>
+<text x="848.7" y="163.2" fill="#0F2942" font-size="9.5" font-weight="700" text-anchor="middle">425B</text>
+<text x="848.7" y="463" fill="#4A5A6A" font-size="10" text-anchor="middle">2031</text>
+<rect x="887.3" y="384.8" width="28" height="62.2" fill="#94A3B8"/>
+<rect x="887.3" y="309.3" width="28" height="75.5" fill="#1E6BB8"/>
+<rect x="887.3" y="256.0" width="28" height="53.3" fill="#38BDF8"/>
+<rect x="887.3" y="180.6" width="28" height="75.4" fill="#138A72"/>
+<text x="901.3" y="463" fill="#4A5A6A" font-size="10" text-anchor="middle">2032</text>
+<rect x="939.9" y="381.2" width="28" height="65.8" fill="#94A3B8"/>
+<rect x="939.9" y="324.6" width="28" height="56.6" fill="#1E6BB8"/>
+<rect x="939.9" y="281.9" width="28" height="42.7" fill="#38BDF8"/>
+<rect x="939.9" y="193.4" width="28" height="88.5" fill="#138A72"/>
+<text x="953.9" y="188.4" fill="#0F2942" font-size="9.5" font-weight="700" text-anchor="middle">387B</text>
+<text x="953.9" y="463" fill="#4A5A6A" font-size="10" text-anchor="middle">2033</text>
+<rect x="992.5" y="378.5" width="28" height="68.5" fill="#94A3B8"/>
+<rect x="992.5" y="332.1" width="28" height="46.4" fill="#1E6BB8"/>
+<rect x="992.5" y="295.8" width="28" height="36.3" fill="#38BDF8"/>
+<rect x="992.5" y="196.2" width="28" height="99.6" fill="#138A72"/>
+<text x="1006.5" y="463" fill="#4A5A6A" font-size="10" text-anchor="middle">2034</text>
+<rect x="1045.1" y="376.4" width="28" height="70.6" fill="#94A3B8"/>
+<rect x="1045.1" y="336.4" width="28" height="39.9" fill="#1E6BB8"/>
+<rect x="1045.1" y="303.8" width="28" height="32.6" fill="#38BDF8"/>
+<rect x="1045.1" y="195.6" width="28" height="108.2" fill="#138A72"/>
+<text x="1059.1" y="463" fill="#4A5A6A" font-size="10" text-anchor="middle">2035</text>
+<rect x="1097.7" y="374.8" width="28" height="72.2" fill="#94A3B8"/>
+<rect x="1097.7" y="338.8" width="28" height="35.9" fill="#1E6BB8"/>
+<rect x="1097.7" y="308.8" width="28" height="30.0" fill="#38BDF8"/>
+<rect x="1097.7" y="194.1" width="28" height="114.7" fill="#138A72"/>
+<text x="1111.7" y="189.1" fill="#0F2942" font-size="9.5" font-weight="700" text-anchor="middle">386B</text>
+<text x="1111.7" y="463" fill="#4A5A6A" font-size="10" text-anchor="middle">2036</text>
+<polyline points="638.3,418.8 690.9,402.3 743.5,391.3 796.1,381.4 848.7,376.4 901.3,380.9 953.9,384.6 1006.5,384.8 1059.1,384.1 1111.7,383.5" fill="none" stroke="#C83737" stroke-width="2.6"/>
+<circle cx="638.3" cy="418.8" r="3.5" fill="#C83737" stroke="#FFF" stroke-width="1.2"/>
+<text x="638.3" y="411.8" fill="#C83737" font-size="9.5" font-weight="700" text-anchor="middle">FCFF 43B</text>
+<circle cx="690.9" cy="402.3" r="3.5" fill="#C83737" stroke="#FFF" stroke-width="1.2"/>
+<circle cx="743.5" cy="391.3" r="3.5" fill="#C83737" stroke="#FFF" stroke-width="1.2"/>
+<circle cx="796.1" cy="381.4" r="3.5" fill="#C83737" stroke="#FFF" stroke-width="1.2"/>
+<circle cx="848.7" cy="376.4" r="3.5" fill="#C83737" stroke="#FFF" stroke-width="1.2"/>
+<text x="848.7" y="369.4" fill="#C83737" font-size="9.5" font-weight="700" text-anchor="middle">FCFF 108B</text>
+<circle cx="901.3" cy="380.9" r="3.5" fill="#C83737" stroke="#FFF" stroke-width="1.2"/>
+<circle cx="953.9" cy="384.6" r="3.5" fill="#C83737" stroke="#FFF" stroke-width="1.2"/>
+<circle cx="1006.5" cy="384.8" r="3.5" fill="#C83737" stroke="#FFF" stroke-width="1.2"/>
+<circle cx="1059.1" cy="384.1" r="3.5" fill="#C83737" stroke="#FFF" stroke-width="1.2"/>
+<circle cx="1111.7" cy="383.5" r="3.5" fill="#C83737" stroke="#FFF" stroke-width="1.2"/>
+<text x="1111.7" y="376.5" fill="#C83737" font-size="9.5" font-weight="700" text-anchor="middle">FCFF 97B</text>
+<rect x="584" y="480" width="11" height="11" fill="#1E6BB8" rx="2"/><text x="599" y="490" fill="#4A5A6A" font-size="10">注射司美</text>
+<rect x="700" y="480" width="11" height="11" fill="#38BDF8" rx="2"/><text x="715" y="490" fill="#4A5A6A" font-size="10">口服司美</text>
+<rect x="816" y="480" width="11" height="11" fill="#138A72" rx="2"/><text x="831" y="490" fill="#4A5A6A" font-size="10">新代GLP(Glemway等)</text>
+<rect x="958" y="480" width="11" height="11" fill="#94A3B8" rx="2"/><text x="973" y="490" fill="#4A5A6A" font-size="10">胰岛+罕+BD</text>
+<line x1="1074" y1="486" x2="1090" y2="486" stroke="#C83737" stroke-width="2.6"/><text x="1094" y="490" fill="#C83737" font-size="10" font-weight="700">真实FCFF</text>
+<text x="584" y="518" fill="#6E7F91" font-size="10">10年营收 CAGR +2.28% (对齐 GSK/Sanofi)，已全扣 5% 红皇后外部补血税 (累计 DKK 189.5B) 与 2027 返利回吐 (-9B)。</text>
+</svg>

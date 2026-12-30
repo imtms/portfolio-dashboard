@@ -427,3 +427,23 @@ OLTC 之所以具备高毛利与强定价权的商业属性，源于四重产业
 | **2026 年半年度利润分配预案公告** | `2026-08-29` | [巨潮原件](https://static.cninfo.com.cn/finalpage/2026-08-29/1225528418.PDF) | 已核对原件 | 每 10 股派 `2.60 元`，总派息 `2.3302 亿` |
 | **向港交所递交 H 股上市申请公告** | `2026-03-07` | [巨潮原件](https://static.cninfo.com.cn/finalpage/2026-03-07/1224999849.PDF) | 已核对原件 | `2026-03-06` 正式递交 H 股主板上市申请；全球份额 `17.9%` / 前三 `82.5%` 系招股书申请版本引述弗若斯特沙利文口径 |
 | **2022 / 2019 / 2017 年年度报告** | `2018–2023` | 巨潮历史年报库 | 本地摘要核验 | 完整复原 2016–2022 十年审计财务序列（含 2016–2017 负现金流与 2018 周期底部） |
+
+---
+
+## 量化模型与财务可视化图表
+
+### 图 1：华明装备（002270.SZ）十年显式周期营收、利润率与 FCFF 轨迹
+
+![图 1｜华明装备（002270.SZ）十年显式周期营收、利润率与 FCFF 轨迹](/images/reports/huaming-002270-deep-research-2026/chart_01_ten_year_revenue_margin_fcff.svg)
+
+### 图 2：华明装备五引擎 SOTP 拆解、法证股权桥与 ESOP / 少数股东边界
+
+![图 2｜华明装备五引擎 SOTP 拆解、法证股权桥与 ESOP / 少数股东边界](/images/reports/huaming-002270-deep-research-2026/chart_02_sotp_and_forensic_equity_bridge.svg)
+
+### 图 3：华明装备情景、统一标尺、owner=98.8% 敏感性与治理/地缘红队压测
+
+![图 3｜华明装备情景、统一标尺、owner=98.8% 敏感性与治理/地缘红队压测](/images/reports/huaming-002270-deep-research-2026/chart_03_scenarios_ruler_and_redteam.svg)
+
+### 图 4：华明装备终值经济核查（53.1%）与纯 A 股 10 年 IRR 买价阶梯
+
+![图 4｜华明装备终值经济核查（53.1%）与纯 A 股 10 年 IRR 买价阶梯](/images/reports/huaming-002270-deep-research-2026/chart_04_tv_audit_and_irr_buyzone.svg)

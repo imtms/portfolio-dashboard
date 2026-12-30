@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 640" width="1240" height="640" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1240" height="640" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1208" height="608" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="50" font-size="19.5" font-weight="700" fill="#0F172A">图 4｜思源电气终值经济核查（56.1%）与纯 A 股双轨 10 年 IRR 买价阶梯</text>
+  <text x="40" y="72" font-size="12" fill="#64748B">理性全分配 18× IRR 8.20% 与隐含 WACC 8.15% 对齐，但若维持 30% 低派息滞留现金将骤降至 5.21%（-300bp 折价）</text>
+  <line x1="40" y1="84" x2="1200" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="40" y="98" width="575" height="492" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="124" font-size="13.8" font-weight="700" fill="#0F172A">左：终值经济核查（TV 56.1%）与零增长终值压力</text>
+<text x="56" y="142" font-size="11" fill="#64748B">显式期现值占比 43.9%（¥27.87B）、终值占 56.1%（¥35.55B），分布均衡</text>
+<rect x="60" y="164" width="235.1" height="34" rx="4" fill="#0F766E" opacity="0.88"/>
+<rect x="297.1" y="164" width="297.9" height="34" rx="4" fill="#1D4ED8" opacity="0.86"/>
+<text x="177.5" y="185" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">显式期 ¥27.87B (43.9%)</text>
+<text x="445.0" y="185" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">终值现值 ¥35.55B (56.1%)</text>
+<rect x="60.0" y="212" width="261.5" height="44" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="72.0" y="229" font-size="10" fill="#64748B">Y10 (2036E) 营收 / OPM</text>
+<text x="72.0" y="247" font-size="11.3" font-weight="700" fill="#1D4ED8">¥56.48B / 14.6%</text>
+<rect x="333.5" y="212" width="261.5" height="44" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="345.5" y="229" font-size="10" fill="#64748B">终值 RONIC / 再投资率</text>
+<text x="345.5" y="247" font-size="11.3" font-weight="700" fill="#0F766E">24.0% / 10.4% (g=2.5%)</text>
+<rect x="60.0" y="264" width="261.5" height="44" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="72.0" y="281" font-size="10" fill="#64748B">杠杆 OE 交叉验算 (Ke 9.6%)</text>
+<text x="72.0" y="299" font-size="11.3" font-weight="700" fill="#6D28D9">¥82.72 (偏差 -1.34%)</text>
+<rect x="333.5" y="264" width="261.5" height="44" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="345.5" y="281" font-size="10" fill="#64748B">Y10 归母 EPS (7.9174亿股)</text>
+<text x="345.5" y="299" font-size="11.3" font-weight="700" fill="#334155">¥8.15 (含东芝 92.8% 归母)</text>
+<text x="60" y="334" font-size="12" font-weight="700" fill="#0F172A">终值剥离与统一标尺对比（¥/股 vs 现价 ¥103.10）</text>
+<line x1="476.6" y1="344" x2="476.6" y2="534" stroke="#0F172A" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="476.6" y="341" font-size="9.5" font-weight="700" fill="#0F172A" text-anchor="middle">现价 ¥103.10</text>
+<text x="240" y="366" font-size="10.2" fill="#0F172A" text-anchor="end">法证基准 (WACC 9.5% / g=2.5%)</text>
+<rect x="248" y="354" width="185.9" height="19" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="439.9" y="367" font-size="10.1" font-weight="700" fill="#1D4ED8">¥83.84 (-23%)</text>
+<text x="240" y="404" font-size="10.2" fill="#0F172A" text-anchor="end">杠杆 OE 交叉验算 (Ke=9.6%)</text>
+<rect x="248" y="392" width="183.4" height="19" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="437.4" y="405" font-size="10.1" font-weight="700" fill="#0F766E">¥82.72 (-25%)</text>
+<text x="240" y="442" font-size="10.2" fill="#0F172A" text-anchor="end">全系列严尺 (WACC 10.0% / g=2.5%)</text>
+<rect x="248" y="430" width="174.1" height="19" rx="3" fill="#6D28D9" opacity="0.88"/>
+<text x="428.1" y="443" font-size="10.1" font-weight="700" fill="#6D28D9">¥78.53 (-31%)</text>
+<text x="240" y="480" font-size="10.2" fill="#0F172A" text-anchor="end">终值现值下调 -20%</text>
+<rect x="248" y="468" width="167.0" height="19" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="421.0" y="481" font-size="10.1" font-weight="700" fill="#B45309">¥75.33 (-37%)</text>
+<text x="240" y="518" font-size="10.2" fill="#0F172A" text-anchor="end">第十年 FCFF 零增长永续</text>
+<rect x="248" y="506" width="156.2" height="19" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="410.2" y="519" font-size="10.1" font-weight="700" fill="#B91C1C">¥70.43 (-46%)</text>
+<rect x="56" y="546" width="543" height="30" rx="5" fill="#FEF3C7"/>
+<text x="64" y="565" font-size="10.2" font-weight="700" fill="#B45309">终值检验：零增长底板 ¥70.43（较现价 -31.7%），与海外极端脱钩 ¥70.57 共同构成深层价值底线</text>
+<rect x="635" y="98" width="565" height="492" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="651" y="124" font-size="13.8" font-weight="700" fill="#0F172A">右：双轨 10Y IRR（暴露 -300bp 现金滞留折价）与买价阶梯</text>
+<text x="651" y="142" font-size="11" fill="#64748B">现价隐含 WACC 8.15%；18× 退出理性全分配 IRR 8.20% vs 现实 30% 低派息骤降至 5.21%</text>
+<line x1="1091.2" y1="160" x2="1091.2" y2="336" stroke="#B91C1C" stroke-width="1.4" stroke-dasharray="4,3"/>
+<text x="1091.2" y="157" font-size="9.5" font-weight="700" fill="#B91C1C" text-anchor="middle">10% 权益目标</text>
+<text x="851" y="180" font-size="9.9" fill="#0F172A" text-anchor="end">轨道B 现实 30% 低派息 · 15× PE 退出</text>
+<rect x="859" y="169" width="80.8" height="16" rx="3" fill="#991B1B" opacity="0.88"/>
+<text x="945.8" y="181" font-size="10.1" font-weight="700" fill="#991B1B">3.48%</text>
+<text x="851" y="209" font-size="9.9" fill="#0F172A" text-anchor="end">轨道B 现实 30% 低派息 · 18× PE 退出</text>
+<rect x="859" y="198" width="121.0" height="16" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="986.0" y="210" font-size="10.1" font-weight="700" fill="#B91C1C">5.21%</text>
+<text x="851" y="238" font-size="9.9" fill="#0F172A" text-anchor="end">轨道A 理性 FCF 全分配 · 15× PE 退出</text>
+<rect x="859" y="227" width="156.9" height="16" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="1021.9" y="239" font-size="10.1" font-weight="700" fill="#B45309">6.76%</text>
+<text x="851" y="267" font-size="9.9" fill="#0F172A" text-anchor="end">现价隐含 WACC (纯 FCFF 模型反推)</text>
+<rect x="859" y="256" width="189.1" height="16" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="1054.1" y="268" font-size="10.1" font-weight="700" fill="#1D4ED8">8.15%</text>
+<text x="851" y="296" font-size="9.9" fill="#0F172A" text-anchor="end">轨道A 理性 FCF 全分配 · 18× PE 退出</text>
+<rect x="859" y="285" width="190.4" height="16" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="1055.4" y="297" font-size="10.1" font-weight="700" fill="#0F766E">8.20%</text>
+<text x="851" y="325" font-size="9.9" fill="#0F172A" text-anchor="end">全系列审慎基准折现门槛</text>
+<rect x="859" y="314" width="220.6" height="16" rx="3" fill="#15803D" opacity="0.88"/>
+<text x="1085.6" y="326" font-size="10.1" font-weight="700" fill="#15803D">9.50%</text>
+<line x1="653" y1="350" x2="1182" y2="350" stroke="#E2E8F0"/>
+<text x="655" y="370" font-size="11.8" font-weight="700" fill="#0F172A">纯 A 股双轨 10Y 目标 IRR 买价阶梯（元/股，0% 红利税）</text>
+<rect x="651" y="380" width="533" height="23" rx="4" fill="#E2E8F0"/>
+<text x="657" y="395" font-size="9.8" font-weight="700" fill="#0F172A" text-anchor="start">分配轨道与退出倍数</text>
+<text x="851" y="395" font-size="9.8" font-weight="700" fill="#0F172A" text-anchor="middle">退出价</text>
+<text x="919" y="395" font-size="9.8" font-weight="700" fill="#0F172A" text-anchor="middle">现价IRR</text>
+<text x="991" y="395" font-size="9.8" font-weight="700" fill="#0F172A" text-anchor="middle">10%买价</text>
+<text x="1063" y="395" font-size="9.8" font-weight="700" fill="#0F172A" text-anchor="middle">11%买价</text>
+<text x="1135" y="395" font-size="9.8" font-weight="700" fill="#0F172A" text-anchor="middle">12%买价</text>
+<text x="657" y="413" font-size="9.8" font-weight="700" fill="#0F172A">[A] 理性全分配 · 15× PE</text>
+<text x="851" y="413" font-size="9.9" font-weight="700" fill="#B45309" text-anchor="middle">¥128.53</text>
+<text x="919" y="413" font-size="9.9" font-weight="700" fill="#B45309" text-anchor="middle">6.76%</text>
+<text x="991" y="413" font-size="9.9" font-weight="700" fill="#B45309" text-anchor="middle">¥80.36</text>
+<text x="1063" y="413" font-size="9.9" font-weight="700" fill="#B45309" text-anchor="middle">¥74.63</text>
+<text x="1135" y="413" font-size="9.9" font-weight="700" fill="#B45309" text-anchor="middle">¥69.40</text>
+<rect x="651" y="422" width="533" height="24" rx="3" fill="#DBEAFE"/>
+<text x="657" y="438" font-size="9.8" font-weight="700" fill="#0F172A">[A] 理性全分配 · 18× PE</text>
+<text x="851" y="438" font-size="9.9" font-weight="700" fill="#1D4ED8" text-anchor="middle">¥152.69</text>
+<text x="919" y="438" font-size="9.9" font-weight="700" fill="#1D4ED8" text-anchor="middle">8.20%</text>
+<text x="991" y="438" font-size="9.9" font-weight="700" fill="#1D4ED8" text-anchor="middle">¥89.67</text>
+<text x="1063" y="438" font-size="9.9" font-weight="700" fill="#1D4ED8" text-anchor="middle">¥83.13</text>
+<text x="1135" y="438" font-size="9.9" font-weight="700" fill="#1D4ED8" text-anchor="middle">¥77.18</text>
+<text x="657" y="463" font-size="9.8" font-weight="700" fill="#0F172A">[A] 理性全分配 · 20× PE</text>
+<text x="851" y="463" font-size="9.9" font-weight="700" fill="#0F766E" text-anchor="middle">¥168.80</text>
+<text x="919" y="463" font-size="9.9" font-weight="700" fill="#0F766E" text-anchor="middle">9.07%</text>
+<text x="991" y="463" font-size="9.9" font-weight="700" fill="#0F766E" text-anchor="middle">¥95.88</text>
+<text x="1063" y="463" font-size="9.9" font-weight="700" fill="#0F766E" text-anchor="middle">¥88.81</text>
+<text x="1135" y="463" font-size="9.9" font-weight="700" fill="#0F766E" text-anchor="middle">¥82.36</text>
+<rect x="651" y="472" width="533" height="24" rx="3" fill="#FEE2E2"/>
+<text x="657" y="488" font-size="9.8" font-weight="700" fill="#0F172A">[B] 现实30%派息 · 18× PE</text>
+<text x="851" y="488" font-size="9.9" font-weight="700" fill="#B91C1C" text-anchor="middle">¥146.78</text>
+<text x="919" y="488" font-size="9.9" font-weight="700" fill="#B91C1C" text-anchor="middle">5.21%</text>
+<text x="991" y="488" font-size="9.9" font-weight="700" fill="#B91C1C" text-anchor="middle">¥68.30</text>
+<text x="1063" y="488" font-size="9.9" font-weight="700" fill="#B91C1C" text-anchor="middle">¥62.88</text>
+<text x="1135" y="488" font-size="9.9" font-weight="700" fill="#B91C1C" text-anchor="middle">¥57.96</text>
+<rect x="651" y="508" width="533" height="68" rx="6" fill="#DCFCE7" stroke="#15803D" stroke-opacity="0.35"/>
+<text x="661" y="529" font-size="11.2" font-weight="700" fill="#15803D">长期价值价格纪律定位（现价 ¥103.10 → MoS -23.0%，重点盯防）：</text>
+<text x="661" y="549" font-size="10.2" fill="#0F172A">• 左侧分批观察带：<tspan font-weight="700" fill="#1D4ED8">¥77–¥89</tspan>（理性全分配 18× 退出 10%–12% IRR）</text>
+<text x="661" y="567" font-size="10.2" fill="#0F172A">• 长期价值 20%–25% 核心折价区间：<tspan font-weight="700" fill="#15803D">¥62.88–¥67.07</tspan>（对齐现实低派息 10%–11% IRR）</text>
+  <text x="40" y="614" font-size="10.2" fill="#64748B">来源：思源电气 2025 年报、2026 半年报/三季报原件与全周期 DCF 估值模型测算 | 报告锚定日 2026-12-25（现价 ¥103.10，统一稀释股本 7.9174 亿，B = 十亿）</text>
+</svg>

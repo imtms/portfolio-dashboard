@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 540" width="1120" height="540">
+  <style>
+    text { font-family: PingFang SC, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .title { font-size: 19px; font-weight: 700; fill: #0F172A; }
+    .sub { font-size: 12px; fill: #475569; }
+    .h2 { font-size: 14px; font-weight: 700; fill: #0F172A; }
+    .lbl { font-size: 11px; fill: #475569; }
+    .val { font-size: 11px; font-weight: 700; fill: #0F172A; }
+    .small { font-size: 10px; fill: #475569; }
+    .foot { font-size: 10px; fill: #94A3B8; }
+  </style>
+  <rect width="1120" height="540" fill="#F8FAFC" rx="12"/>
+  <text x="28" y="36" class="title">图 2：双核品牌经济学解剖（HOKA vs UGG）、美/国际增速分化与极强季节性现金流规律</text>
+  <text x="28" y="56" class="sub">数据溯源：FY26 10-K Note 13 / Note 2、Q2 FY27 10-Q Note 12 与 SEC XBRL 季度现金余额序列</text>
+  <rect x="28" y="76" width="350" height="420" fill="#FFFFFF" stroke="#E2E8F0" rx="10"/>
+  <text x="44" y="104" class="h2">A. FY26 品牌利润结构（扣总部前）</text>
+  <text x="44" y="122" class="small">UGG 广告费率更低、分部 OPM 高于 HOKA 300bp</text>
+  <line x1="72" y1="396.0" x2="358" y2="396.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+  <text x="66" y="400.0" text-anchor="end" class="small">0%</text>
+  <line x1="72" y1="322.2" x2="358" y2="322.2" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+  <text x="66" y="326.2" text-anchor="end" class="small">20%</text>
+  <line x1="72" y1="248.3" x2="358" y2="248.3" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+  <text x="66" y="252.3" text-anchor="end" class="small">40%</text>
+  <line x1="72" y1="174.5" x2="358" y2="174.5" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+  <text x="66" y="178.5" text-anchor="end" class="small">60%</text>
+  <rect x="223" y="134" width="10" height="10" fill="#D97706" rx="2"/>
+  <text x="238" y="143" class="small">UGG ($2.74B)</text>
+  <rect x="310" y="134" width="10" height="10" fill="#2563EB" rx="2"/>
+  <text x="325" y="143" class="small">HOKA ($2.59B)</text>
+  <rect x="91.7" y="177.0" width="24" height="219.0" fill="#D97706" rx="3"/>
+  <text x="103.7" y="172.0" text-anchor="middle" class="small" font-weight="700" fill="#D97706">59.3%</text>
+  <rect x="123.7" y="185.9" width="24" height="210.1" fill="#2563EB" rx="3"/>
+  <text x="135.7" y="180.9" text-anchor="middle" class="small" font-weight="700" fill="#2563EB">56.9%</text>
+  <text x="119.7" y="414.0" text-anchor="middle" class="small">毛利率 GM</text>
+  <rect x="187.0" y="366.8" width="24" height="29.2" fill="#D97706" rx="3"/>
+  <text x="199.0" y="361.8" text-anchor="middle" class="small" font-weight="700" fill="#D97706">7.9%</text>
+  <rect x="219.0" y="358.3" width="24" height="37.7" fill="#2563EB" rx="3"/>
+  <text x="231.0" y="353.3" text-anchor="middle" class="small" font-weight="700" fill="#2563EB">10.2%</text>
+  <text x="215.0" y="414.0" text-anchor="middle" class="small">广告营销 A&amp;P</text>
+  <rect x="282.3" y="255.0" width="24" height="141.0" fill="#D97706" rx="3"/>
+  <text x="294.3" y="250.0" text-anchor="middle" class="small" font-weight="700" fill="#D97706">38.2%</text>
+  <rect x="314.3" y="266.0" width="24" height="130.0" fill="#2563EB" rx="3"/>
+  <text x="326.3" y="261.0" text-anchor="middle" class="small" font-weight="700" fill="#2563EB">35.2%</text>
+  <text x="310.3" y="414.0" text-anchor="middle" class="small">分部 OPM</text>
+  <rect x="44" y="431" width="318" height="48" fill="#EFF6FF" stroke="#BFDBFE" rx="6"/>
+  <text x="52" y="450" class="small" font-weight="700" fill="#0F172A">1H FY27 警示：HOKA 广告费率升至 11.1%</text>
+  <text x="52" y="467" class="small" fill="#475569">反映 ONON / ASICS / Brooks 围剿下的获客通胀</text>
+  <rect x="394" y="76" width="330" height="420" fill="#FFFFFF" stroke="#E2E8F0" rx="10"/>
+  <text x="410" y="104" class="h2">B. 美国停滞 vs 国际接力（YoY %）</text>
+  <text x="410" y="122" class="small">国际营收占比已升至 41.7%（Q2 达 43.5%）</text>
+  <line x1="438" y1="396.0" x2="704" y2="396.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+  <text x="432" y="400.0" text-anchor="end" class="small">-10%</text>
+  <line x1="438" y1="337.2" x2="704" y2="337.2" stroke="#0F172A"/>
+  <text x="432" y="341.2" text-anchor="end" class="small">+0%</text>
+  <line x1="438" y1="278.5" x2="704" y2="278.5" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+  <text x="432" y="282.5" text-anchor="end" class="small">+10%</text>
+  <line x1="438" y1="219.8" x2="704" y2="219.8" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+  <text x="432" y="223.8" text-anchor="end" class="small">+20%</text>
+  <line x1="438" y1="161.0" x2="704" y2="161.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+  <text x="432" y="165.0" text-anchor="end" class="small">+30%</text>
+  <rect x="448.6" y="336.1" width="32" height="2.0" fill="#475569" rx="3"/>
+  <text x="464.6" y="330.1" text-anchor="middle" class="small" font-weight="700" fill="#475569">+0.2%</text>
+  <text x="464.6" y="414.0" text-anchor="middle" class="small">FY26 美国</text>
+  <rect x="501.8" y="179.8" width="32" height="157.5" fill="#0D9488" rx="3"/>
+  <text x="517.8" y="173.8" text-anchor="middle" class="small" font-weight="700" fill="#0D9488">+26.8%</text>
+  <text x="517.8" y="414.0" text-anchor="middle" class="small">FY26 国际</text>
+  <rect x="555.0" y="337.2" width="32" height="2.4" fill="#DC2626" rx="3"/>
+  <text x="571.0" y="352.6" text-anchor="middle" class="small" font-weight="700" fill="#DC2626">-0.4%</text>
+  <text x="571.0" y="414.0" text-anchor="middle" class="small">Q2 美国</text>
+  <rect x="608.2" y="284.4" width="32" height="52.9" fill="#0D9488" rx="3"/>
+  <text x="624.2" y="278.4" text-anchor="middle" class="small" font-weight="700" fill="#0D9488">+9.0%</text>
+  <text x="624.2" y="414.0" text-anchor="middle" class="small">Q2 国际*</text>
+  <rect x="661.4" y="337.2" width="32" height="37.6" fill="#DC2626" rx="3"/>
+  <text x="677.4" y="387.9" text-anchor="middle" class="small" font-weight="700" fill="#DC2626">-6.4%</text>
+  <text x="677.4" y="414.0" text-anchor="middle" class="small">Q2 DTC同店</text>
+  <rect x="410" y="431" width="298" height="48" fill="#FEF2F2" stroke="#FECACA" rx="6"/>
+  <text x="418" y="450" class="small" font-weight="700" fill="#991B1B">Q2 FY27 杀估值元凶：DTC 同店 -6.4%</text>
+  <text x="418" y="467" class="small" fill="#991B1B">*Q2 国际含欧洲 3PL 切换 -$22M 扰动（剔除约 +12.7%）</text>
+  <rect x="740" y="76" width="352" height="420" fill="#FFFFFF" stroke="#E2E8F0" rx="10"/>
+  <text x="756" y="104" class="h2">C. 季度现金「锯齿律」：Q2 谷底→Q3 暴增</text>
+  <text x="756" y="122" class="small">100%+ 全年 FCF 于 H2（Q3/Q4）旺季回笼</text>
+  <line x1="788" y1="376.8" x2="1074" y2="376.8" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+  <text x="782" y="380.8" text-anchor="end" class="small">$1.0B</text>
+  <line x1="788" y1="305.5" x2="1074" y2="305.5" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+  <text x="782" y="309.5" text-anchor="end" class="small">$1.5B</text>
+  <line x1="788" y1="234.3" x2="1074" y2="234.3" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+  <text x="782" y="238.3" text-anchor="end" class="small">$2.0B</text>
+  <line x1="788" y1="163.1" x2="1074" y2="163.1" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+  <text x="782" y="167.1" text-anchor="end" class="small">$2.5B</text>
+  <path d="M 788.0,305.3 L 816.6,314.4 L 845.2,344.6 L 873.8,200.0 L 902.4,250.1 L 931.0,274.2 L 959.6,317.8 L 988.2,221.9 L 1016.8,247.6 L 1045.4,290.9 L 1074.0,346.8" fill="none" stroke="#7C3AED" stroke-width="2.8"/>
+  <circle cx="788.0" cy="305.3" r="4.2" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.4"/>
+  <text x="788.0" y="409.0" text-anchor="middle" class="small">24Q4</text>
+  <circle cx="816.6" cy="314.4" r="4.2" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.4"/>
+  <circle cx="845.2" cy="344.6" r="4.2" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.4"/>
+  <text x="845.2" y="359.6" text-anchor="middle" class="small" font-weight="700" fill="#DC2626">$1.23B</text>
+  <text x="845.2" y="409.0" text-anchor="middle" class="small">25Q2</text>
+  <circle cx="873.8" cy="200.0" r="4.2" fill="#FFFFFF" stroke="#16A34A" stroke-width="2.4"/>
+  <text x="873.8" y="191.0" text-anchor="middle" class="small" font-weight="700" fill="#16A34A">$2.24B</text>
+  <circle cx="902.4" cy="250.1" r="4.2" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.4"/>
+  <text x="902.4" y="409.0" text-anchor="middle" class="small">25Q4</text>
+  <circle cx="931.0" cy="274.2" r="4.2" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.4"/>
+  <circle cx="959.6" cy="317.8" r="4.2" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.4"/>
+  <text x="959.6" y="332.8" text-anchor="middle" class="small" font-weight="700" fill="#DC2626">$1.41B</text>
+  <text x="959.6" y="409.0" text-anchor="middle" class="small">26Q2</text>
+  <circle cx="988.2" cy="221.9" r="4.2" fill="#FFFFFF" stroke="#16A34A" stroke-width="2.4"/>
+  <text x="988.2" y="212.9" text-anchor="middle" class="small" font-weight="700" fill="#16A34A">$2.09B</text>
+  <circle cx="1016.8" cy="247.6" r="4.2" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.4"/>
+  <text x="1016.8" y="409.0" text-anchor="middle" class="small">26Q4</text>
+  <circle cx="1045.4" cy="290.9" r="4.2" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.4"/>
+  <circle cx="1074.0" cy="346.8" r="4.2" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.4"/>
+  <text x="1074.0" y="361.8" text-anchor="middle" class="small" font-weight="700" fill="#DC2626">$1.21B</text>
+  <text x="1074.0" y="409.0" text-anchor="middle" class="small">27Q2</text>
+  <rect x="756" y="431" width="320" height="48" fill="#F5F3FF" stroke="#DDD6FE" rx="6"/>
+  <text x="764" y="450" class="small" font-weight="700" fill="#5B21B6">股权桥法证防坑：27Q2 现金 $1.21B 系季节谷底</text>
+  <text x="764" y="467" class="small" fill="#5B21B6">1H 存货+应收净增 $467M，将在 H2 旺季回笼现金</text>
+  <text x="28" y="520" class="foot">注：图 C 季末标签为 Deckers 财年季度（如 27Q2 = 2026-09-30 备货谷底，26Q3 = 2025-12-31 圣诞回款峰值）。</text>
+</svg>

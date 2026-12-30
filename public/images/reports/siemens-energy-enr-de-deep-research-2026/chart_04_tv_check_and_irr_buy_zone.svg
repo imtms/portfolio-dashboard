@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 620" width="1220" height="620" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1220" height="620" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1188" height="588" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="52" font-size="19.5" font-weight="700" fill="#0F172A">图 4｜西门子能源终值经济性检验与德国税后 10 年持有 IRR 阶梯</text>
+  <text x="40" y="74" font-size="12" fill="#64748B">现价 €127.28 对应 10Y 现实 EUR IRR 仅 5.78%（理性全分配 7.04%），须回调约 25%–31% 至 €88–€95 方具长期价值赔率</text>
+  <line x1="40" y1="86" x2="1180" y2="86" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="40" y="102" width="560" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="128" font-size="13.5" font-weight="700" fill="#0F172A">左：终值经济性检验 (TV 占 EV 51.9%) 与反向 DCF</text>
+<text x="56" y="146" font-size="11" fill="#64748B">终值占比 51.9% 属温和健康结构，但现价需把终值现值抬高 +27.5% 方可支撑</text>
+<rect x="64" y="170" width="246.5" height="32" rx="4" fill="#1D4ED8" opacity="0.88"/>
+<rect x="310.5" y="170" width="265.5" height="32" rx="4" fill="#B45309" opacity="0.85"/>
+<text x="187.3" y="190" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">显式期现值 €47.9B (48.1%)</text>
+<text x="443.3" y="190" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">ROIC 终值现值 €51.6B (51.9%)</text>
+<text x="220" y="249" font-size="10.8" fill="#0F172A" text-anchor="end">12/10 欧股市场现价</text>
+<rect x="228" y="236" width="256.4" height="20" rx="3" fill="#0F172A" opacity="0.88"/>
+<text x="490.4" y="250" font-size="10.4" font-weight="700" fill="#0F172A">€127.28</text>
+<text x="220" y="295" font-size="10.8" fill="#0F172A" text-anchor="end">基准估值 (WACC 9.5%, g=2.5%)</text>
+<rect x="228" y="282" width="225.2" height="20" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="459.2" y="296" font-size="10.4" font-weight="700" fill="#1D4ED8">€111.78 (MoS -13.9%)</text>
+<text x="220" y="341" font-size="10.8" fill="#0F172A" text-anchor="end">终值独立下调 -20% (固定桥)</text>
+<rect x="228" y="328" width="202.5" height="20" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="436.5" y="342" font-size="10.4" font-weight="700" fill="#0F766E">€100.52 (MoS -26.6%)</text>
+<text x="220" y="387" font-size="10.8" fill="#0F172A" text-anchor="end">Y10 零增长永续替换终值</text>
+<rect x="228" y="374" width="199.4" height="20" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="433.4" y="388" font-size="10.4" font-weight="700" fill="#B45309">€98.99 (MoS -28.6%)</text>
+<rect x="56" y="434" width="528" height="124" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="66" y="456" font-size="12" font-weight="700" fill="#0F172A">反向 DCF 诊断（严格区分隐含 WACC 与股东持有 IRR）</text>
+<text x="66" y="478" font-size="11" fill="#334155">• 现价 €127.28 反解欧元无杠杆隐含 WACC 仅 <tspan font-weight="700" fill="#B91C1C">8.62%</tspan>（低于 9.5% 基准 -88bp）</text>
+<text x="66" y="498" font-size="11" fill="#334155">• 固定 WACC 9.5% 下，现价隐含全期 EBIT 率再上移 <tspan font-weight="700" fill="#B91C1C">+2.20pp</tspan>（稳态达 18.7%）</text>
+<text x="66" y="518" font-size="11" fill="#334155">• 零增长检验：若 Y10 FCFF €9.39B 停止增长，要支撑现价需 €15.50B (+65.0%)</text>
+<text x="66" y="540" font-size="10.5" font-weight="700" fill="#B45309">定性：周期增强型准复利现金牛，而非轻资产永续复利机器，绝不在高点追高</text>
+<rect x="618" y="102" width="562" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="634" y="128" font-size="13.5" font-weight="700" fill="#0F172A">右：德国股息税后 10Y 股东持有 IRR 与长期价值击球价阶梯</text>
+<text x="634" y="146" font-size="11" fill="#64748B">德国法定股息税 26.375%、35% 派息 (留存 75 折)、14× Y10 归母 NOPAT 退出</text>
+<line x1="1059.0" y1="164" x2="1059.0" y2="328" stroke="#15803D" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="1059.0" y="161" font-size="9.8" font-weight="700" fill="#15803D" text-anchor="middle">10% 门槛</text>
+<text x="816" y="187" font-size="10.4" fill="#0F172A" text-anchor="end">现实派息轨 10Y EUR IRR (含德税)</text>
+<rect x="824" y="174" width="135.8" height="20" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="965.8" y="188" font-size="10.5" font-weight="700" fill="#B91C1C">5.78%</text>
+<text x="816" y="227" font-size="10.4" fill="#0F172A" text-anchor="end">理性全分配轨 10Y EUR IRR (50%回购)</text>
+<rect x="824" y="214" width="165.4" height="20" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="995.4" y="228" font-size="10.5" font-weight="700" fill="#B45309">7.04%</text>
+<text x="816" y="267" font-size="10.4" fill="#0F172A" text-anchor="end">对照：现价隐含无杠杆 WACC</text>
+<rect x="824" y="254" width="202.6" height="20" rx="3" fill="#64748B" opacity="0.88"/>
+<text x="1032.6" y="268" font-size="10.5" font-weight="700" fill="#64748B">8.62%</text>
+<text x="816" y="307" font-size="10.4" fill="#0F172A" text-anchor="end">对照：全系列/基准严尺 WACC</text>
+<rect x="824" y="294" width="223.2" height="20" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="1053.2" y="308" font-size="10.5" font-weight="700" fill="#1D4ED8">9.50%</text>
+<rect x="632" y="354" width="534" height="204" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="642" y="376" font-size="12" font-weight="700" fill="#0F172A">ENR.DE 目标买价阶梯与目标 IRR 阈值 (vs 现价 €127.28)</text>
+<rect x="640" y="386" width="518" height="22" rx="3" fill="#E2E8F0"/>
+<text x="648" y="401" font-size="10.2" font-weight="700" fill="#0F172A">纪律档位</text>
+<text x="862" y="401" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="end">买价 (€)</text>
+<text x="934" y="401" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="end">较现价</text>
+<text x="952" y="401" font-size="10.2" font-weight="700" fill="#0F172A">定位说明</text>
+<text x="648" y="428" font-size="10.4" fill="#334155">9.5% 基准 15% 温和安全边际</text>
+<text x="862" y="428" font-size="10.8" font-weight="700" fill="#1D4ED8" text-anchor="end">€95.01</text>
+<text x="934" y="428" font-size="10.5" font-weight="700" fill="#B91C1C" text-anchor="end">-25.4%</text>
+<text x="952" y="428" font-size="10.2" fill="#64748B">合理下方左侧观察上沿</text>
+<rect x="640" y="440" width="518" height="25" fill="#F8FAFC"/>
+<text x="648" y="456" font-size="10.4" fill="#334155">9.5% 基准 20% 长期价值击球线</text>
+<text x="862" y="456" font-size="10.8" font-weight="700" fill="#1D4ED8" text-anchor="end">€89.42</text>
+<text x="934" y="456" font-size="10.5" font-weight="700" fill="#B91C1C" text-anchor="end">-29.7%</text>
+<text x="952" y="456" font-size="10.2" fill="#64748B">严格覆盖 RT1/RT4 底线</text>
+<text x="648" y="484" font-size="10.4" fill="#334155">10% 现实 10Y EUR IRR 买价</text>
+<text x="862" y="484" font-size="10.8" font-weight="700" fill="#1D4ED8" text-anchor="end">€88.08</text>
+<text x="934" y="484" font-size="10.5" font-weight="700" fill="#B91C1C" text-anchor="end">-30.8%</text>
+<text x="952" y="484" font-size="10.2" fill="#64748B">与 20% 严苛击球线共振</text>
+<rect x="640" y="496" width="518" height="25" fill="#F8FAFC"/>
+<text x="648" y="512" font-size="10.4" fill="#334155">12% 现实 10Y EUR IRR 买价</text>
+<text x="862" y="512" font-size="10.8" font-weight="700" fill="#1D4ED8" text-anchor="end">€74.45</text>
+<text x="934" y="512" font-size="10.5" font-weight="700" fill="#B91C1C" text-anchor="end">-41.5%</text>
+<text x="952" y="512" font-size="10.2" fill="#64748B">周期回调重仓安全边际区</text>
+<text x="648" y="540" font-size="10.4" fill="#334155">15% 现实 10Y EUR IRR 买价</text>
+<text x="862" y="540" font-size="10.8" font-weight="700" fill="#1D4ED8" text-anchor="end">€58.33</text>
+<text x="934" y="540" font-size="10.5" font-weight="700" fill="#B91C1C" text-anchor="end">-54.2%</text>
+<text x="952" y="540" font-size="10.2" fill="#64748B">逼近悲观情景 €55.69</text>
+  <text x="40" y="594" font-size="10.5" fill="#64748B">来源：Siemens Energy FY2026 审计年报与业绩原件与全周期 DCF 估值模型测算 | 报告基准日 2026-12-11（锚定 12/10 收盘 €127.28）| B = 十亿欧元</text>
+</svg>

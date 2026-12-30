@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 560" width="1180" height="560" font-family="'PingFang SC', 'Helvetica Neue', 'Arial', sans-serif">
+  <rect width="1180" height="560" fill="#FAFBFD"/>
+  <rect x="0" y="0" width="1180" height="66" fill="#0F2942"/>
+  <text x="26" y="29" fill="#FFFFFF" font-size="18" font-weight="700">科磊 (KLAC)：四引擎 SOTP 经营价值拆分与 Q1 FY27 法证股权桥</text>
+  <text x="26" y="51" fill="#B8CCE0" font-size="11.5">左侧：SPC/Services 核心垄断 vs Orbotech 并购尾部 | 右侧：债务面值、客户押金、税务拐点核查</text>
+  <text x="1156" y="29" fill="#93C5FD" font-size="11.5" text-anchor="end" font-weight="700">KLAC: $139.66 | 基准 IV: $89.13</text>
+  <text x="1156" y="49" fill="#B8CCE0" font-size="10" text-anchor="end">研究基准日 2026-12-24 (10:1 拆股) · B=十亿 · MoS=1-P/V</text>
+  <rect x="20" y="82" width="560" height="456" rx="8" fill="#FFFFFF" stroke="#DCE4EE"/>
+<text x="36" y="108" fill="#0F2942" font-size="14" font-weight="700">一、四引擎 SOTP 隐含经营 EV 拆解 (总 EV $117.0B)</text>
+<text x="36" y="126" fill="#6E7F91" font-size="10.5">原生核心 SPC+Services 占 94.8% EV；2019 $3.4B 收购 Orbotech 衍生双部仅占 5.2%</text>
+<text x="206" y="177" fill="#0F2942" font-size="10.5" font-weight="700" text-anchor="end">SPC 新机设备 (晶圆检测+量测)</text>
+<rect x="216" y="163" width="178.8" height="22" rx="3" fill="#1E6BB8" opacity="0.9"/>
+<text x="402.8" y="178" fill="#1E6BB8" font-size="10.2" font-weight="700">$84.3B · $64.33/股 (72.1%)</text>
+<text x="206" y="241" fill="#0F2942" font-size="10.5" font-weight="700" text-anchor="end">Services 存量服务飞轮</text>
+<rect x="216" y="227" width="56.4" height="22" rx="3" fill="#138A72" opacity="0.9"/>
+<text x="280.4" y="242" fill="#138A72" font-size="10.2" font-weight="700">$26.6B · $20.29/股 (22.7%)</text>
+<text x="206" y="305" fill="#4A5A6A" font-size="10.5" font-weight="500" text-anchor="end">SPTS 特种半导体工艺</text>
+<rect x="216" y="291" width="5.1" height="22" rx="3" fill="#D97706" opacity="0.9"/>
+<text x="229.1" y="306" fill="#D97706" font-size="10.2" font-weight="700">$2.4B · $1.84/股 (2.1%)</text>
+<text x="206" y="369" fill="#4A5A6A" font-size="10.5" font-weight="500" text-anchor="end">PCB 与元件检测</text>
+<rect x="216" y="355" width="7.7" height="22" rx="3" fill="#6D28D9" opacity="0.9"/>
+<text x="231.7" y="370" fill="#6D28D9" font-size="10.2" font-weight="700">$3.6B · $2.78/股 (3.1%)</text>
+<rect x="36" y="438" width="528" height="84" rx="6" fill="#F1F5F9" stroke="#DCE4EE"/>
+<text x="50" y="460" fill="#0F2942" font-size="11.5" font-weight="700">资本配置法证体检：Orbotech 并购瑕疵 + Q1 高位回购</text>
+<text x="50" y="480" fill="#4A5A6A" font-size="9.8">• $3.4B 收购 Orbotech 累计商誉减值 &gt;$0.75B、2024 关停 FPD，7 年后税前 ROIC 仅 ~5.1%。</text>
+<text x="50" y="498" fill="#4A5A6A" font-size="9.8">• Q1 FY27 在拆股后均价 $191.88 高位回购 $0.94B (价格纪律弱于 LRCX 高位降速 83%)。</text>
+<text x="50" y="515" fill="#1E6BB8" font-size="9.8" font-weight="700">• 杠杆 OE (Ke=10.2%) 独立交叉验证 = $88.44/股 (与 FCFF 基准偏差 -0.78%)。</text>
+<rect x="598" y="82" width="562" height="456" rx="8" fill="#FFFFFF" stroke="#DCE4EE"/>
+<text x="614" y="108" fill="#0F2942" font-size="14" font-weight="700">二、Q1 FY27 法证股权桥 (滚存 85 天至 2026-12-24)</text>
+<text x="614" y="126" fill="#6E7F91" font-size="10.5">按债券本金面值扣除 (较账面严 $227M)，不白加 $1.71B 递延收入，单扣客户押金</text>
+<text x="882" y="168" fill="#4A5A6A" font-size="9.6" text-anchor="end">现金及可售债券 ($1.53B 现金 + $3.21B 债券)</text>
+<rect x="890" y="156" width="105.8" height="16" rx="2.5" fill="#138A72" opacity="0.9"/>
+<text x="1001.8" y="168" fill="#138A72" font-size="9.6" font-weight="700">+4.741B ($+3.62)</text>
+<text x="882" y="205" fill="#4A5A6A" font-size="9.6" text-anchor="end">扣：3% 最低经营周转现金 (FY26 营收基数)</text>
+<rect x="890" y="193" width="9.1" height="16" rx="2.5" fill="#D97706" opacity="0.9"/>
+<text x="905.1" y="205" fill="#D97706" font-size="9.6" font-weight="700">-0.407B ($-0.31)</text>
+<text x="882" y="242" fill="#4A5A6A" font-size="9.6" text-anchor="end">扣：Note 4 可退还客户押金 (防误当自由现金)</text>
+<rect x="890" y="230" width="11.0" height="16" rx="2.5" fill="#D97706" opacity="0.9"/>
+<text x="907.0" y="242" fill="#D97706" font-size="9.6" font-weight="700">-0.494B ($-0.38)</text>
+<text x="882" y="279" fill="#4A5A6A" font-size="9.6" text-anchor="end">扣：Note 8 高级票据到期本金面值 (非账面 $5.72B)</text>
+<rect x="890" y="267" width="132.7" height="16" rx="2.5" fill="#C83737" opacity="0.9"/>
+<text x="1028.7" y="279" fill="#C83737" font-size="9.6" font-weight="700">-5.950B ($-4.54)</text>
+<text x="882" y="316" fill="#4A5A6A" font-size="9.6" text-anchor="end">扣：Note 4 长期应付所得税</text>
+<rect x="890" y="304" width="6.7" height="16" rx="2.5" fill="#D97706" opacity="0.9"/>
+<text x="902.7" y="316" fill="#D97706" font-size="9.6" font-weight="700">-0.299B ($-0.23)</text>
+<text x="882" y="353" fill="#4A5A6A" font-size="9.6" text-anchor="end">扣：期中 11–12 月常规季度股息 ($0.23/股)</text>
+<rect x="890" y="341" width="6.7" height="16" rx="2.5" fill="#64748B" opacity="0.9"/>
+<text x="902.7" y="353" fill="#64748B" font-size="9.6" font-weight="700">-0.300B ($-0.23)</text>
+<rect x="614" y="388" width="530" height="134" rx="6" fill="#FFFBEB" stroke="#D97706"/>
+<text x="628" y="410" fill="#0F2942" font-size="11.2" font-weight="700">债务结构与税务法证核心核验 (10-Q Note 4 / Note 8)</text>
+<text x="628" y="431" fill="#4A5A6A" font-size="9.8">1. 长债安全边际高：$5.95B 全为固定利率高级票据 (加权票面 4.62%，2029/03 前无到期，57% 至 2049-62)。</text>
+<text x="628" y="450" fill="#4A5A6A" font-size="9.8">2. 经济净债仅 -$2.41B (-$1.84/股，0.15× EBITDA)；账面高杠杆仅因长期巨额股票回购冲减留存收益。</text>
+<text x="628" y="469" fill="#4A5A6A" font-size="9.8">3. 税务拐点确立：Q1 FY27 ETR 升至 15.1% (含 $20.2M Pillar Two UTPR，新加坡免税额缩减 -39%)。</text>
+<text x="628" y="492" fill="#0F2942" font-size="10.2" font-weight="700">→ 滚存 85 天后归母权益 $116.86B ÷ 1.311B 股 = $89.13/股 (MoS -56.7%)。</text>
+</svg>

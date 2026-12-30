@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 560" width="1180" height="560" font-family="'PingFang SC', 'Helvetica Neue', 'Arial', sans-serif">
+  <rect width="1180" height="560" fill="#FAFBFD"/>
+  <rect x="0" y="0" width="1180" height="66" fill="#0F2942"/>
+  <text x="26" y="29" fill="#FFFFFF" font-size="18" font-weight="700">博通 (AVGO)：五引擎 SOTP 经营价值拆分与 10-K 表外法证股权桥</text>
+  <text x="26" y="51" fill="#B8CCE0" font-size="11.5">左侧：五大业务经营 EV 贡献与资产分层 | 右侧：债务本金、RVG 担保、全球最低税扣减及四大财务警示</text>
+  <text x="1156" y="29" fill="#93C5FD" font-size="11.5" text-anchor="end" font-weight="700">AVGO: $399.65 | 基准 IV: $245.78</text>
+  <text x="1156" y="49" fill="#B8CCE0" font-size="10" text-anchor="end">研究基准日 2026-12-24 · B=十亿 · MoS=1-P/V</text>
+  <rect x="20" y="82" width="560" height="456" rx="8" fill="#FFFFFF" stroke="#DCE4EE"/>
+<text x="36" y="108" fill="#0F2942" font-size="14" font-weight="700">一、五引擎 SOTP 隐含经营 EV 拆解 (总 EV $1229.7B)</text>
+<text x="36" y="126" fill="#6E7F91" font-size="10.5">高确定性底座 (网络+软件+非AI) 占 55.6% EV；AI 定制 XPU 占 44.3% EV 为主要周期风险源</text>
+<text x="188" y="173" fill="#0F2942" font-size="10.5" font-weight="700" text-anchor="end">AI 定制芯片 XPU/ASIC</text>
+<rect x="198" y="159" width="197.3" height="22" rx="3" fill="#1E6BB8" opacity="0.9"/>
+<text x="403.3" y="174" fill="#1E6BB8" font-size="10.2" font-weight="700">$545.0B · $111.6/股 (44.3%)</text>
+<text x="188" y="227" fill="#0F2942" font-size="10.5" font-weight="700" text-anchor="end">AI 网络互连</text>
+<rect x="198" y="213" width="111.3" height="22" rx="3" fill="#138A72" opacity="0.9"/>
+<text x="317.3" y="228" fill="#138A72" font-size="10.2" font-weight="700">$307.3B · $62.9/股 (25.0%)</text>
+<text x="188" y="281" fill="#4A5A6A" font-size="10.5" font-weight="500" text-anchor="end">传统非 AI 半导体</text>
+<rect x="198" y="267" width="34.1" height="22" rx="3" fill="#64748B" opacity="0.9"/>
+<text x="240.1" y="282" fill="#64748B" font-size="10.2" font-weight="700">$94.1B · $19.3/股 (7.6%)</text>
+<text x="188" y="335" fill="#4A5A6A" font-size="10.5" font-weight="500" text-anchor="end">VMware 软件</text>
+<rect x="198" y="321" width="80.3" height="22" rx="3" fill="#6D28D9" opacity="0.9"/>
+<text x="286.3" y="336" fill="#6D28D9" font-size="10.2" font-weight="700">$221.6B · $45.4/股 (18.0%)</text>
+<text x="188" y="389" fill="#4A5A6A" font-size="10.5" font-weight="500" text-anchor="end">传统基础软件</text>
+<rect x="198" y="375" width="22.3" height="22" rx="3" fill="#D97706" opacity="0.9"/>
+<text x="228.3" y="390" fill="#D97706" font-size="10.2" font-weight="700">$61.7B · $12.6/股 (5.0%)</text>
+<rect x="36" y="444" width="528" height="78" rx="6" fill="#F1F5F9" stroke="#DCE4EE"/>
+<text x="50" y="467" fill="#0F2942" font-size="11.5" font-weight="700">核心资产分层：稳态收税底座 vs 超级周期溢价区</text>
+<text x="50" y="487" fill="#4A5A6A" font-size="10">• 底座四引擎 (网络+VMware+非AI+传统软件) 合计 EV $684.7B，扣净债后对应约 $131/股底盘。</text>
+<text x="50" y="506" fill="#C83737" font-size="10" font-weight="700">• 现价 $399.65 较基准 $245.78 溢价 +62.6%，超过 65% 的当前市值由高波动 AI XPU 预期驱动。</text>
+<rect x="598" y="82" width="562" height="456" rx="8" fill="#FFFFFF" stroke="#DCE4EE"/>
+<text x="614" y="108" fill="#0F2942" font-size="14" font-weight="700">二、EV-to-Equity 法证股权桥与 10-K 四大隐忧 (USD B)</text>
+<text x="614" y="126" fill="#6E7F91" font-size="10.5">严格按债务本金面值、Pillar Two 应付税款及 $93.2B 非重叠信用担保准备扣除</text>
+<text x="880" y="164" fill="#4A5A6A" font-size="9.6" text-anchor="end">现金及短期可售证券 (Note 5)</text>
+<rect x="888" y="152" width="74.0" height="16" rx="2.5" fill="#138A72" opacity="0.9"/>
+<text x="968.0" y="164" fill="#138A72" font-size="9.8" font-weight="700">+29.61B ($+6.06)</text>
+<text x="880" y="200" fill="#4A5A6A" font-size="9.6" text-anchor="end">扣：全部债务本金面值 (Note 10, 较账面严 $1.6B)</text>
+<rect x="888" y="188" width="147.1" height="16" rx="2.5" fill="#C83737" opacity="0.9"/>
+<text x="1041.1" y="200" fill="#C83737" font-size="9.8" font-weight="700">-58.83B ($-12.05)</text>
+<text x="880" y="236" fill="#4A5A6A" font-size="9.6" text-anchor="end">扣：AI 机柜 RVG ($72B)+贷款($15.7B)信用准备</text>
+<rect x="888" y="224" width="25.0" height="16" rx="2.5" fill="#991B1B" opacity="0.9"/>
+<text x="919.0" y="236" fill="#991B1B" font-size="9.8" font-weight="700">-10.00B ($-2.05)</text>
+<text x="880" y="272" fill="#4A5A6A" font-size="9.6" text-anchor="end">扣：新加坡 Pillar Two 全球最低税长期应付</text>
+<rect x="888" y="260" width="8.4" height="16" rx="2.5" fill="#D97706" opacity="0.9"/>
+<text x="902.4" y="272" fill="#D97706" font-size="9.8" font-weight="700">-3.36B ($-0.69)</text>
+<text x="880" y="308" fill="#4A5A6A" font-size="9.6" text-anchor="end">扣：未确认税务利益 50% 风险准备 ($1.85B×50%)</text>
+<rect x="888" y="296" width="2.3" height="16" rx="2.5" fill="#D97706" opacity="0.9"/>
+<text x="896.3" y="308" fill="#D97706" font-size="9.8" font-weight="700">-0.93B ($-0.19)</text>
+<text x="880" y="344" fill="#4A5A6A" font-size="9.6" text-anchor="end">扣：期后已除息未付 Q4 股息 ($0.72×4.784B)</text>
+<rect x="888" y="332" width="8.6" height="16" rx="2.5" fill="#64748B" opacity="0.9"/>
+<text x="902.6" y="344" fill="#64748B" font-size="9.8" font-weight="700">-3.44B ($-0.71)</text>
+<rect x="614" y="378" width="530" height="144" rx="6" fill="#FEF2F2" stroke="#C83737"/>
+<text x="628" y="400" fill="#C83737" font-size="11.2" font-weight="700">FY2026 10-K 法证核查揪出的四大盈利含金量约束</text>
+<text x="628" y="421" fill="#4A5A6A" font-size="9.8">1. 表外金融化：非重叠 RVG/Swap/贷款敞口 $93.2B + $130.5B 刚性采购承诺 (FY28 单年 $96.5B)。</text>
+<text x="628" y="440" fill="#4A5A6A" font-size="9.8">2. ASC 606 前移：取消便利终止推高预付许可至 $10.8B，未开票合同资产飙升 +48% 至 $13.22B。</text>
+<text x="628" y="459" fill="#4A5A6A" font-size="9.8">3. 渠道与大客户集中：单一分销商占营收 49%/应收 68%；NWC 净流出 -$15.15B (已保理 $6.04B)。</text>
+<text x="628" y="478" fill="#4A5A6A" font-size="9.8">4. SBC 真实稀释与治理：FY26 归属 RSU 市值 $25.22B；75 岁 CEO 2025 PSU 纯考核 AI 营收无毛利底线。</text>
+<text x="628" y="502" fill="#0F2942" font-size="10.2" font-weight="700">→ 滚存 53 天后归母权益 $1200.1B = $245.78/股 (杠杆 OE $246.48, 偏差 +0.29%)。</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif; }
+      .title { font-size: 18px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 12px; fill: #475569; }
+      .sec { font-size: 13.5px; font-weight: 700; fill: #1e293b; }
+      .lbl { font-size: 11px; fill: #334155; }
+      .lbl-b { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .val { font-size: 10.5px; font-weight: 700; fill: #0f172a; }
+      .muted { font-size: 10px; fill: #64748b; }
+      .grid { stroke: #e2e8f0; stroke-width: 1; }
+      .axis { stroke: #94a3b8; stroke-width: 1.2; }
+    </style>
+  </defs>
+  <rect width="960" height="480" fill="#ffffff" rx="10" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="28" y="34" class="title">图 3：从自动初筛（€160.94）到原件精算（€123.53）的挤水桥与五大红队压测</text>
+  <text x="28" y="54" class="subtitle">左图：主动挤出 -€37.41/股（-23.2%）会计与标尺水分；右图：五大极限压测中 4 项跌破现价 €107.80，证实尚未到闭眼重仓安全垫</text>
+
+<rect x="28" y="75" width="445" height="378" fill="#f8fafc" rx="8" stroke="#e2e8f0"/>
+<text x="46" y="100" class="sec">12/28 自动初筛 → 原件精算逐项归因桥 (€/股)</text>
+<text x="46" y="132" class="lbl-b">0. 12/28 泛欧自动初筛锚</text>
+<text x="456" y="132" text-anchor="end" font-size="11" font-weight="700" fill="#64748b">€160.94 (初始锚)</text>
+<rect x="46" y="140" width="395" height="18" fill="#e2e8f0" rx="4"/>
+<rect x="46" y="140" width="353.2" height="18" fill="#64748b" opacity="0.88" rx="4"/>
+<text x="46" y="190" class="lbl-b">1. 四引擎双低谷+租约/净CapEx</text>
+<text x="456" y="190" text-anchor="end" font-size="11" font-weight="700" fill="#dc2626">€157.37 (-3.57)</text>
+<rect x="46" y="198" width="395" height="18" fill="#e2e8f0" rx="4"/>
+<rect x="46" y="198" width="345.3" height="18" fill="#dc2626" opacity="0.88" rx="4"/>
+<text x="46" y="248" class="lbl-b">2. 严苛桥(养老金+并购期权)</text>
+<text x="456" y="248" text-anchor="end" font-size="11" font-weight="700" fill="#dc2626">€150.75 (-6.62)</text>
+<rect x="46" y="256" width="395" height="18" fill="#e2e8f0" rx="4"/>
+<rect x="46" y="256" width="330.8" height="18" fill="#dc2626" opacity="0.88" rx="4"/>
+<text x="46" y="306" class="lbl-b">3. 0.4% 补强并购摩擦税</text>
+<text x="456" y="306" text-anchor="end" font-size="11" font-weight="700" fill="#dc2626">€138.08 (-12.67)</text>
+<rect x="46" y="314" width="395" height="18" fill="#e2e8f0" rx="4"/>
+<rect x="46" y="314" width="303.0" height="18" fill="#dc2626" opacity="0.88" rx="4"/>
+<text x="46" y="364" class="lbl-b">4. 标尺提严(WACC 9%/RONIC 16%)</text>
+<text x="456" y="364" text-anchor="end" font-size="11" font-weight="700" fill="#0f766e">€123.53 (-14.55)</text>
+<rect x="46" y="372" width="395" height="18" fill="#e2e8f0" rx="4"/>
+<rect x="46" y="372" width="271.1" height="18" fill="#0f766e" opacity="0.88" rx="4"/>
+<line x1="282.6" y1="122" x2="282.6" y2="418" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="282.6" y="434" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">现价 €107.80</text>
+<rect x="488" y="75" width="444" height="378" fill="#f8fafc" rx="8" stroke="#e2e8f0"/>
+<text x="506" y="100" class="sec">五大 Krones 专属红队压测 vs 现价 (€107.80)</text>
+<text x="506" y="128" class="lbl">基准原件精算 (EUR WACC 9.0%)</text>
+<text x="916" y="128" text-anchor="end" font-size="10.5" font-weight="700" fill="#0f766e">€123.53 (+14.6%)</text>
+<rect x="506" y="134" width="395" height="14" fill="#e2e8f0" rx="3"/>
+<rect x="506" y="134" width="336.5" height="14" fill="#0f766e" opacity="0.88" rx="3"/>
+<text x="506" y="171" class="lbl">全局统一严尺 (WACC 9.5%) / 零增长终值</text>
+<text x="916" y="171" text-anchor="end" font-size="10.5" font-weight="700" fill="#0284c7">€114.95 (+6.6%)</text>
+<rect x="506" y="177" width="395" height="14" fill="#e2e8f0" rx="3"/>
+<rect x="506" y="177" width="313.1" height="14" fill="#0284c7" opacity="0.88" rx="3"/>
+<text x="506" y="214" class="lbl">RT3: 预付款回吐€300M+WC率升至23%</text>
+<text x="916" y="214" text-anchor="end" font-size="10.5" font-weight="700" fill="#059669">€110.88 (+2.9%)</text>
+<rect x="506" y="220" width="395" height="14" fill="#e2e8f0" rx="3"/>
+<rect x="506" y="220" width="302.1" height="14" fill="#059669" opacity="0.88" rx="3"/>
+<text x="506" y="257" class="lbl">RT1: 饮料CapEx冻结+重演2019利润塌陷</text>
+<text x="916" y="257" text-anchor="end" font-size="10.5" font-weight="700" fill="#dc2626">€98.36 (-8.8%)</text>
+<rect x="506" y="263" width="395" height="14" fill="#e2e8f0" rx="3"/>
+<rect x="506" y="263" width="267.9" height="14" fill="#dc2626" opacity="0.88" rx="3"/>
+<text x="506" y="300" class="lbl">RT4: 德国人工通胀+关税/中东(-150bp)</text>
+<text x="916" y="300" text-anchor="end" font-size="10.5" font-weight="700" fill="#dc2626">€97.69 (-9.4%)</text>
+<rect x="506" y="306" width="395" height="14" fill="#e2e8f0" rx="3"/>
+<rect x="506" y="306" width="266.1" height="14" fill="#dc2626" opacity="0.88" rx="3"/>
+<text x="506" y="343" class="lbl">RT2: 中国竞品(达意隆/新美星)抢占EM</text>
+<text x="916" y="343" text-anchor="end" font-size="10.5" font-weight="700" fill="#b91c1c">€93.32 (-13.4%)</text>
+<rect x="506" y="349" width="395" height="14" fill="#e2e8f0" rx="3"/>
+<rect x="506" y="349" width="254.2" height="14" fill="#b91c1c" opacity="0.88" rx="3"/>
+<text x="506" y="386" class="lbl">RT5: 并购失血1.5%+现金归零+全额养老金</text>
+<text x="916" y="386" text-anchor="end" font-size="10.5" font-weight="700" fill="#991b1b">€85.74 (-20.5%)</text>
+<rect x="506" y="392" width="395" height="14" fill="#e2e8f0" rx="3"/>
+<rect x="506" y="392" width="233.6" height="14" fill="#991b1b" opacity="0.88" rx="3"/>
+<line x1="799.7" y1="116" x2="799.7" y2="424" stroke="#0f172a" stroke-width="1.6" stroke-dasharray="4,3"/>
+<text x="799.7" y="440" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">现价 €107.80</text>
+</svg>

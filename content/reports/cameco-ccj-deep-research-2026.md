@@ -457,3 +457,23 @@ Cameco 合并利润表中最具会计失真风险的项目，是账面价值高�
 | **FY2025 Form 40-F（AIF + 审计财报 + MD&A）** | `2026-03-19` | [AIF EX-99.1](https://www.sec.gov/Archives/edgar/data/1009001/000119312526116229/d34605dex991.htm) · [FS EX-99.2](https://www.sec.gov/Archives/edgar/data/1009001/000119312526116229/d34605dex992.htm) · [MD&A EX-99.3](https://www.sec.gov/Archives/edgar/data/1009001/000119312526116229/d34605dex993.htm) | / / | 核对 2025 年末 NI 43-101 全部矿产储量与资源表（AIF p.97）、FY24–FY25 经审计三表与分部利润、以及美政府 `US$800 亿` 协议中 **“西屋分红超 US$175 亿后抽成 20%”** 原文条款。 |
 
 **证据边界声明**：① 2016–2025 十年历史序列取自 SEC EDGAR XBRL `CIK 0001009001` 历年 Form 40-F 官方申报；② 西屋尚未公开披露完整 S-1 招股书，其 2027–2036 年存量增速、LEU+ 投产斜率及 AP1000 期权现值均明确标示为模型估算（`E`）；③ 同业 Kazatomprom、Orano、OXY、CVX 数据来自 2025–2026 公开业绩稿与行情快照，未逐项重建其全生命周期矿山 DCF。
+
+---
+
+## 量化模型与财务可视化图表
+
+### 图 1：核燃料四步产业链瓶口经济学与 Cameco (CCJ) 全链卡位
+
+![核燃料四步产业链瓶口经济学与 Cameco (CCJ) 全链卡位](/images/reports/cameco-ccj-deep-research-2026/chart_01_fuel_cycle_moat.svg)
+
+### 图 2：Cameco 长协“领口（Collar）”定价机制：现货价 vs 官方预期实现价（US$/lb）
+
+![Cameco 长协“领口（Collar）”定价机制：现货价 vs 官方预期实现价（US$/lb）](/images/reports/cameco-ccj-deep-research-2026/chart_02_contract_collar_lag.svg)
+
+### 图 3：解剖 3.6 倍估值鸿沟：从长期价值有限矿山底线（$18.66）到现价（$67.65）的每一美元来源
+
+![解剖 3.6 倍估值鸿沟：从长期价值有限矿山底线（$18.66）到现价（$67.65）的每一美元来源](/images/reports/cameco-ccj-deep-research-2026/chart_03_valuation_chasm_bridge.svg)
+
+### 图 4：Cameco 严苛长期价值口径：铀价 × WACC 敏感性矩阵 与 八组独立法证压力测试
+
+![Cameco 严苛长期价值口径：铀价 × WACC 敏感性矩阵 与 八组独立法证压力测试](/images/reports/cameco-ccj-deep-research-2026/chart_04_sensitivity_heatmap.svg)

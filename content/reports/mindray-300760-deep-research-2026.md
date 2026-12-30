@@ -451,3 +451,23 @@ flowchart TD
 ---
 
 *数据核验来源汇总：迈瑞医疗（`300760.SZ`）2017–2025 年报、2026 半年报/三季报、2026-11-09 第三次中期分红公告、2026-05 董事会换届公告及港股 H 股申请更新公告；惠泰医疗（`688617.SH`）2017–2026Q3 财报及 2026-10-20 深迈控大宗增持权益变动公告；东方财富 F10 标准化三表（迈瑞/惠泰/联影/新产业/安图）；Danaher/Roche/Siemens Healthineers/GEHC/Stryker/ISRG 2026 最新财报与估值数据；欧盟 2025 年 6 月 IPI 执行条例；2026-12-10 收盘行情、CFETS 中间价与中债 10Y 收益率。独立 双实体穿透 DCF 验算脚本全口径复核通过。*
+
+---
+
+## 量化模型与财务可视化图表
+
+### 图 1：迈瑞医疗本部十年显性营收、海外占比、利润率与 FCFF 轨迹
+
+![图 1｜迈瑞医疗本部十年显性营收、海外占比、利润率与 FCFF 轨迹](/images/reports/mindray-300760-deep-research-2026/chart_01_explicit_trajectory.svg)
+
+### 图 2：迈瑞医疗双实体穿透股权桥与关键引证审计核查
+
+![图 2｜迈瑞医疗双实体穿透股权桥与关键引证审计核查](/images/reports/mindray-300760-deep-research-2026/chart_02_sotp_and_bridge.svg)
+
+### 图 3：迈瑞医疗多情景估值、全系列统一标尺 (9.5%/10.0%) 与红队联动压测
+
+![图 3｜迈瑞医疗多情景估值、全系列统一标尺 (9.5%/10.0%) 与红队联动压测](/images/reports/mindray-300760-deep-research-2026/chart_03_scenarios_and_redteam.svg)
+
+### 图 4：迈瑞医疗终值经济学检验、十年持有 IRR 与目标买价阶梯
+
+![图 4｜迈瑞医疗终值经济学检验、十年持有 IRR 与目标买价阶梯](/images/reports/mindray-300760-deep-research-2026/chart_04_tv_check_and_irr.svg)

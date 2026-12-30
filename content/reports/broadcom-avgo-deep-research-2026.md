@@ -374,3 +374,23 @@ tags:
   - [2026 DEF 14A 股东委托书（`2026-03-02` 提交，陈福阳 `2025 Tan PSU Award` 细则与高管持股）](https://www.sec.gov/Archives/edgar/data/1730168/000119312526085691/d49254ddef14a.htm)
   - SEC XBRL CompanyFacts 数据库（FY2017–FY2026 十年审计年报全科目数据）
 - **关联深度研究**：[英伟达深度研究](/reports/nvidia-nvda-deep-research-2026) · [谷歌 Alphabet 深度研究](/reports/alphabet-googl-goog-deep-research-2026) · [跨行业综合总论](/reports/00-global-leaders-cross-sector-synthesis-2026)
+
+---
+
+## 量化模型与财务可视化图表
+
+### 图 1：博通 (AVGO)：十年显式五引擎营收、利润率收敛与全扣 SBC FCFF 轨迹
+
+![博通 (AVGO)：十年显式五引擎营收、利润率收敛与全扣 SBC FCFF 轨迹](/images/reports/broadcom-avgo-deep-research-2026/chart_01_ten_year_revenue_margin_fcff.svg)
+
+### 图 2：博通 (AVGO)：五引擎 SOTP 经营价值拆分与 10-K 表外法证股权桥
+
+![博通 (AVGO)：五引擎 SOTP 经营价值拆分与 10-K 表外法证股权桥](/images/reports/broadcom-avgo-deep-research-2026/chart_02_sotp_and_forensic_bridge.svg)
+
+### 图 3：博通 (AVGO)：多情景估值、全系列统一标尺与红队压力测试套件
+
+![博通 (AVGO)：多情景估值、全系列统一标尺与红队压力测试套件](/images/reports/broadcom-avgo-deep-research-2026/chart_03_scenarios_rulers_and_redteam.svg)
+
+### 图 4：博通 (AVGO)：终值经济学检验与 10Y 股东持有 IRR / 买价阶梯
+
+![博通 (AVGO)：终值经济学检验与 10Y 股东持有 IRR / 买价阶梯](/images/reports/broadcom-avgo-deep-research-2026/chart_04_tv_check_and_irr_ladder.svg)

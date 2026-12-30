@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 620" width="1220" height="620" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1220" height="620" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1188" height="588" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="52" font-size="19.5" font-weight="700" fill="#0F172A">图 2｜西门子能源四大业务盈利解剖与法证 EV→股权价值桥</text>
+  <text x="40" y="74" font-size="12" fill="#64748B">澄清两项关键审计边界：Base WACC 已设 9.5%，净现金仅认 50% 以覆盖印度 SEIL €3.5B–€4.5B 增持承诺</text>
+  <line x1="40" y1="86" x2="1180" y2="86" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="40" y="102" width="548" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="56" y="128" font-size="13.5" font-weight="700" fill="#0F172A">左：FY2026 四大板块解剖 —— 双核盈利引擎 vs 风电遗留包袱</text>
+<text x="56" y="146" font-size="11" fill="#64748B">集团营收 €44.24B、特殊项前利润 €5.49B (12.4%)、在手订单 €164.0B (3.7× 年营收)</text>
+<text x="178" y="188" font-size="11" font-weight="700" fill="#0F172A" text-anchor="end">Gas Services 燃机</text>
+<text x="178" y="204" font-size="9.5" fill="#64748B" text-anchor="end">B/B 2.26× · 20年服务年金</text>
+<rect x="188" y="176" width="277.3" height="15" rx="2" fill="#1D4ED8" opacity="0.38"/>
+<text x="471.3" y="187" font-size="9.8" fill="#334155">营收 €14.50B | 积压 €74.0B</text>
+<rect x="188" y="195" width="45.7" height="15" rx="2" fill="#1D4ED8" opacity="0.92"/>
+<text x="239.7" y="206" font-size="10" font-weight="700" fill="#1D4ED8">利润 €2.39B (16.4%)</text>
+<text x="178" y="262" font-size="11" font-weight="700" fill="#0F172A" text-anchor="end">Grid Tech 电网</text>
+<text x="178" y="278" font-size="9.5" fill="#64748B" text-anchor="end">B/B 1.70× · 变压器/HVDC</text>
+<rect x="188" y="250" width="269.9" height="15" rx="2" fill="#0F766E" opacity="0.38"/>
+<text x="463.9" y="261" font-size="9.8" fill="#334155">营收 €14.11B | 积压 €52.0B</text>
+<rect x="188" y="269" width="50.9" height="15" rx="2" fill="#0F766E" opacity="0.92"/>
+<text x="244.9" y="280" font-size="10" font-weight="700" fill="#0F766E">利润 €2.66B (18.9%)</text>
+<text x="178" y="336" font-size="11" font-weight="700" fill="#0F172A" text-anchor="end">TI 工业转型(拟剥离)</text>
+<text x="178" y="352" font-size="9.5" fill="#64748B" text-anchor="end">稳健工业 · 计划分拆出表</text>
+<rect x="188" y="324" width="111.9" height="15" rx="2" fill="#6D28D9" opacity="0.38"/>
+<text x="305.9" y="335" font-size="9.8" fill="#334155">营收 €5.85B | 积压 ~€10B</text>
+<rect x="188" y="343" width="13.6" height="15" rx="2" fill="#6D28D9" opacity="0.92"/>
+<text x="207.6" y="354" font-size="10" font-weight="700" fill="#6D28D9">利润 €0.71B (12.1%)</text>
+<text x="178" y="410" font-size="11" font-weight="700" fill="#0F172A" text-anchor="end">Siemens Gamesa 风电</text>
+<text x="178" y="426" font-size="9.5" fill="#64748B" text-anchor="end">B/B 0.56× · 拨备仍高悬</text>
+<rect x="188" y="398" width="202.0" height="15" rx="2" fill="#B91C1C" opacity="0.38"/>
+<text x="396.0" y="409" font-size="9.8" fill="#334155">营收 €10.56B | 积压 ~€28B</text>
+<rect x="188" y="417" width="3.0" height="15" rx="2" fill="#B91C1C" opacity="0.92"/>
+<text x="197.0" y="428" font-size="10" font-weight="700" fill="#B91C1C">利润 €0.01B (0.1%)</text>
+<rect x="56" y="478" width="516" height="82" rx="6" fill="#FEF3C7" stroke="#B45309" stroke-opacity="0.35"/>
+<text x="66" y="498" font-size="11.5" font-weight="700" fill="#B45309">法证穿透：为何仅认列 50% 账面净现金 (+€4.09B / €8.18B)？</text>
+<text x="66" y="517" font-size="10.4" fill="#0F172A">• SEIL 印度控股承诺：2028 年前持股由 16%→51%，定向锁定 €3.5B–€4.5B（中值 €4.0B ≈ 50%）</text>
+<text x="66" y="535" font-size="10.4" fill="#0F172A">• 其余 €4.1B 需充当 €28.57B 流动合同负债（预收款）及 €5.86B 总拨备的流动性备付</text>
+<text x="66" y="552" font-size="10.2" font-weight="700" fill="#B91C1C">• Gamesa 损益打平 (€0.01B) ≠ 现金止血：FY26 税前 FCF 仍流出 -€1.58B，须额外扣 €1.0B 质保现值</text>
+<rect x="606" y="102" width="574" height="470" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="622" y="128" font-size="13.5" font-weight="700" fill="#0F172A">右：法证 EV → 归母股权价值桥 (基准 WACC 9.5%，€B)</text>
+<text x="622" y="146" font-size="11" fill="#64748B">合并 EV €99.54B → 扣 8.38% 少数权益与隐性负债 → 12/10 归母 €95.61B (€111.78/股)</text>
+<line x1="858" y1="170" x2="858" y2="508" stroke="#334155" stroke-width="1.2"/>
+<text x="620" y="195" font-size="11" font-weight="700" fill="#0F172A">合并经营企业价值 (EV)</text>
+<rect x="858" y="181" width="230.9" height="22" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="1094.9" y="196" font-size="10.8" font-weight="700" fill="#1D4ED8">€99.54B</text>
+<text x="620" y="243" font-size="11" font-weight="400" fill="#0F172A">- 少数股东经济权益 (8.38%)</text>
+<rect x="838.6" y="229" width="19.4" height="22" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="832.6" y="244" font-size="10.8" font-weight="700" fill="#B91C1C" text-anchor="end">-€8.34B</text>
+<text x="620" y="291" font-size="11" font-weight="400" fill="#0F172A">+ 认可净现金 (50% SEIL扣后)</text>
+<rect x="858" y="277" width="9.5" height="22" rx="3" fill="#15803D" opacity="0.88"/>
+<text x="873.5" y="292" font-size="10.8" font-weight="700" fill="#15803D">+€4.09B</text>
+<text x="620" y="339" font-size="11" font-weight="400" fill="#0F172A">- 养老金净负债</text>
+<rect x="857.1" y="325" width="0.9" height="22" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="851.1" y="340" font-size="10.8" font-weight="700" fill="#B45309" text-anchor="end">-€0.38B</text>
+<text x="620" y="387" font-size="11" font-weight="400" fill="#0F172A">- Gamesa 尾端质保拨备现值</text>
+<rect x="855.7" y="373" width="2.3" height="22" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="849.7" y="388" font-size="10.8" font-weight="700" fill="#B91C1C" text-anchor="end">-€1.00B</text>
+<text x="620" y="435" font-size="11" font-weight="400" fill="#0F172A">+ 72 天时间滚存 (+1.81%)</text>
+<rect x="858" y="421" width="4.0" height="22" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="868.0" y="436" font-size="10.8" font-weight="700" fill="#0F766E">+€1.70B</text>
+<text x="620" y="483" font-size="11" font-weight="700" fill="#0F172A">= 12/10 归母股权价值</text>
+<rect x="858" y="469" width="221.8" height="22" rx="3" fill="#0F172A" opacity="0.88"/>
+<text x="1085.8" y="484" font-size="10.8" font-weight="700" fill="#0F172A">€95.61B</text>
+<rect x="620" y="526" width="546" height="32" rx="4" fill="#DBEAFE"/>
+<text x="628" y="546" font-size="10.5" font-weight="700" fill="#1D4ED8">口径说明：稀释股本 0.85536B 股；基准 WACC 已是全系列 9.5% 严尺（8.8% 仅用于乐观情景）</text>
+  <text x="40" y="594" font-size="10.5" fill="#64748B">来源：Siemens Energy FY2026 审计年报与业绩原件与全周期 DCF 估值模型测算 | 报告基准日 2026-12-11（锚定 12/10 收盘 €127.28）| B = 十亿欧元</text>
+</svg>

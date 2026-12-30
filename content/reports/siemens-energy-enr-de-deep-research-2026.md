@@ -515,3 +515,23 @@ CEO **Christian Bruch**（2020 年自全球工业气体龙头林德 Linde 引入
    - **Vestas**：2026-11-11 Q3 2026 业绩（全年营收指引 `€20.5–21.5B`、EBIT 率 `7.5%–8.5%`、服务利润率 `~16.5%`、总积压 `€77.9B`、He Dreiht 海风叶片事故）。
 4. **市场行情与利率快照（2026-12-10）**：
    - `ENR.DE` 收盘 `€127.28`；`EUR/USD``~1.081`；德国 10 年期国债收益率`3.15%`（`3.14%–3.17%`）。
+
+---
+
+## 量化模型与财务可视化图表
+
+### 图 1：西门子能源 FY27–36E 显式营收、利润率与自由现金流轨迹
+
+![图 1｜西门子能源 FY27–36E 显式营收、利润率与自由现金流轨迹](/images/reports/siemens-energy-enr-de-deep-research-2026/chart_01_ten_year_revenue_margin_fcff.svg)
+
+### 图 2：西门子能源四大业务盈利解剖与法证 EV→股权价值桥
+
+![图 2｜西门子能源四大业务盈利解剖与法证 EV→股权价值桥](/images/reports/siemens-energy-enr-de-deep-research-2026/chart_02_segments_and_forensic_equity_bridge.svg)
+
+### 图 3：西门子能源情景标尺、多年度预收款回吐压测与五大红队检验
+
+![图 3｜西门子能源情景标尺、多年度预收款回吐压测与五大红队检验](/images/reports/siemens-energy-enr-de-deep-research-2026/chart_03_scenarios_rulers_and_redteam.svg)
+
+### 图 4：西门子能源终值经济性检验与德国税后 10 年持有 IRR 阶梯
+
+![图 4｜西门子能源终值经济性检验与德国税后 10 年持有 IRR 阶梯](/images/reports/siemens-energy-enr-de-deep-research-2026/chart_04_tv_check_and_irr_buy_zone.svg)

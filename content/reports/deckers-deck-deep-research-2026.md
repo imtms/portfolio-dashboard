@@ -375,6 +375,27 @@ flowchart LR
 > - **Deckers 与 On Holding（昂跑）总市值接近（均处于 `$100 亿` 量级）**，但 Deckers 营收高出约 40%，核心经营利润（`$12.3 亿`）约为昂跑（`~$6.2 亿`）的**两倍**，且 ROIC 超过后者两倍以上。市场基于短期约 10 个百分点的增速差，给予昂跑 `14.7× EV/EBIT`，而仅给予 Deckers `7.3× EV/EBIT`。
 > - **Deckers 与安踏体育（[12/25 报告](/reports/anta-02020-deep-research-2026)）均为本系列研究核验的 40%+ ROIC 头部鞋服企业**：安踏优势在于多品牌矩阵厚度与本土直营体系掌控力；**Deckers 优势在于利润 100% 归属母公司股东（无少数股东分流）、轻资产无重门店负担、无低效并购减值记录且当前估值安全边际更深（`MoS +28.9%` vs 安踏 `+13.1%`）**。两者在全球鞋服研究中构成“中国重直营多品牌平台 + 美国轻资产双品牌运营”的有效双锚对照。
 
+
+---
+
+## 量化模型与财务可视化图表
+
+### 图 1：Deckers 十年商业蜕变（FY17–FY27E 核心口径）——营收 3.2×、OPM 跃升与股本缩水 31%
+
+![图 1：Deckers 十年商业蜕变（FY17–FY27E 核心口径）——营收 3.2×、OPM 跃升与股本缩水 31%](/images/reports/deckers-deck-deep-research-2026/chart_01_ten_year_transformation.svg)
+
+### 图 2：双核品牌经济学解剖（HOKA vs UGG）、美/国际增速分化与极强季节性现金流规律
+
+![图 2：双核品牌经济学解剖（HOKA vs UGG）、美/国际增速分化与极强季节性现金流规律](/images/reports/deckers-deck-deep-research-2026/chart_02_brand_channel_geo_economics.svg)
+
+### 图 3：从自动初筛 $140.15 到法证精算 $107.47 的归因桥，以及全套红队压测底线
+
+![图 3：从自动初筛 $140.15 到法证精算 $107.47 的归因桥，以及全套红队压测底线](/images/reports/deckers-deck-deep-research-2026/chart_03_valuation_bridge_and_redteam.svg)
+
+### 图 4：全球七大鞋服龙头质量-估值坐标系（ROIC vs EV/EBIT）与 DECK 十年 IRR 回购阶梯
+
+![图 4：全球七大鞋服龙头质量-估值坐标系（ROIC vs EV/EBIT）与 DECK 十年 IRR 回购阶梯](/images/reports/deckers-deck-deep-research-2026/chart_04_peer_matrix_and_irr_ladder.svg)
+
 ---
 
 ## 第七章：十项基本面核查清单、市场微观结构附录与原始披露核验

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 650" width="1240" height="650" font-family="system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1240" height="650" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1208" height="618" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="40" y="50" font-size="19" font-weight="700" fill="#0F172A">图 2｜药明康德法证股权价值桥与四大专项审计核查</text>
+  <text x="40" y="72" font-size="12" fill="#64748B">严守 3.0349B 法定总股本分母；量化海外刚性 CapEx 额外拖累 (-¥1.01~-¥4.13/股) 与 XDC/VC 折价敏感性</text>
+  <line x1="40" y1="84" x2="1200" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="36" y="98" width="606" height="502" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="52" y="124" font-size="13.8" font-weight="700" fill="#0F172A">左：现实基准 EV → 归母股权桥 (¥B 十亿，严格 3.0349B 股)</text>
+<text x="52" y="142" font-size="11" fill="#64748B">经营 EV ¥372.79B + 非经营资产净垫 ¥54.80B = 股权 ¥427.59B (¥140.89/股)</text>
+<line x1="344" y1="158" x2="344" y2="548" stroke="#334155" stroke-width="1.2"/>
+<text x="52" y="179" font-size="10.6" font-weight="500" fill="#0F172A">显性期 10Y FCFF 现值 (44.7%)</text>
+<rect x="344" y="166" width="80.0" height="18" rx="3" fill="#0F766E" opacity="0.88"/>
+<text x="430.0" y="179" font-size="10.3" font-weight="700" fill="#0F766E">+¥166.77B</text>
+<text x="52" y="218" font-size="10.6" font-weight="500" fill="#0F172A">永续终值现值 PV(TV) (55.3%)</text>
+<rect x="344" y="205" width="98.9" height="18" rx="3" fill="#1D4ED8" opacity="0.88"/>
+<text x="448.9" y="218" font-size="10.3" font-weight="700" fill="#1D4ED8">+¥206.02B</text>
+<text x="52" y="257" font-size="10.6" font-weight="500" fill="#0F172A">Q3 货币资金 + 交易性金融资产</text>
+<rect x="344" y="244" width="25.7" height="18" rx="3" fill="#15803D" opacity="0.88"/>
+<text x="375.7" y="257" font-size="10.3" font-weight="700" fill="#15803D">+¥53.48B</text>
+<text x="52" y="296" font-size="10.6" font-weight="500" fill="#0F172A">加：Q4 2026E 审慎法定 FCF 滚存</text>
+<rect x="344" y="283" width="3.0" height="18" rx="3" fill="#16A34A" opacity="0.88"/>
+<text x="353.0" y="296" font-size="10.3" font-weight="700" fill="#16A34A">+¥2.69B</text>
+<text x="52" y="335" font-size="10.6" font-weight="500" fill="#0F172A">减：最低营运现金 (5% × ¥61.5B)</text>
+<rect x="341.0" y="322" width="3.0" height="18" rx="3" fill="#B45309" opacity="0.88"/>
+<text x="335.0" y="335" font-size="10.3" font-weight="700" fill="#B45309" text-anchor="end">-¥3.08B</text>
+<text x="52" y="374" font-size="10.6" font-weight="500" fill="#0F172A">减：全部有息债含租赁 (CB 已转股)</text>
+<rect x="339.9" y="361" width="4.1" height="18" rx="3" fill="#B91C1C" opacity="0.88"/>
+<text x="333.9" y="374" font-size="10.3" font-weight="700" fill="#B91C1C" text-anchor="end">-¥8.53B</text>
+<text x="52" y="413" font-size="10.6" font-weight="500" fill="#0F172A">加：药明合联 179M 股 (75折税后)</text>
+<rect x="344" y="400" width="3.6" height="18" rx="3" fill="#6D28D9" opacity="0.88"/>
+<text x="353.6" y="413" font-size="10.3" font-weight="700" fill="#6D28D9">+¥7.42B</text>
+<text x="52" y="452" font-size="10.6" font-weight="500" fill="#0F172A">加：生物医药 VC/PE 投资 (50折)</text>
+<rect x="344" y="439" width="3.0" height="18" rx="3" fill="#7C3AED" opacity="0.88"/>
+<text x="353.0" y="452" font-size="10.3" font-weight="700" fill="#7C3AED">+¥3.81B</text>
+<text x="52" y="491" font-size="10.6" font-weight="500" fill="#0F172A">减：少数股东权益经济扣减 (1.64×PB)</text>
+<rect x="341.0" y="478" width="3.0" height="18" rx="3" fill="#DC2626" opacity="0.88"/>
+<text x="335.0" y="491" font-size="10.3" font-weight="700" fill="#DC2626" text-anchor="end">-¥1.00B</text>
+<rect x="46" y="512" width="586" height="28" rx="4" fill="#DBEAFE" opacity="0.6"/>
+<text x="52" y="530" font-size="10.6" font-weight="700" fill="#0F172A">归母股权内在价值 (严格 3.0349B 股)</text>
+<rect x="344" y="517" width="205.2" height="18" rx="3" fill="#0F172A" opacity="0.88"/>
+<text x="555.2" y="530" font-size="10.3" font-weight="700" fill="#0F172A">+¥427.59B</text>
+<rect x="50" y="560" width="578" height="28" rx="4" fill="#FEF3C7"/>
+<text x="58" y="578" font-size="10.4" font-weight="700" fill="#B45309">严守股本纪律：全部每股估值严格以法定总股本 3.0349B 为分母，不扣 ESOP/信托库藏股 (29.85M)</text>
+<rect x="656" y="98" width="548" height="116" rx="8" fill="#DBEAFE" stroke="#1D4ED8" stroke-opacity="0.35"/>
+<text x="670" y="122" font-size="12.0" font-weight="700" fill="#1D4ED8">法证专项 ①｜严守 3.0349B 估值股本分母（绝不扣 ESOP 库存股）</text>
+<text x="670" y="146" font-size="10.1" fill="#0F172A">• 2026-05 发行 ¥6.78B H 股零息 CB 已于 9 月 100% 转股，总股本回升至 3,034,904,066 股 (3.0349B)。</text>
+<text x="670" y="168" font-size="10.1" fill="#0F172A">• 2026 年回购的 9.70M A 股 + 20.15M H 股均用于员工持股/奖励信托而非注销，估值严禁扣除。</text>
+<text x="670" y="190" font-size="10.1" fill="#0F172A">• H 股报 HK$191.30 (=¥163.56) 较 A 股溢价 +6.55%，同股同权下 A 股性价比显著优于 H 股。</text>
+<rect x="656" y="226" width="548" height="116" rx="8" fill="#FEE2E2" stroke="#B91C1C" stroke-opacity="0.35"/>
+<text x="670" y="250" font-size="12.0" font-weight="700" fill="#B91C1C">法证专项 ②｜刚性海外在建 CapEx 遇美国冲击额外拖累 (-¥1.01~-¥4.13)</text>
+<text x="670" y="274" font-size="10.1" fill="#0F172A">• Q3 在建工程 CIP 激增 +62.2% 至 ¥9.53B（美国特拉华/新加坡/瑞士），遇砍单无法同步削减 CapEx。</text>
+<text x="670" y="296" font-size="10.1" fill="#0F172A">• -15%/-30% 美客流失：固定 Y1-Y5 基准 CapEx 绝对额额外拖累 -1.01 / -2.04 元/股。</text>
+<text x="670" y="318" font-size="10.1" fill="#0F172A">• -45%/-60% 极端脱钩：额外拖累扩大至 -3.07 / -4.13 元/股（估值降至 ¥84.61）。</text>
+<rect x="656" y="354" width="548" height="116" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-opacity="0.35"/>
+<text x="670" y="378" font-size="12.0" font-weight="700" fill="#B45309">法证专项 ③｜药明合联 (XDC) 与生物医药 VC 折价区间审计 [E]</text>
+<text x="670" y="402" font-size="10.1" fill="#0F172A">• 仍持药明合联 179M 股 (14.11%) 实时市值 ¥9.89B + 三级非流动 VC/PE 账面 ¥7.62B。</text>
+<text x="670" y="424" font-size="10.1" fill="#0F172A">• 宽松 (XDC 15% / VC 30% 折价)：¥141.72；基准 (25% / 50%)：¥140.89。</text>
+<text x="670" y="446" font-size="10.1" fill="#0F172A">• 严苛 (XDC 35% / VC 70% 折价)：¥140.06（全区间总波动仅 ±¥0.83/股，影响可控）。</text>
+<rect x="656" y="482" width="548" height="116" rx="8" fill="#CCFBF1" stroke="#0F766E" stroke-opacity="0.35"/>
+<text x="670" y="506" font-size="12.0" font-weight="700" fill="#0F766E">法证专项 ④｜1260H 胜诉移除 vs OMB 路径二残余开关与实控人减持</text>
+<text x="670" y="530" font-size="10.1" fill="#0F172A">• 2026-11-10 联邦公报移出 1260H，但白宫 OMB 路径二审查权仍在，美客占比高达 77.1%。</text>
+<text x="670" y="552" font-size="10.1" fill="#0F172A">• 9M26 净利 ¥19.40B 含 ¥3.97B 投资收益 (减持XDC)；扣非 ¥16.48B 较 Non-IFRS 低 ¥1.90B。</text>
+<text x="670" y="574" font-size="10.1" fill="#0F172A">• 实控人阵营 2025.11–2026.01 再顶格减持 2% (套现超 ¥5B)，构成长期治理折价因素。</text>
+  <text x="40" y="626" font-size="10.2" fill="#64748B">来源：药明康德 2025 年报、2026 三季报、港交所 11 月股本报与全周期 DCF 估值模型（含刚性海外 CapEx 压测）（统一 B = 十亿人民币）| 原锚定日 2026-12-21</text>
+</svg>

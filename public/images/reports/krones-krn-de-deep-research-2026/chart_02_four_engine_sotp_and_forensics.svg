@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif; }
+      .title { font-size: 18px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 12px; fill: #475569; }
+      .sec { font-size: 13.5px; font-weight: 700; fill: #1e293b; }
+      .lbl { font-size: 11px; fill: #334155; }
+      .lbl-b { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .val { font-size: 10.5px; font-weight: 700; fill: #0f172a; }
+      .muted { font-size: 10px; fill: #64748b; }
+      .grid { stroke: #e2e8f0; stroke-width: 1; }
+      .axis { stroke: #94a3b8; stroke-width: 1.2; }
+    </style>
+  </defs>
+  <rect width="960" height="470" fill="#ffffff" rx="10" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="28" y="34" class="title">图 2：四引擎经营价值拆解（SOTP）与欧洲原件级现金/负债桥法证还原</text>
+  <text x="28" y="54" class="subtitle">左图：生命周期服务 LCS 仅占 ~31% 营收却贡献 57.5% 经营价值（€70.90/股）；右图：剔除经营现金、未注资养老金与并购期权后净金融垫仅 +€8.9M</text>
+
+<rect x="28" y="75" width="445" height="368" fill="#f8fafc" rx="8" stroke="#e2e8f0"/>
+<text x="46" y="100" class="sec">四引擎经营 EV 归属拆解（基准 WACC 9.0%）</text>
+<text x="46" y="118" class="muted">滚存至 2026-12-28 经营 EV 合计 €3,893.9M（€123.25/股）</text>
+<text x="46" y="142" class="lbl-b">LCS 生命周期服务与数字后市场</text>
+<text x="456" y="142" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f766e">€70.90/股 (57.5%)</text>
+<rect x="46" y="150" width="390" height="18" fill="#e2e8f0" rx="4"/>
+<rect x="46" y="150" width="349.4" height="18" fill="#0f766e" rx="4"/>
+<text x="52" y="163" font-size="10" font-weight="700" fill="#ffffff">€2,240M</text>
+<text x="46" y="182" class="muted">31% 营收 / 12.2%+ 现金租金 EBIT 率</text>
+<text x="46" y="212" class="lbl-b">灌装与包装整线新机 (OEM/Netstal)</text>
+<text x="456" y="212" text-anchor="end" font-size="11.5" font-weight="700" fill="#2563eb">€33.38/股 (27.1%)</text>
+<rect x="46" y="220" width="390" height="18" fill="#e2e8f0" rx="4"/>
+<rect x="46" y="220" width="164.5" height="18" fill="#2563eb" rx="4"/>
+<text x="52" y="233" font-size="10" font-weight="700" fill="#ffffff">€1,054M</text>
+<text x="46" y="252" class="muted">53% 营收 / 4.4% 中周期 EBIT 率（强周期）</text>
+<text x="46" y="282" class="lbl-b">工艺技术 (Steinecker/Ampco/GHS)</text>
+<text x="456" y="282" text-anchor="end" font-size="11.5" font-weight="700" fill="#7c3aed">€11.91/股 (9.7%)</text>
+<rect x="46" y="290" width="390" height="18" fill="#e2e8f0" rx="4"/>
+<rect x="46" y="290" width="58.7" height="18" fill="#7c3aed" rx="4"/>
+<text x="52" y="303" font-size="10" font-weight="700" fill="#ffffff">€376M</text>
+<text x="46" y="322" class="muted">9.1% 营收 / 8.0% 稳态 EBIT 率</text>
+<text x="46" y="352" class="lbl-b">内部物流 (System Logistics)</text>
+<text x="456" y="352" text-anchor="end" font-size="11.5" font-weight="700" fill="#d97706">€7.07/股 (5.7%)</text>
+<rect x="46" y="360" width="390" height="18" fill="#e2e8f0" rx="4"/>
+<rect x="46" y="360" width="34.8" height="18" fill="#d97706" rx="4"/>
+<text x="52" y="373" font-size="10" font-weight="700" fill="#ffffff">€223M</text>
+<text x="46" y="392" class="muted">6.6% 营收 / 6.5% 稳态 EBIT 率</text>
+<text x="46" y="428" font-size="10.5" font-weight="700" fill="#0f766e">长期私有化视角：现价 €107.80 = LCS 剃须刀片价值 €70.90 + 仅 6.8× 买其余三大板块</text>
+<rect x="488" y="75" width="444" height="368" fill="#f8fafc" rx="8" stroke="#e2e8f0"/>
+<text x="506" y="100" class="sec">2026-09-30 资产负债表法证穿透（€M）</text>
+<text x="506" y="118" class="muted">筛股脚本误加 +€218M 净现金；原件审计挤出 -€209M 隐藏负债与周转现金</text>
+<text x="504" y="160" class="lbl-b">账面现金及等价物 (9M26)</text>
+<line x1="745" y1="146" x2="745" y2="172" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="745" y="148" width="141.4" height="18" fill="#0284c7" rx="3"/>
+<text x="891.4" y="161" class="val">€+410.6M</text>
+<text x="504" y="200" class="lbl">扣：4.5% 最低经营周转现金</text>
+<line x1="745" y1="186" x2="745" y2="212" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="656.6" y="188" width="88.4" height="18" fill="#dc2626" rx="3"/>
+<text x="651.6" y="201" text-anchor="end" font-size="10.5" font-weight="700" fill="#b91c1c">€-256.7M</text>
+<text x="504" y="240" class="lbl">扣：银行借款 (€0.4M 几近为零)</text>
+<line x1="745" y1="226" x2="745" y2="252" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="742.0" y="228" width="3.0" height="18" fill="#94a3b8" rx="3"/>
+<text x="737.0" y="241" text-anchor="end" font-size="10.5" font-weight="700" fill="#b91c1c">€-0.4M</text>
+<text x="504" y="280" class="lbl">扣：德未注资养老金 (税后76%)</text>
+<line x1="745" y1="266" x2="745" y2="292" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="703.2" y="268" width="41.8" height="18" fill="#b91c1c" rx="3"/>
+<text x="698.2" y="281" text-anchor="end" font-size="10.5" font-weight="700" fill="#b91c1c">€-121.3M</text>
+<text x="504" y="320" class="lbl">扣：隐藏并购 Put/Call 期权+追索</text>
+<line x1="745" y1="306" x2="745" y2="332" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="732.2" y="308" width="12.8" height="18" fill="#ea580c" rx="3"/>
+<text x="727.2" y="321" text-anchor="end" font-size="10.5" font-weight="700" fill="#b91c1c">€-37.3M</text>
+<text x="504" y="360" class="lbl">加：联营 Perfinox + 5折长投 - NCI</text>
+<line x1="745" y1="346" x2="745" y2="372" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="745" y="348" width="4.8" height="18" fill="#059669" rx="3"/>
+<text x="754.8" y="361" class="val">€+14.0M</text>
+<text x="504" y="400" class="lbl-b">最终净非经营桥（不含已入EBIT租约）</text>
+<line x1="745" y1="386" x2="745" y2="412" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="745" y="388" width="3.1" height="18" fill="#0f172a" rx="3"/>
+<text x="753.1" y="401" class="val">€+8.9M</text>
+<text x="504" y="430" font-size="10" fill="#475569">注：IFRS 16 租约负债 €148M 未重复扣减，因 FCFF 已按现金租金口径实扣 €46M/年。</text>
+</svg>

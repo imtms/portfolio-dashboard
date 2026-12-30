@@ -457,3 +457,23 @@ flowchart TD
 4. 罗格朗早期研究资料
    - 11/06 罗格朗单体深度研究与 HUBB 比较
    - 12/02 罗格朗严格欧元 FCFF DCF
+
+---
+
+## 量化模型与财务可视化图表
+
+### 图 1：罗格朗 2027–2036E 显式营收、利润率与自由现金流轨迹
+
+![图 1｜罗格朗 2027–2036E 显式营收、利润率与自由现金流轨迹](/images/reports/legrand-lr-pa-deep-research-2026/chart_01_ten_year_revenue_margin_fcff.svg)
+
+### 图 2：罗格朗双引擎构成、串行并购回报审计与法证股权价值桥
+
+![图 2｜罗格朗双引擎构成、串行并购回报审计与法证股权价值桥](/images/reports/legrand-lr-pa-deep-research-2026/chart_02_segments_and_forensic_equity_bridge.svg)
+
+### 图 3：罗格朗多标尺估值 (8.5% vs 9.5%/10.0%) 与五大红队压测
+
+![图 3｜罗格朗多标尺估值 (8.5% vs 9.5%/10.0%) 与五大红队压测](/images/reports/legrand-lr-pa-deep-research-2026/chart_03_scenarios_rulers_and_redteam.svg)
+
+### 图 4：罗格朗终值经济性检验与法国税后 10 年持有 IRR 阶梯
+
+![图 4｜罗格朗终值经济性检验与法国税后 10 年持有 IRR 阶梯](/images/reports/legrand-lr-pa-deep-research-2026/chart_04_tv_check_and_irr_buy_zone.svg)
