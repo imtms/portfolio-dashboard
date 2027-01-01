@@ -11,11 +11,11 @@ export default function ResearchReport() {
       <header className={styles.researchHeader}>
         <div>
           <h2 className={styles.researchTitle}>Portfolio weekly research</h2>
-          <p className={styles.researchDescription}>21–25 Dec: Year-end tax trimming to 9 holdings (67.7% invested; IXUS/SMH/SOXX added), US–China 6-month truce, Core PCE 3.4%, AZN pipeline split, and 24 Dec ETF NAVs.</p>
+          <p className={styles.researchDescription}>28 Dec–1 Jan: Year-end redeployment to 11 holdings (78.4% invested; VGIT 9.35%, LVMH &amp; Krones added, ENR.DE exited), hawkish FOMC minutes driving 10Y yield to 5.21% / real 3.01%, S&amp;P 500 +6.14% 2026 wrap, and 31 Dec ETF NAVs.</p>
         </div>
         <div className={styles.researchMeta}>
           <span>Cut-off</span>
-          <strong>2026-12-25 08:20 UTC</strong>
+          <strong>2027-01-01 15:55 UTC</strong>
         </div>
       </header>
       <MobileToc headings={headings} label="Jump to section" />
